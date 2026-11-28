@@ -3708,6 +3708,15 @@
         },
         "electrum": [
             {
+                "url": "bit-e.minethepla.net:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
                 "url": "bit-e.outsidethebox.top:50004",
                 "protocol": "WSS",
                 "contact": [
@@ -10152,50 +10161,6 @@
         "token_address_url": "tokentxns?a=",
         "explorer_block_url": "block/"
     },
-    "ETC": {
-        "coin": "ETC",
-        "type": "Ethereum Classic",
-        "name": "Ethereum Classic",
-        "coinpaprika_id": "etc-ethereum-classic",
-        "coingecko_id": "ethereum-classic",
-        "livecoinwatch_id": "ETC",
-        "explorer_url": "https://blockscout.com/etc/mainnet/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "fname": "Ethereum Classic",
-        "rpcport": 80,
-        "mm2": 1,
-        "chain_id": 61,
-        "max_eth_tx_type": 2,
-        "required_confirmations": 3,
-        "avg_blocktime": 15,
-        "protocol": {
-            "type": "ETH",
-            "protocol_data": {
-                "chain_id": 61
-            }
-        },
-        "derivation_path": "m/44'/60'",
-        "trezor_coin": "Ethereum Classic",
-        "links": {
-            "homepage": "https://ethereumclassic.org"
-        },
-        "swap_contract_address": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
-        "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
-        "nodes": [
-            {
-                "url": "https://0xrpc.io/etc",
-                "ws_url": "wss://0xrpc.io/etc"
-            }
-        ],
-        "explorer_block_url": "block/",
-        "binance_id": "ETC"
-    },
     "ETC-BEP20": {
         "coin": "ETC-BEP20",
         "type": "BEP-20",
@@ -11981,6 +11946,15 @@
                         "email": "support@fixedcoin.org"
                     }
                 ]
+            },
+            {
+                "url": "electrumx.nitopool.online:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "help@fixedcoin.org"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -12033,6 +12007,15 @@
                 "contact": [
                     {
                         "email": "support@fixedcoin.org"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.nitopool.online:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "help@fixedcoin.org"
                     }
                 ]
             }
@@ -12357,6 +12340,53 @@
             }
         ],
         "token_address_url": "tokentxns?a=",
+        "explorer_block_url": "block/"
+    },
+    "FLOP": {
+        "coin": "FLOP",
+        "type": "UTXO",
+        "name": "Flopcoin",
+        "coinpaprika_id": "flop-flopcoin",
+        "coingecko_id": "",
+        "livecoinwatch_id": "FLOP",
+        "explorer_url": "https://explorer.flopcoin.net/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Flopcoin Signed Message:\n",
+        "fname": "Flopcoin",
+        "rpcport": 32552,
+        "pubtype": 35,
+        "p2shtype": 22,
+        "wiftype": 158,
+        "segwit": false,
+        "txfee": 1000000,
+        "mm2": 1,
+        "required_confirmations": 5,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/3'",
+        "links": {
+            "github": "https://github.com/Flopcoin/Flopcoin",
+            "homepage": "https://flopcoin.net"
+        },
+        "electrum": [
+            {
+                "url": "flop-electrum.wattxchange.app:443",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/"
     },
     "FLOW-BEP20": {
@@ -18550,10 +18580,6 @@
         },
         "electrum": [
             {
-                "url": "0xrpc.io:60004",
-                "protocol": "WSS"
-            },
-            {
                 "url": "ltc.electrum1.cipig.net:30063",
                 "protocol": "WSS",
                 "contact": [
@@ -18624,10 +18650,6 @@
             "homepage": "https://litecoin.org"
         },
         "electrum": [
-            {
-                "url": "0xrpc.io:60004",
-                "protocol": "WSS"
-            },
             {
                 "url": "ltc.electrum1.cipig.net:30063",
                 "protocol": "WSS",
@@ -22731,15 +22753,6 @@
         "electrum": [
             {
                 "url": "electrum01.chainster.org:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "504986115221225502"
-                    }
-                ]
-            },
-            {
-                "url": "electrum02.chainster.org:50003",
                 "protocol": "WSS",
                 "contact": [
                     {

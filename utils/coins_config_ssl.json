@@ -3577,6 +3577,10 @@
         },
         "electrum": [
             {
+                "url": "bca-main-2.swaps.org:54002",
+                "protocol": "SSL"
+            },
+            {
                 "url": "bca-main.swaps.org:54002",
                 "protocol": "SSL"
             },
@@ -3630,6 +3634,10 @@
             "homepage": "https://bitcoinatom.io"
         },
         "electrum": [
+            {
+                "url": "bca-main-2.swaps.org:54002",
+                "protocol": "SSL"
+            },
             {
                 "url": "bca-main.swaps.org:54002",
                 "protocol": "SSL"
@@ -4298,6 +4306,15 @@
         "electrum": [
             {
                 "url": "bit-e.minethepla.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
+                "url": "bit-e.outsidethebox.top:50002",
                 "protocol": "SSL",
                 "contact": [
                     {
@@ -5580,10 +5597,6 @@
         },
         "electrum": [
             {
-                "url": "0xrpc.io:50002",
-                "protocol": "SSL"
-            },
-            {
                 "url": "blackie.c3-soft.com:57002",
                 "protocol": "SSL"
             },
@@ -5658,10 +5671,6 @@
             "homepage": "https://bitcoin.org"
         },
         "electrum": [
-            {
-                "url": "0xrpc.io:50002",
-                "protocol": "SSL"
-            },
             {
                 "url": "blackie.c3-soft.com:57002",
                 "protocol": "SSL"
@@ -11452,10 +11461,6 @@
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
             {
-                "url": "https://0xrpc.io/etc",
-                "ws_url": "wss://0xrpc.io/etc"
-            },
-            {
                 "url": "https://etc.etcdesktop.com"
             },
             {
@@ -13415,6 +13420,15 @@
                         "email": "support@fixedcoin.org"
                     }
                 ]
+            },
+            {
+                "url": "electrumx.nitopool.online:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "help@fixedcoin.org"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -13467,6 +13481,15 @@
                 "contact": [
                     {
                         "email": "support@fixedcoin.org"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.nitopool.online:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "help@fixedcoin.org"
                     }
                 ]
             }
@@ -25212,15 +25235,6 @@
         "electrum": [
             {
                 "url": "electrum01.chainster.org:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "504986115221225502"
-                    }
-                ]
-            },
-            {
-                "url": "electrum02.chainster.org:50002",
                 "protocol": "SSL",
                 "contact": [
                     {
