@@ -1,10 +1,7 @@
 [
     {
-        "url": "electrumx1.monacoin.ninja:50001"
-    },
-    {
-        "url": "electrumx1.monacoin.ninja:50004",
-        "protocol": "WSS"
+        "url": "electrumx1.monacoin.ninja:50001",
+        "ws_url": "mona.electrum1.cipig.net:30071"
     },
     {
         "url": "electrumx.tamami-foundation.org:50001"
