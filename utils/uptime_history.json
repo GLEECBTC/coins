@@ -5152,6 +5152,9 @@
       },
       "electrumx3.monacoin.nl:50001": {
         "1792993807": "offline"
+      },
+      "mona.electrum1.cipig.net:30071": {
+        "1795957083": "online"
       }
     }
   },
@@ -5175,6 +5178,9 @@
       },
       "electrumx3.monacoin.nl:50001": {
         "1792993807": "offline"
+      },
+      "mona.electrum1.cipig.net:30071": {
+        "1795957083": "online"
       }
     }
   },
@@ -5975,6 +5981,9 @@
       "qtum.electrum1.cipig.net:20050": {
         "1792993807": "online"
       },
+      "qtum.electrum1.cipig.net:20070": {
+        "1795957083": "online"
+      },
       "qtum.electrum1.cipig.net:30050": {
         "1792993807": "online"
       },
@@ -5983,6 +5992,9 @@
       },
       "qtum.electrum2.cipig.net:20050": {
         "1792993807": "online"
+      },
+      "qtum.electrum2.cipig.net:20070": {
+        "1795957083": "online"
       },
       "qtum.electrum2.cipig.net:30050": {
         "1792993807": "online"
@@ -6594,7 +6606,8 @@
         "1795014970": "offline",
         "1795345289": "online",
         "1795547916": "offline",
-        "1795901211": "online"
+        "1795901211": "online",
+        "1795957083": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -7179,7 +7192,8 @@
         "1795014970": "offline",
         "1795345289": "online",
         "1795547916": "offline",
-        "1795901211": "online"
+        "1795901211": "online",
+        "1795957083": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"

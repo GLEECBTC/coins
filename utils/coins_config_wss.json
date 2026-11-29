@@ -20400,7 +20400,7 @@
         },
         "electrum": [
             {
-                "url": "electrumx1.monacoin.ninja:50004",
+                "url": "mona.electrum1.cipig.net:30071",
                 "protocol": "WSS"
             }
         ],
@@ -20449,7 +20449,7 @@
         },
         "electrum": [
             {
-                "url": "electrumx1.monacoin.ninja:50004",
+                "url": "mona.electrum1.cipig.net:30071",
                 "protocol": "WSS"
             }
         ],

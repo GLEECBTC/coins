@@ -8224,6 +8224,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -8234,6 +8238,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -9743,6 +9751,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -9753,6 +9765,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -24006,6 +24022,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -24016,6 +24036,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -26474,6 +26498,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -26484,6 +26512,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -26542,6 +26574,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -26552,6 +26588,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -26883,6 +26923,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -26893,6 +26937,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/",
@@ -38818,6 +38866,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -38828,6 +38880,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -40392,6 +40448,10 @@
                 ]
             },
             {
+                "url": "qtum.electrum1.cipig.net:20070",
+                "protocol": "SSL"
+            },
+            {
                 "url": "qtum.electrum2.cipig.net:20050",
                 "protocol": "SSL",
                 "contact": [
@@ -40402,6 +40462,10 @@
                         "discord": "cipi#4502"
                     }
                 ]
+            },
+            {
+                "url": "qtum.electrum2.cipig.net:20070",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
