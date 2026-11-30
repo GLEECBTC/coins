@@ -3733,6 +3733,15 @@
                         "discord": "nucash"
                     }
                 ]
+            },
+            {
+                "url": "bitnet.outsidethebox.top:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -26431,7 +26440,8 @@
             }
         ],
         "token_address_url": "tokentxns?a=",
-        "explorer_block_url": "block/"
+        "explorer_block_url": "block/",
+        "binance_id": "SOL"
     },
     "SOL-PLG20": {
         "coin": "SOL-PLG20",
@@ -26485,7 +26495,8 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             }
         ],
-        "explorer_block_url": "block/"
+        "explorer_block_url": "block/",
+        "binance_id": "SOL"
     },
     "SOLVE-ERC20": {
         "coin": "SOLVE-ERC20",
@@ -28600,10 +28611,6 @@
             }
         },
         "nodes": [
-            {
-                "url": "https://tron.drpc.org",
-                "ws_url": "wss://tron.drpc.org"
-            },
             {
                 "url": "https://tron.rpc.sentio.xyz",
                 "ws_url": "wss://tron.rpc.sentio.xyz"
@@ -37958,7 +37965,8 @@
                 "url": "https://solana-rpc.publicnode.com"
             }
         ],
-        "explorer_block_url": "block/"
+        "explorer_block_url": "block/",
+        "binance_id": "SOL"
     },
     "TESTSOL": {
         "coin": "TESTSOL",

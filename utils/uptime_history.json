@@ -818,7 +818,8 @@
         "1794104145": "online",
         "1794471816": "offline",
         "1794724948": "online",
-        "1795134881": "offline"
+        "1795134881": "offline",
+        "1796057824": "online"
       }
     }
   },
@@ -6040,6 +6041,12 @@
       },
       "qtum.electrum2.cipig.net:30050": {
         "1792993807": "online"
+      },
+      "qtumproxy.electrum1.cipig.net:20070": {
+        "1796057824": "online"
+      },
+      "qtumproxy.electrum2.cipig.net:20070": {
+        "1796057824": "online"
       }
     }
   },
@@ -6958,7 +6965,8 @@
         "1794828354": "offline",
         "1794991108": "online",
         "1795014970": "offline",
-        "1795347363": "online"
+        "1795347363": "online",
+        "1796057824": "offline"
       },
       "https://tron.rpc.sentio.xyz": {
         "1792993807": "offline",
@@ -6989,7 +6997,8 @@
         "1794828354": "offline",
         "1794991108": "online",
         "1795014970": "offline",
-        "1795347363": "online"
+        "1795347363": "online",
+        "1796057824": "offline"
       },
       "wss://tron.rpc.sentio.xyz": {
         "1793026562": "online",
