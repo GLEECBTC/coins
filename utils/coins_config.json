@@ -19964,9 +19964,6 @@
                 "ws_url": "wss://hyperliquid.drpc.org"
             },
             {
-                "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
                 "url": "https://rpc.hypurrscan.io"
             }
         ],
@@ -32415,6 +32412,8 @@
         "dust": 5460,
         "segwit": true,
         "bech32_hrp": "rin",
+        "fork_id": "0x00034840",
+        "signature_version": "fork_id",
         "mm2": 1,
         "required_confirmations": 2,
         "avg_blocktime": 60,
@@ -32600,6 +32599,8 @@
         "dust": 5460,
         "segwit": true,
         "bech32_hrp": "rin",
+        "fork_id": "0x00034840",
+        "signature_version": "fork_id",
         "address_format": {
             "format": "segwit"
         },
