@@ -1794,5 +1794,13 @@
   "bsv.png": {
     "original": "cce497c2ad21924ae36aadfd2217eb7f84b0481b6a2d5ed1a135bbbe300350ff",
     "processed": "4d9375f0f63848b39b95d9aff55bf1854d0b1193e2a6589d3ddda6ffc84bc709"
+  },
+  "testusdc.png": {
+    "original": "c967ba7d5a34cd2ab72520cb1abfba9232902682677aa13c242d9eb6176908d6",
+    "processed": "30b3d155011ff42cf200d1a5c3e34d7340e0cfdafef1567d85b30d01cbdd9dc6"
+  },
+  "testsol.png": {
+    "original": "c9fcb30a2867c97442124f0ba4cca997a634cbe33d1e90e9c58c102fb9b6959f",
+    "processed": "eef45750b560df0210e7b622dd9cacb9870d835916f4a4ef60cd5fdebe98fe15"
   }
 }
