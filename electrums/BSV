@@ -1,0 +1,125 @@
+[
+  {
+    "url": "electrumx.gorillapool.io:50002",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "github": "gorillapool"
+      }
+    ]
+  },
+  {
+    "url": "sv.electrumr.sv:50002",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  },
+  {
+    "url": "sv2.electrumr.sv:50002",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  },
+  {
+    "url": "sv2.satoshi.io:50002",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  },
+  {
+    "url": "sv3.satoshi.io:50002",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  },
+  {
+    "url": "electrum.api.sv:50001",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  },
+  {
+    "url": "neptune.api.sv:50001",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  },
+  {
+    "url": "sv.electrumr.sv:50001",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  },
+  {
+    "url": "sv2.electrumr.sv:50001",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  },
+  {
+    "url": "sv2.satoshi.io:50001",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  },
+  {
+    "url": "sv3.satoshi.io:50001",
+    "contact": [
+      {
+        "github": "www-satoshi-io"
+      },
+      {
+        "twitter": "SatoshiSupport"
+      }
+    ]
+  }
+]
