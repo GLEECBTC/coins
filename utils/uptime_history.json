@@ -972,6 +972,46 @@
       }
     }
   },
+  "BSV": {
+    "all": {
+      "1796028985": "online"
+    },
+    "by_server": {
+      "electrum.api.sv:50001": {
+        "1796028985": "online"
+      },
+      "electrumx.gorillapool.io:50002": {
+        "1796028985": "online"
+      },
+      "neptune.api.sv:50001": {
+        "1796028985": "online"
+      },
+      "sv.electrumr.sv:50001": {
+        "1796028985": "online"
+      },
+      "sv.electrumr.sv:50002": {
+        "1796028985": "online"
+      },
+      "sv2.electrumr.sv:50001": {
+        "1796028985": "online"
+      },
+      "sv2.electrumr.sv:50002": {
+        "1796028985": "online"
+      },
+      "sv2.satoshi.io:50001": {
+        "1796028985": "online"
+      },
+      "sv2.satoshi.io:50002": {
+        "1796028985": "online"
+      },
+      "sv3.satoshi.io:50001": {
+        "1796028985": "online"
+      },
+      "sv3.satoshi.io:50002": {
+        "1796028985": "online"
+      }
+    }
+  },
   "BTC": {
     "all": {
       "1792993807": "online"
@@ -3654,7 +3694,8 @@
       },
       "https://hyperliquid.rpc.blxrbdn.com": {
         "1794293453": "online",
-        "1796003794": "offline"
+        "1796003794": "offline",
+        "1796028985": "online"
       },
       "https://rpc.hyperliquid.xyz/evm": {
         "1792993807": "online"

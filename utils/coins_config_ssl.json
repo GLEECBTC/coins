@@ -5557,6 +5557,104 @@
         ],
         "explorer_block_url": "block/"
     },
+    "BSV": {
+        "coin": "BSV",
+        "type": "UTXO",
+        "name": "Bitcoin SV",
+        "coinpaprika_id": "bsv-bitcoin-sv",
+        "coingecko_id": "bitcoin-cash-sv",
+        "livecoinwatch_id": "BSV",
+        "explorer_url": "https://whatsonchain.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": true,
+        "sign_message_prefix": "Bitcoin Signed Message:\n",
+        "fname": "Bitcoin SV",
+        "rpcport": 8332,
+        "pubtype": 0,
+        "p2shtype": 5,
+        "wiftype": 128,
+        "txfee": 1000,
+        "segwit": false,
+        "fork_id": "0x40",
+        "signature_version": "fork_id",
+        "mm2": 1,
+        "required_confirmations": 1,
+        "avg_blocktime": 600,
+        "protocol": {
+            "type": "UTXO",
+            "chain_variant": "BTC"
+        },
+        "derivation_path": "m/44'/236'",
+        "links": {
+            "github": "https://github.com/bitcoin-sv/bitcoin-sv",
+            "homepage": "https://bsvblockchain.com"
+        },
+        "electrum": [
+            {
+                "url": "electrumx.gorillapool.io:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "github": "gorillapool"
+                    }
+                ]
+            },
+            {
+                "url": "sv.electrumr.sv:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "github": "www-satoshi-io"
+                    },
+                    {
+                        "twitter": "SatoshiSupport"
+                    }
+                ]
+            },
+            {
+                "url": "sv2.electrumr.sv:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "github": "www-satoshi-io"
+                    },
+                    {
+                        "twitter": "SatoshiSupport"
+                    }
+                ]
+            },
+            {
+                "url": "sv2.satoshi.io:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "github": "www-satoshi-io"
+                    },
+                    {
+                        "twitter": "SatoshiSupport"
+                    }
+                ]
+            },
+            {
+                "url": "sv3.satoshi.io:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "github": "www-satoshi-io"
+                    },
+                    {
+                        "twitter": "SatoshiSupport"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "BTC": {
         "coin": "BTC",
         "type": "UTXO",
@@ -16933,6 +17031,9 @@
             {
                 "url": "https://hyperliquid.drpc.org",
                 "ws_url": "wss://hyperliquid.drpc.org"
+            },
+            {
+                "url": "https://hyperliquid.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc.hypurrscan.io"

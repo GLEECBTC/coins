@@ -1531,10 +1531,6 @@
     "original": "5bc4534dde075c2b5cd8bb9aff0ad64440f892b807d90e98f770bcdf353cfde6",
     "processed": "655b63cf0741421bc7a647deb02d526a445c917f0a912b2345d207699cbc4b13"
   },
-  "dev.png": {
-    "original": "0bbef2c0c706672a538234dbfa0e4ae05be2966ab4554d0d17328f66b1050b77",
-    "processed": "ccda5c96d0a1ad8e975254ff07b638bfcda75d1bafb77f600dd74fac6d987b87"
-  },
   "bc2.png": {
     "original": "a291f374c72f7428f34e4ffa6c67207b0251f6480140968acdd61dff70f5494c",
     "processed": "90ff0eed6720922222d6b70aecfb98aee1c9c6b7e6bd474b3e81e540aaf03a66"
@@ -1794,5 +1790,9 @@
   "qvnc.png": {
     "original": "740a55d5048ace31bd5db541d46243b2239e73ab4af7a6dd51a407796dd803f2",
     "processed": "5925227a3d31c8e0866283509176a2b5902a83841071f1f48d63efadb5142bc1"
+  },
+  "bsv.png": {
+    "original": "cce497c2ad21924ae36aadfd2217eb7f84b0481b6a2d5ed1a135bbbe300350ff",
+    "processed": "4d9375f0f63848b39b95d9aff55bf1854d0b1193e2a6589d3ddda6ffc84bc709"
   }
 }
