@@ -48,11 +48,11 @@
     "ws_url": "qtum.electrum1.cipig.net:30050"
   },
   {
-    "url": "qtum.electrum1.cipig.net:20070",
+    "url": "qtumproxy.electrum1.cipig.net:20070",
     "protocol": "SSL"
   },
   {
-    "url": "qtum.electrum2.cipig.net:20070",
+    "url": "qtumproxy.electrum2.cipig.net:20070",
     "protocol": "SSL"
   }
 ]
