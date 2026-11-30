@@ -42,7 +42,8 @@
       {
         "twitter": "SatoshiSupport"
       }
-    ]
+    ],
+    "ws_url": "sv2.satoshi.io:50004"
   },
   {
     "url": "sv3.satoshi.io:50002",
