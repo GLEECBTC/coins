@@ -243,8 +243,8 @@
 		"explorer_block_url": "#/block/"
 	},
 	"https://explorer.solana.com/": {
-		"explorer_tx_url": "tx/{TX}",
-		"explorer_address_url": "address/{ADDRESS}",
-		"explorer_block_url": "block/{BLOCK}"
+		"explorer_tx_url": "tx/",
+		"explorer_address_url": "address/",
+		"explorer_block_url": "block/"
 	}
 }
