@@ -748,7 +748,8 @@
         "1794616783": "offline",
         "1794657132": "online",
         "1794958134": "offline",
-        "1795347363": "online"
+        "1795347363": "online",
+        "1796238430": "offline"
       },
       "bit-e.minethepla.net:50004": {
         "1792993807": "offline",
@@ -762,7 +763,8 @@
         "1795134881": "offline",
         "1795347363": "online",
         "1795547916": "offline",
-        "1795901211": "online"
+        "1795901211": "online",
+        "1796238430": "offline"
       },
       "bit-e.outsidethebox.top:50002": {
         "1792993807": "offline",
@@ -774,7 +776,8 @@
         "1795134881": "offline",
         "1795347363": "online",
         "1795547916": "offline",
-        "1795901211": "online"
+        "1795901211": "online",
+        "1796238430": "offline"
       },
       "bit-e.outsidethebox.top:50004": {
         "1792993807": "offline",
@@ -786,7 +789,8 @@
         "1794616783": "offline",
         "1794657132": "online",
         "1794958134": "offline",
-        "1795347363": "online"
+        "1795347363": "online",
+        "1796238430": "offline"
       },
       "bitn-electrumx.wattxchange.app:50011": {
         "1792993807": "online",
@@ -1004,6 +1008,9 @@
       },
       "sv2.satoshi.io:50002": {
         "1796028985": "online"
+      },
+      "sv2.satoshi.io:50004": {
+        "1796238430": "online"
       },
       "sv3.satoshi.io:50001": {
         "1796028985": "online"
@@ -1624,15 +1631,18 @@
       },
       "electrum2.mooo.com:10007": {
         "1792993807": "offline",
-        "1793026562": "online"
+        "1793026562": "online",
+        "1796238430": "offline"
       },
       "electrum2.mooo.com:10008": {
         "1792993807": "offline",
-        "1793026562": "online"
+        "1793026562": "online",
+        "1796238430": "offline"
       },
       "electrum2.mooo.com:10009": {
         "1792993807": "offline",
-        "1793026562": "online"
+        "1793026562": "online",
+        "1796238430": "offline"
       }
     }
   },
@@ -5076,12 +5086,14 @@
       "electrs.mewccrypto.com:50002": {
         "1792993807": "online",
         "1795345289": "offline",
-        "1795547916": "online"
+        "1795547916": "online",
+        "1796238430": "offline"
       },
       "electrs.mewccrypto.com:50004": {
         "1792993807": "online",
         "1795345289": "offline",
-        "1795547916": "online"
+        "1795547916": "online",
+        "1796238430": "offline"
       },
       "electrs2.mewccrypto.com:50002": {
         "1792993807": "online"
@@ -5237,13 +5249,15 @@
         "1792993807": "online"
       },
       "https://moonriver.drpc.org": {
-        "1793026562": "online"
+        "1793026562": "online",
+        "1796238430": "offline"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1792993807": "online"
       },
       "wss://moonriver.drpc.org": {
-        "1793026562": "online"
+        "1793026562": "online",
+        "1796238430": "offline"
       }
     }
   },
@@ -5371,6 +5385,38 @@
       "1792993807": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrum2.mooo.com:10001": {
+          "contact": [
+            {
+              "email": "support@shorelinecrypto.com"
+            },
+            {
+              "discord": "honglu69#5911"
+            }
+          ]
+        },
+        "electrum2.mooo.com:10002": {
+          "contact": [
+            {
+              "email": "support@shorelinecrypto.com"
+            },
+            {
+              "discord": "honglu69#5911"
+            }
+          ]
+        },
+        "electrum2.mooo.com:10003": {
+          "contact": [
+            {
+              "email": "support@shorelinecrypto.com"
+            },
+            {
+              "discord": "honglu69#5911"
+            }
+          ]
+        }
+      },
       "electrum.blastinvest.com:10001": {
         "1792993807": "online"
       },
@@ -5390,13 +5436,16 @@
         "1792993807": "online"
       },
       "electrum2.mooo.com:10001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796238430": "offline"
       },
       "electrum2.mooo.com:10002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796238430": "offline"
       },
       "electrum2.mooo.com:10003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796238430": "offline"
       }
     }
   },
@@ -5803,21 +5852,24 @@
         "1793312302": "online",
         "1794100527": "offline",
         "1794236238": "online",
-        "1795345289": "offline"
+        "1795345289": "offline",
+        "1796238430": "online"
       },
       "electrum.pepeblocks.com:50002": {
         "1792993807": "offline",
         "1793312302": "online",
         "1794100527": "offline",
         "1794236238": "online",
-        "1795345289": "offline"
+        "1795345289": "offline",
+        "1796238430": "online"
       },
       "electrum.pepeblocks.com:50004": {
         "1792993807": "offline",
         "1793312302": "online",
         "1794100527": "offline",
         "1794236238": "online",
-        "1795345289": "offline"
+        "1795345289": "offline",
+        "1796238430": "online"
       },
       "electrum.pepecoinservice.org:50001": {
         "1794471816": "online"
@@ -6362,13 +6414,16 @@
     },
     "by_server": {
       "x1.raptoreum.com:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796238430": "offline"
       },
       "x1.raptoreum.com:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796238430": "offline"
       },
       "x1.raptoreum.com:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796238430": "offline"
       },
       "x2.raptoreum.com:50001": {
         "1792993807": "online",
@@ -6656,7 +6711,8 @@
         "1795345289": "online",
         "1795547916": "offline",
         "1795901211": "online",
-        "1795957083": "offline"
+        "1795957083": "offline",
+        "1796238430": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -6758,23 +6814,27 @@
     "all": {
       "1792993807": "online",
       "1793553574": "offline",
-      "1793717199": "online"
+      "1793717199": "online",
+      "1796238430": "offline"
     },
     "by_server": {
       "1.eu.tokel.electrum.dexstats.info:10077": {
         "1792993807": "online",
         "1793553574": "offline",
-        "1793717199": "online"
+        "1793717199": "online",
+        "1796238430": "offline"
       },
       "1.eu.tokel.electrum.dexstats.info:11077": {
         "1792993807": "online",
         "1793553574": "offline",
-        "1793717199": "online"
+        "1793717199": "online",
+        "1796238430": "offline"
       },
       "1.eu.tokel.electrum.dexstats.info:9077": {
         "1792993807": "online",
         "1793553574": "offline",
-        "1793717199": "online"
+        "1793717199": "online",
+        "1796238430": "offline"
       },
       "2.eu.tokel.electrum.dexstats.info:10077": {
         "1792993807": "offline"
@@ -6966,7 +7026,8 @@
         "1794991108": "online",
         "1795014970": "offline",
         "1795347363": "online",
-        "1796057824": "offline"
+        "1796057824": "offline",
+        "1796238430": "online"
       },
       "https://tron.rpc.sentio.xyz": {
         "1792993807": "offline",
@@ -6998,7 +7059,8 @@
         "1794991108": "online",
         "1795014970": "offline",
         "1795347363": "online",
-        "1796057824": "offline"
+        "1796057824": "offline",
+        "1796238430": "online"
       },
       "wss://tron.rpc.sentio.xyz": {
         "1793026562": "online",
@@ -7244,7 +7306,8 @@
         "1795345289": "online",
         "1795547916": "offline",
         "1795901211": "online",
-        "1795957083": "offline"
+        "1795957083": "offline",
+        "1796238430": "online"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
