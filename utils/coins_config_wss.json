@@ -3708,24 +3708,6 @@
         },
         "electrum": [
             {
-                "url": "bit-e.minethepla.net:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "def#4726"
-                    }
-                ]
-            },
-            {
-                "url": "bit-e.outsidethebox.top:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "def#4726"
-                    }
-                ]
-            },
-            {
                 "url": "bitn-electrumx.wattxchange.app:50014",
                 "protocol": "WSS",
                 "contact": [
@@ -4866,6 +4848,59 @@
             {
                 "url": "electrumserver01.globalboost.info:50013",
                 "protocol": "WSS"
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "BSV": {
+        "coin": "BSV",
+        "type": "UTXO",
+        "name": "Bitcoin SV",
+        "coinpaprika_id": "bsv-bitcoin-sv",
+        "coingecko_id": "bitcoin-cash-sv",
+        "livecoinwatch_id": "BSV",
+        "explorer_url": "https://whatsonchain.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": true,
+        "sign_message_prefix": "Bitcoin Signed Message:\n",
+        "fname": "Bitcoin SV",
+        "rpcport": 8332,
+        "pubtype": 0,
+        "p2shtype": 5,
+        "wiftype": 128,
+        "txfee": 1000,
+        "segwit": false,
+        "fork_id": "0x40",
+        "signature_version": "fork_id",
+        "mm2": 1,
+        "required_confirmations": 1,
+        "avg_blocktime": 600,
+        "protocol": {
+            "type": "UTXO",
+            "chain_variant": "BTC"
+        },
+        "derivation_path": "m/44'/236'",
+        "links": {
+            "github": "https://github.com/bitcoin-sv/bitcoin-sv",
+            "homepage": "https://bsvblockchain.com"
+        },
+        "electrum": [
+            {
+                "url": "sv2.satoshi.io:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "github": "www-satoshi-io"
+                    },
+                    {
+                        "twitter": "SatoshiSupport"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -6631,18 +6666,6 @@
             },
             {
                 "url": "electrum.shorelinecrypto.com:10009",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "support@shorelinecrypto.com"
-                    },
-                    {
-                        "discord": "honglu69#5911"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.mooo.com:10009",
                 "protocol": "WSS",
                 "contact": [
                     {
@@ -19615,15 +19638,6 @@
         },
         "electrum": [
             {
-                "url": "electrs.mewccrypto.com:50004",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "Meowmancer#2099"
-                    }
-                ]
-            },
-            {
                 "url": "electrs2.mewccrypto.com:50004",
                 "protocol": "WSS",
                 "contact": [
@@ -20708,10 +20722,6 @@
             {
                 "url": "https://moonriver.api.onfinality.io/public",
                 "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
-            },
-            {
-                "url": "https://moonriver.drpc.org",
-                "ws_url": "wss://moonriver.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -20953,18 +20963,6 @@
             },
             {
                 "url": "electrum.shorelinecrypto.com:10003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "support@shorelinecrypto.com"
-                    },
-                    {
-                        "discord": "honglu69#5911"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.mooo.com:10003",
                 "protocol": "WSS",
                 "contact": [
                     {
@@ -22366,6 +22364,15 @@
             "homepage": "https://pepecoin.org"
         },
         "electrum": [
+            {
+                "url": "electrum.pepeblocks.com:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "realmasterkush"
+                    }
+                ]
+            },
             {
                 "url": "electrum.pepecoinservice.org:50004",
                 "protocol": "WSS",
@@ -25627,10 +25634,6 @@
         },
         "electrum": [
             {
-                "url": "x1.raptoreum.com:50004",
-                "protocol": "WSS"
-            },
-            {
                 "url": "x2.raptoreum.com:50004",
                 "protocol": "WSS"
             }
@@ -28336,55 +28339,6 @@
         "token_address_url": "tokentxns?a=",
         "explorer_block_url": "block/"
     },
-    "TKL": {
-        "coin": "TKL",
-        "type": "Smart Chain",
-        "name": "Tokel",
-        "coinpaprika_id": "tkl-tokel",
-        "coingecko_id": "tokel",
-        "livecoinwatch_id": "TKL",
-        "explorer_url": "https://explorer.tokel.io/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Komodo Signed Message:\n",
-        "asset": "TOKEL",
-        "fname": "Tokel",
-        "is_privacy_coin": true,
-        "rpcport": 29405,
-        "pubtype": 60,
-        "p2shtype": 85,
-        "wiftype": 188,
-        "txversion": 4,
-        "overwintered": 1,
-        "mm2": 1,
-        "required_confirmations": 5,
-        "avg_blocktime": 60,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/141'",
-        "trezor_coin": "Komodo",
-        "electrum": [
-            {
-                "url": "1.eu.tokel.electrum.dexstats.info:9077",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "email": "chmex@dexstats.info"
-                    },
-                    {
-                        "discord": "chmex#0686"
-                    }
-                ]
-            }
-        ],
-        "explorer_block_url": "block/"
-    },
     "TON-ERC20": {
         "coin": "TON-ERC20",
         "type": "ERC-20",
@@ -28611,6 +28565,10 @@
             }
         },
         "nodes": [
+            {
+                "url": "https://tron.drpc.org",
+                "ws_url": "wss://tron.drpc.org"
+            },
             {
                 "url": "https://tron.rpc.sentio.xyz",
                 "ws_url": "wss://tron.rpc.sentio.xyz"
