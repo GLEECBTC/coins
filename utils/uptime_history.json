@@ -3505,7 +3505,8 @@
       },
       "https://moonbeam.drpc.org": {
         "1793625583": "online",
-        "1794724948": "offline"
+        "1794724948": "offline",
+        "1796309109": "online"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -3514,7 +3515,8 @@
       },
       "wss://moonbeam.drpc.org": {
         "1793625583": "online",
-        "1794724948": "offline"
+        "1794724948": "offline",
+        "1796309109": "online"
       }
     }
   },
@@ -5882,6 +5884,47 @@
       }
     }
   },
+  "PEPEW": {
+    "all": {
+      "1796309109": "online"
+    },
+    "by_server": {
+      "_metadata": {
+        "pepewx3.duckdns.org:50002": {
+          "contact": [
+            {
+              "discord": "1495442044640952366"
+            }
+          ]
+        },
+        "pepewx3.duckdns.org:50004": {
+          "contact": [
+            {
+              "discord": "1495442044640952366"
+            }
+          ]
+        }
+      },
+      "electrum.pepepow.net:50002": {
+        "1796309109": "online"
+      },
+      "electrum.pepepow.net:50004": {
+        "1796309109": "online"
+      },
+      "electrum2.pepepow.net:50002": {
+        "1796309109": "online"
+      },
+      "electrum2.pepepow.net:50004": {
+        "1796309109": "online"
+      },
+      "pepewx3.duckdns.org:50002": {
+        "1796309109": "offline"
+      },
+      "pepewx3.duckdns.org:50004": {
+        "1796309109": "offline"
+      }
+    }
+  },
   "PINK": {
     "all": {
       "1792993807": "online",
@@ -6415,15 +6458,18 @@
     "by_server": {
       "x1.raptoreum.com:50001": {
         "1792993807": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796309109": "online"
       },
       "x1.raptoreum.com:50002": {
         "1792993807": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796309109": "online"
       },
       "x1.raptoreum.com:50004": {
         "1792993807": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796309109": "online"
       },
       "x2.raptoreum.com:50001": {
         "1792993807": "online",
@@ -6712,7 +6758,8 @@
         "1795547916": "offline",
         "1795901211": "online",
         "1795957083": "offline",
-        "1796238430": "online"
+        "1796238430": "online",
+        "1796309109": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -7307,7 +7354,8 @@
         "1795547916": "offline",
         "1795901211": "online",
         "1795957083": "offline",
-        "1796238430": "online"
+        "1796238430": "online",
+        "1796309109": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
