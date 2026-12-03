@@ -1,0 +1,22 @@
+[
+    {
+        "url": "electrum1.kittehcoin.ca:50002",
+        "protocol": "SSL",
+        "ws_url": "electrum1.kittehcoin.ca:50004",
+        "contact": [
+            {
+                "email": "kittehcoindev@gmail.com"
+            }
+        ]
+    },
+    {
+        "url": "electrum2.kittehcoin.ca:50002",
+        "protocol": "SSL",
+        "ws_url": "electrum2.kittehcoin.ca:50004",
+        "contact": [
+            {
+                "email": "kittehcoindev@gmail.com"
+            }
+        ]
+    }
+]
