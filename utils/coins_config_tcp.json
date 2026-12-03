@@ -22793,7 +22793,8 @@
                 "url": "https://rpc.monad.xyz"
             }
         ],
-        "explorer_block_url": "block/"
+        "explorer_block_url": "block/",
+        "binance_id": "MON"
     },
     "MONA": {
         "coin": "MONA",
@@ -23203,6 +23204,10 @@
             },
             {
                 "url": "https://moonbeam.api.pocket.network"
+            },
+            {
+                "url": "https://moonbeam.drpc.org",
+                "ws_url": "wss://moonbeam.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -25294,6 +25299,62 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "PEPEW": {
+        "coin": "PEPEW",
+        "type": "UTXO",
+        "name": "PEPE-POW",
+        "coinpaprika_id": "pepew-pepe-pow",
+        "coingecko_id": "",
+        "livecoinwatch_id": "PEPEW",
+        "explorer_url": "https://explorer.pepepow.net/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "DarkCoin Signed Message:\n",
+        "fname": "PEPE-POW",
+        "rpcport": 8834,
+        "pubtype": 55,
+        "p2shtype": 16,
+        "wiftype": 204,
+        "segwit": false,
+        "txfee": 1000,
+        "confpath": "USERHOME/.PEPEPOWcore/PEPEPOW.conf",
+        "mm2": 1,
+        "required_confirmations": 8,
+        "avg_blocktime": 20,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "links": {
+            "github": "https://github.com/MattF42/PePe-core",
+            "homepage": "https://pepepow.org"
+        },
+        "electrum": [
+            {
+                "url": "electrum.pepepow.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "925046926607515678"
+                    }
+                ]
+            },
+            {
+                "url": "electrum2.pepepow.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "925046926607515678"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -28513,6 +28574,10 @@
             "homepage": "https://raptoreum.com"
         },
         "electrum": [
+            {
+                "url": "x1.raptoreum.com:50002",
+                "protocol": "SSL"
+            },
             {
                 "url": "x2.raptoreum.com:50002",
                 "protocol": "SSL"
