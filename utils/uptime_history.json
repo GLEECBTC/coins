@@ -257,7 +257,8 @@
         "1792993807": "online"
       },
       "wss://avalanche.drpc.org": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796473438": "offline"
       }
     }
   },
@@ -749,7 +750,8 @@
         "1794657132": "online",
         "1794958134": "offline",
         "1795347363": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796473438": "online"
       },
       "bit-e.minethepla.net:50004": {
         "1792993807": "offline",
@@ -764,7 +766,8 @@
         "1795347363": "online",
         "1795547916": "offline",
         "1795901211": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796473438": "online"
       },
       "bit-e.outsidethebox.top:50002": {
         "1792993807": "offline",
@@ -777,7 +780,8 @@
         "1795347363": "online",
         "1795547916": "offline",
         "1795901211": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796473438": "online"
       },
       "bit-e.outsidethebox.top:50004": {
         "1792993807": "offline",
@@ -790,7 +794,8 @@
         "1794657132": "online",
         "1794958134": "offline",
         "1795347363": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796473438": "online"
       },
       "bitn-electrumx.wattxchange.app:50011": {
         "1792993807": "online",
@@ -813,7 +818,8 @@
         "1794656334": "offline",
         "1794733077": "online",
         "1795134881": "offline",
-        "1795547916": "online"
+        "1795547916": "online",
+        "1796473438": "offline"
       },
       "bitnet.outsidethebox.top:50004": {
         "1792993807": "offline",
@@ -823,7 +829,8 @@
         "1794471816": "offline",
         "1794724948": "online",
         "1795134881": "offline",
-        "1796057824": "online"
+        "1796057824": "online",
+        "1796473438": "offline"
       }
     }
   },
@@ -1408,13 +1415,16 @@
         }
       },
       "cat-electrum1.tbtechvn.com:50001": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1796473438": "online"
       },
       "cat-electrum1.tbtechvn.com:51001": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1796473438": "online"
       },
       "cat-electrum1.tbtechvn.com:52001": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1796473438": "online"
       },
       "cat-electrum2.tbtechvn.com:50001": {
         "1792993807": "online"
@@ -5721,7 +5731,8 @@
       "wss://harmony-0.drpc.org": {
         "1793026562": "online",
         "1794471816": "offline",
-        "1795345289": "online"
+        "1795345289": "online",
+        "1796473438": "offline"
       }
     }
   },
@@ -5918,10 +5929,12 @@
         "1796309109": "online"
       },
       "pepewx3.duckdns.org:50002": {
-        "1796309109": "offline"
+        "1796309109": "offline",
+        "1796473438": "online"
       },
       "pepewx3.duckdns.org:50004": {
-        "1796309109": "offline"
+        "1796309109": "offline",
+        "1796473438": "online"
       }
     }
   },
@@ -7074,7 +7087,8 @@
         "1795014970": "offline",
         "1795347363": "online",
         "1796057824": "offline",
-        "1796238430": "online"
+        "1796238430": "online",
+        "1796473438": "offline"
       },
       "https://tron.rpc.sentio.xyz": {
         "1792993807": "offline",
@@ -7107,7 +7121,8 @@
         "1795014970": "offline",
         "1795347363": "online",
         "1796057824": "offline",
-        "1796238430": "online"
+        "1796238430": "online",
+        "1796473438": "offline"
       },
       "wss://tron.rpc.sentio.xyz": {
         "1793026562": "online",
