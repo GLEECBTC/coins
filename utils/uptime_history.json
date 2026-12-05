@@ -258,7 +258,8 @@
       },
       "wss://avalanche.drpc.org": {
         "1792993807": "online",
-        "1796473438": "offline"
+        "1796473438": "offline",
+        "1796490988": "online"
       }
     }
   },
@@ -3351,7 +3352,8 @@
     },
     "by_server": {
       "electrumx.runonflux.io:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796490988": "offline"
       },
       "electrumx.runonflux.io:50004": {
         "1792993807": "offline"
@@ -5074,6 +5076,25 @@
       }
     }
   },
+  "MEOWS": {
+    "all": {
+      "1796490988": "online"
+    },
+    "by_server": {
+      "electrum1.kittehcoin.ca:50002": {
+        "1796490988": "online"
+      },
+      "electrum1.kittehcoin.ca:50004": {
+        "1796490988": "online"
+      },
+      "electrum2.kittehcoin.ca:50002": {
+        "1796490988": "online"
+      },
+      "electrum2.kittehcoin.ca:50004": {
+        "1796490988": "online"
+      }
+    }
+  },
   "MEWC": {
     "all": {
       "1792993807": "online"
@@ -5732,7 +5753,8 @@
         "1793026562": "online",
         "1794471816": "offline",
         "1795345289": "online",
-        "1796473438": "offline"
+        "1796473438": "offline",
+        "1796490988": "online"
       }
     }
   },
@@ -7088,7 +7110,8 @@
         "1795347363": "online",
         "1796057824": "offline",
         "1796238430": "online",
-        "1796473438": "offline"
+        "1796473438": "offline",
+        "1796490988": "online"
       },
       "https://tron.rpc.sentio.xyz": {
         "1792993807": "offline",
@@ -7122,7 +7145,8 @@
         "1795347363": "online",
         "1796057824": "offline",
         "1796238430": "online",
-        "1796473438": "offline"
+        "1796473438": "offline",
+        "1796490988": "online"
       },
       "wss://tron.rpc.sentio.xyz": {
         "1793026562": "online",
