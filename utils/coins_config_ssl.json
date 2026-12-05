@@ -4305,20 +4305,29 @@
         },
         "electrum": [
             {
+                "url": "bit-e.minethepla.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
+                "url": "bit-e.outsidethebox.top:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "def#4726"
+                    }
+                ]
+            },
+            {
                 "url": "bitn-electrumx.wattxchange.app:50012",
                 "protocol": "SSL",
                 "contact": [
                     {
                         "discord": "nucash"
-                    }
-                ]
-            },
-            {
-                "url": "bitnet.outsidethebox.top:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "def#4726"
                     }
                 ]
             }
@@ -6849,6 +6858,15 @@
             "github": "https://github.com/CatcoinCore"
         },
         "electrum": [
+            {
+                "url": "cat-electrum1.tbtechvn.com:51001",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "349778454872588299"
+                    }
+                ]
+            },
             {
                 "url": "cat-electrum2.tbtechvn.com:51001",
                 "protocol": "SSL",
@@ -25279,6 +25297,15 @@
                         "discord": "925046926607515678"
                     }
                 ]
+            },
+            {
+                "url": "pepewx3.duckdns.org:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "1495442044640952366"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -31954,10 +31981,6 @@
             },
             {
                 "url": "https://tron.api.pocket.network"
-            },
-            {
-                "url": "https://tron.drpc.org",
-                "ws_url": "wss://tron.drpc.org"
             },
             {
                 "url": "https://tron.rpc.sentio.xyz",
@@ -41728,7 +41751,7 @@
         },
         "derivation_path": "m/44'/5718349'",
         "links": {
-            "github": "https://github.com/wamcoin-Project/wam-coin",
+            "github": "https://github.com/wam-coin/wamcore",
             "homepage": "https://wamcoin.org"
         },
         "electrum": [
