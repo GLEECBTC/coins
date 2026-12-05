@@ -1,4 +1,10 @@
 {
+  "https://explorer.kittehcoin.ca/": {
+    "explorer_tx_url": "tx/",
+    "explorer_address_url": "address/",
+    "explorer_block_url": "block/"
+  },
+
 	"https://explorer1.5trat.net/explorer/": {
 		"explorer_tx_url": "tx/",
 		"explorer_block_url": "block/",
