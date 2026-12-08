@@ -16,7 +16,7 @@
     "contact": [{"telegram": "@fsmv0"}]
   },
   {
-    "url": "xrg_ful.googol.cash:52138",
+    "url": "xrg-ful.googol.cash:52138",
     "protocol": "SSL",
     "disable_cert_verification": true
   }
