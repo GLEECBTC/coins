@@ -2,8 +2,14 @@
   "1INCH-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -13,8 +19,14 @@
   "AAVE-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -349,8 +361,14 @@
   "BAL-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -360,8 +378,14 @@
   "BAT-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -820,7 +844,8 @@
         "1794733077": "online",
         "1795134881": "offline",
         "1795547916": "online",
-        "1796473438": "offline"
+        "1796473438": "offline",
+        "1796702149": "online"
       },
       "bitnet.outsidethebox.top:50004": {
         "1792993807": "offline",
@@ -831,7 +856,8 @@
         "1794724948": "online",
         "1795134881": "offline",
         "1796057824": "online",
-        "1796473438": "offline"
+        "1796473438": "offline",
+        "1796702149": "online"
       }
     }
   },
@@ -1071,6 +1097,9 @@
       },
       "btc.electrum2.cipig.net:30000": {
         "1792993807": "online"
+      },
+      "electrum.coinfroggy.com:50002": {
+        "1796702149": "online"
       }
     }
   },
@@ -1117,6 +1146,9 @@
       },
       "btc.electrum2.cipig.net:30000": {
         "1792993807": "online"
+      },
+      "electrum.coinfroggy.com:50002": {
+        "1796702149": "online"
       }
     }
   },
@@ -1562,26 +1594,95 @@
   },
   "CHIPS": {
     "all": {
-      "1792993807": "online"
+      "1792993807": "online",
+      "1796702149": "offline"
     },
     "by_server": {
+      "_metadata": {
+        "chips.electrum1.cipig.net:10012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum1.cipig.net:20012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum1.cipig.net:30012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum2.cipig.net:10012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum2.cipig.net:20012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "chips.electrum2.cipig.net:30012": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        }
+      },
       "chips.electrum1.cipig.net:10012": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796702149": "offline"
       },
       "chips.electrum1.cipig.net:20012": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796702149": "offline"
       },
       "chips.electrum1.cipig.net:30012": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796702149": "offline"
       },
       "chips.electrum2.cipig.net:10012": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796702149": "offline"
       },
       "chips.electrum2.cipig.net:20012": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796702149": "offline"
       },
       "chips.electrum2.cipig.net:30012": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796702149": "offline"
       }
     }
   },
@@ -1643,25 +1744,34 @@
       "electrum2.mooo.com:10007": {
         "1792993807": "offline",
         "1793026562": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796702149": "online"
       },
       "electrum2.mooo.com:10008": {
         "1792993807": "offline",
         "1793026562": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796702149": "online"
       },
       "electrum2.mooo.com:10009": {
         "1792993807": "offline",
         "1793026562": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796702149": "online"
       }
     }
   },
   "CHZ-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -1758,8 +1868,14 @@
   "COMP-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -1856,8 +1972,14 @@
   "CRO-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -1867,8 +1989,14 @@
   "CRV-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -2525,8 +2653,14 @@
   "DODO-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -2788,8 +2922,14 @@
   "ENJ-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -2807,6 +2947,9 @@
         "1792993807": "online",
         "1793516861": "offline",
         "1793553574": "online"
+      },
+      "https://rpc.classix.dev": {
+        "1796702149": "online"
       },
       "https://rpc.etcmc.xyz": {
         "1792993807": "online"
@@ -2855,8 +2998,14 @@
   "ETH-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -3348,7 +3497,8 @@
   },
   "FLUX": {
     "all": {
-      "1792993807": "online"
+      "1792993807": "online",
+      "1796702149": "offline"
     },
     "by_server": {
       "electrumx.runonflux.io:50001": {
@@ -3362,7 +3512,8 @@
         "1792993807": "offline",
         "1793026562": "online",
         "1793553574": "offline",
-        "1794724948": "online"
+        "1794724948": "online",
+        "1796702149": "offline"
       },
       "electrumx2.runonflux.io:50004": {
         "1792993807": "offline"
@@ -3579,8 +3730,14 @@
   "GRT-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -4286,8 +4443,14 @@
   "KCS": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -4780,8 +4943,14 @@
   "LINK-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -4806,6 +4975,12 @@
         "1795345289": "offline",
         "1795547916": "online",
         "1795901211": "offline"
+      },
+      "electrum-ltc.petrkr.net:60002": {
+        "1796702149": "online"
+      },
+      "litecoin.stackwallet.com:20063": {
+        "1796702149": "online"
       },
       "ltc.electrum1.cipig.net:10063": {
         "1792993807": "online"
@@ -4845,6 +5020,12 @@
         "1795345289": "offline",
         "1795547916": "online",
         "1795901211": "offline"
+      },
+      "electrum-ltc.petrkr.net:60002": {
+        "1796702149": "online"
+      },
+      "litecoin.stackwallet.com:20063": {
+        "1796702149": "online"
       },
       "ltc.electrum1.cipig.net:10063": {
         "1792993807": "online"
@@ -4918,8 +5099,14 @@
   "MANA-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -5157,8 +5344,14 @@
   "MKR-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -5279,18 +5472,26 @@
         "1792993807": "offline"
       },
       "https://moonriver.api.onfinality.io/public": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796702149": "offline"
       },
       "https://moonriver.drpc.org": {
         "1793026562": "online",
         "1796238430": "offline"
       },
+      "https://rpc.api.moonriver.moonbeam.network": {
+        "1796702149": "online"
+      },
       "wss://moonriver.api.onfinality.io/public-ws": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796702149": "offline"
       },
       "wss://moonriver.drpc.org": {
         "1793026562": "online",
         "1796238430": "offline"
+      },
+      "wss://wss.api.moonriver.moonbeam.network": {
+        "1796702149": "online"
       }
     }
   },
@@ -5470,23 +5671,32 @@
       },
       "electrum2.mooo.com:10001": {
         "1792993807": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796702149": "online"
       },
       "electrum2.mooo.com:10002": {
         "1792993807": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796702149": "online"
       },
       "electrum2.mooo.com:10003": {
         "1792993807": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796702149": "online"
       }
     }
   },
   "NEXO-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -6122,8 +6332,14 @@
   "QNT-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -6662,8 +6878,14 @@
   "SHIB-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -6689,8 +6911,14 @@
   "SNX-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -6700,8 +6928,14 @@
   "SUSHI-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -6897,26 +7131,30 @@
       "1792993807": "online",
       "1793553574": "offline",
       "1793717199": "online",
-      "1796238430": "offline"
+      "1796238430": "offline",
+      "1796702149": "online"
     },
     "by_server": {
       "1.eu.tokel.electrum.dexstats.info:10077": {
         "1792993807": "online",
         "1793553574": "offline",
         "1793717199": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796702149": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:11077": {
         "1792993807": "online",
         "1793553574": "offline",
         "1793717199": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796702149": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:9077": {
         "1792993807": "online",
         "1793553574": "offline",
         "1793717199": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796702149": "online"
       },
       "2.eu.tokel.electrum.dexstats.info:10077": {
         "1792993807": "offline"
@@ -7173,8 +7411,14 @@
   "TUSD-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -7291,8 +7535,14 @@
   "UNI-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -7350,8 +7600,14 @@
   "USDC-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -7461,8 +7717,14 @@
   "USDT-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
@@ -8297,8 +8559,14 @@
   "YFI-KRC20": {
     "all": {},
     "by_server": {
+      "https://321.rpc.thirdweb.com": {
+        "1796702149": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
+      },
+      "https://kcs-mainnet.gateway.tatum.io": {
+        "1796702149": "online"
       },
       "https://rpc-mainnet.kcc.network": {
         "1792993807": "online"
