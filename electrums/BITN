@@ -16,14 +16,6 @@
     ]
   },
   {
-    "url": "bit-e.outsidethebox.top:50002",
-    "protocol": "SSL",
-    "ws_url": "bit-e.outsidethebox.top:50004",
-    "contact": [
-      { "discord": "def#4726" }
-    ]
-  },
-  {
     "url": "bitn-electrumx.wattxchange.app:50012",
     "protocol": "SSL",
     "ws_url": "bitn-electrumx.wattxchange.app:50014",
