@@ -6,6 +6,12 @@
       "url": "https://rpc-mainnet.kcc.network"
     },
     {
+      "url": "https://kcs-mainnet.gateway.tatum.io"
+    },
+    {
+      "url": "https://321.rpc.thirdweb.com"
+    },
+    {
       "url": "https://kcc-rpc.com"
     }
   ]
