@@ -8,10 +8,5 @@
         "url": "electrum.terracoin.io:50001",
         "protocol": "TCP",
         "ws_url": "electrum.terracoin.io:50004"
-    },
-    {
-        "url": "electrum.southofheaven.ca:50001",
-        "protocol": "TCP",
-        "ws_url": "electrum.southofheaven.ca:50004"
     }
 ]
