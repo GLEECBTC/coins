@@ -56,8 +56,7 @@
     "ws_url": "blackie.c3-soft.com:57004"
   },
   {
-    "url": "0xrpc.io:50002",
-    "protocol": "SSL",
-    "ws_url": "0xrpc.io:50004"
+    "url": "electrum.coinfroggy.com:50002",
+    "protocol": "SSL"
   }
 ]
