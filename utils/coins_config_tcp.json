@@ -6812,7 +6812,7 @@
         "name": "Cascoin",
         "coinpaprika_id": "cas-cascoin",
         "coingecko_id": "",
-        "livecoinwatch_id": "",
+        "livecoinwatch_id": "____CAS",
         "explorer_url": "https://casplorer.com/",
         "explorer_tx_url": "tx/",
         "explorer_address_url": "address/",
