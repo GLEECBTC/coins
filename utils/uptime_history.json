@@ -1595,7 +1595,8 @@
   "CHIPS": {
     "all": {
       "1792993807": "online",
-      "1796702149": "offline"
+      "1796702149": "offline",
+      "1796891878": "online"
     },
     "by_server": {
       "_metadata": {
@@ -1662,27 +1663,33 @@
       },
       "chips.electrum1.cipig.net:10012": {
         "1792993807": "online",
-        "1796702149": "offline"
+        "1796702149": "offline",
+        "1796891878": "online"
       },
       "chips.electrum1.cipig.net:20012": {
         "1792993807": "online",
-        "1796702149": "offline"
+        "1796702149": "offline",
+        "1796891878": "online"
       },
       "chips.electrum1.cipig.net:30012": {
         "1792993807": "online",
-        "1796702149": "offline"
+        "1796702149": "offline",
+        "1796891878": "online"
       },
       "chips.electrum2.cipig.net:10012": {
         "1792993807": "online",
-        "1796702149": "offline"
+        "1796702149": "offline",
+        "1796891878": "online"
       },
       "chips.electrum2.cipig.net:20012": {
         "1792993807": "online",
-        "1796702149": "offline"
+        "1796702149": "offline",
+        "1796891878": "online"
       },
       "chips.electrum2.cipig.net:30012": {
         "1792993807": "online",
-        "1796702149": "offline"
+        "1796702149": "offline",
+        "1796891878": "online"
       }
     }
   },
@@ -5474,7 +5481,8 @@
       "https://moonriver.api.onfinality.io/public": {
         "1792993807": "online",
         "1796702149": "offline",
-        "1796705359": "online"
+        "1796705359": "online",
+        "1796891878": "offline"
       },
       "https://moonriver.drpc.org": {
         "1793026562": "online",
@@ -5486,7 +5494,8 @@
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1792993807": "online",
         "1796702149": "offline",
-        "1796705359": "online"
+        "1796705359": "online",
+        "1796891878": "offline"
       },
       "wss://moonriver.drpc.org": {
         "1793026562": "online",
