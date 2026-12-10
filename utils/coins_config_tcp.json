@@ -5718,7 +5718,6 @@
         "segwit": true,
         "bech32_hrp": "bc",
         "txfee": 0,
-        "estimate_fee_mode": "ECONOMICAL",
         "mm2": 1,
         "required_confirmations": 1,
         "avg_blocktime": 600,
@@ -5797,7 +5796,6 @@
         },
         "orderbook_ticker": "BTC",
         "txfee": 0,
-        "estimate_fee_mode": "ECONOMICAL",
         "mm2": 1,
         "required_confirmations": 1,
         "avg_blocktime": 600,
@@ -23257,6 +23255,14 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://moonriver.api.onfinality.io/public",
+                "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://moonriver.drpc.org",
+                "ws_url": "wss://moonriver.drpc.org"
+            },
+            {
                 "url": "https://rpc.api.moonriver.moonbeam.network",
                 "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
@@ -31823,7 +31829,6 @@
         "segwit": true,
         "bech32_hrp": "tb",
         "txfee": 0,
-        "estimate_fee_mode": "ECONOMICAL",
         "mm2": 1,
         "required_confirmations": 0,
         "protocol": {
@@ -31870,7 +31875,6 @@
         },
         "orderbook_ticker": "tBTC",
         "txfee": 0,
-        "estimate_fee_mode": "ECONOMICAL",
         "mm2": 1,
         "required_confirmations": 0,
         "protocol": {

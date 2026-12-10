@@ -5482,11 +5482,13 @@
         "1792993807": "online",
         "1796702149": "offline",
         "1796705359": "online",
-        "1796891878": "offline"
+        "1796891878": "offline",
+        "1796894648": "online"
       },
       "https://moonriver.drpc.org": {
         "1793026562": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796894648": "online"
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796702149": "online"
@@ -5495,11 +5497,13 @@
         "1792993807": "online",
         "1796702149": "offline",
         "1796705359": "online",
-        "1796891878": "offline"
+        "1796891878": "offline",
+        "1796894648": "online"
       },
       "wss://moonriver.drpc.org": {
         "1793026562": "online",
-        "1796238430": "offline"
+        "1796238430": "offline",
+        "1796894648": "online"
       },
       "wss://wss.api.moonriver.moonbeam.network": {
         "1796702149": "online"
