@@ -95,6 +95,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -106,10 +110,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -515,6 +515,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -526,10 +530,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -787,6 +787,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -798,10 +802,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -848,6 +848,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -859,10 +863,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1017,6 +1017,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -1028,10 +1032,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1288,6 +1288,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -1299,10 +1303,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1508,6 +1508,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -1519,10 +1523,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1662,8 +1662,8 @@
             "https://electrum2.cipig.net:9447"
         ],
         "light_wallet_d_servers_wss": [
-            "https://electrum1.cipig.net:19447",
-            "https://electrum2.cipig.net:19447"
+            "https://arrr.electrum1.cipig.net:19447",
+            "https://arrr.electrum2.cipig.net:19447"
         ],
         "asset": "PIRATE",
         "fname": "Pirate",
@@ -1773,6 +1773,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -1784,10 +1788,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1922,6 +1922,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -1933,10 +1937,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2241,6 +2241,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -2252,10 +2256,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2538,6 +2538,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -2549,10 +2553,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2651,6 +2651,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -2662,10 +2666,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2812,6 +2812,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -2823,10 +2827,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3030,6 +3030,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -3041,10 +3045,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3091,6 +3091,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -3102,10 +3106,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3318,6 +3318,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -3329,10 +3333,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3880,6 +3880,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -3891,10 +3895,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4045,6 +4045,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -4056,10 +4060,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4168,6 +4168,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -4179,10 +4183,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4565,6 +4565,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -4576,10 +4580,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4810,6 +4810,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -4821,10 +4825,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5011,6 +5011,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -5022,10 +5026,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5342,6 +5342,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -5353,10 +5357,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5863,6 +5863,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -5874,10 +5878,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5986,6 +5986,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -5997,10 +6001,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6220,6 +6220,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -6231,10 +6235,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6539,6 +6539,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -6550,10 +6554,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6760,6 +6760,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -6771,10 +6775,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7288,6 +7288,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -7299,10 +7303,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7401,6 +7401,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -7412,10 +7416,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7594,6 +7594,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -7605,10 +7609,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7859,6 +7859,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -7870,10 +7874,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7975,6 +7975,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -7986,10 +7990,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8691,6 +8691,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -8702,10 +8706,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8746,6 +8746,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -8757,10 +8761,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8974,6 +8974,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -8985,10 +8989,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9570,6 +9570,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -9581,10 +9585,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9829,6 +9829,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -9840,10 +9844,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10044,6 +10044,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -10055,10 +10059,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10156,6 +10156,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -10167,10 +10171,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10623,6 +10623,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -10634,10 +10638,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10722,6 +10722,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -10733,10 +10737,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10783,6 +10783,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -10794,10 +10798,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10967,6 +10967,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -10978,10 +10982,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11028,6 +11028,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -11039,10 +11043,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11526,6 +11526,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -11537,10 +11541,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11633,6 +11633,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -11644,10 +11648,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11913,6 +11913,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -11924,10 +11928,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12951,6 +12951,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -12962,10 +12966,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13115,6 +13115,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -13126,10 +13130,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13230,6 +13230,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -13241,10 +13245,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13420,6 +13420,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -13431,10 +13435,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13782,6 +13782,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -13793,10 +13797,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13945,6 +13945,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -13956,10 +13960,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14054,6 +14054,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -14065,10 +14069,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14224,6 +14224,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -14235,10 +14239,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14412,6 +14412,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -14423,10 +14427,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14532,6 +14532,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -14543,10 +14547,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14964,6 +14964,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -14975,10 +14979,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15023,6 +15023,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -15034,10 +15038,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15085,6 +15085,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -15096,10 +15100,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15438,6 +15438,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -15449,10 +15453,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15494,6 +15494,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -15505,10 +15509,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16145,6 +16145,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -16156,10 +16160,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16510,6 +16510,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -16521,10 +16525,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16677,6 +16677,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -16688,10 +16692,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17112,6 +17112,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -17123,10 +17127,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17381,6 +17381,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -17392,10 +17396,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17496,6 +17496,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -17507,10 +17511,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17610,6 +17610,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -17621,10 +17625,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17671,6 +17671,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -17682,10 +17686,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17826,6 +17826,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -17837,10 +17841,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17942,6 +17942,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -17953,10 +17957,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18113,6 +18113,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -18124,10 +18128,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18426,6 +18426,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -18437,10 +18441,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18605,6 +18605,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -18616,10 +18620,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18721,6 +18721,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -18732,10 +18736,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18848,6 +18848,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -18859,10 +18863,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18946,6 +18946,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -18957,10 +18961,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19175,6 +19175,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -19186,10 +19190,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19633,6 +19633,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -19644,10 +19648,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20065,6 +20065,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -20076,10 +20080,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20228,6 +20228,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -20239,10 +20243,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20284,6 +20284,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -20295,10 +20299,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20405,6 +20405,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -20416,10 +20420,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20579,6 +20579,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -20590,10 +20594,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20743,6 +20743,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -20754,10 +20758,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21070,6 +21070,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -21081,10 +21085,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21230,6 +21230,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -21241,10 +21245,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21515,6 +21515,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -21526,10 +21530,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22113,6 +22113,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -22124,10 +22128,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22223,6 +22223,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -22234,10 +22238,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22333,6 +22333,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -22344,10 +22348,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22664,6 +22664,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -22675,10 +22679,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23335,6 +23335,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -23346,10 +23350,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23396,6 +23396,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -23407,10 +23411,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23525,6 +23525,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -23536,10 +23540,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24079,6 +24079,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -24090,10 +24094,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24260,6 +24260,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -24271,10 +24275,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24376,6 +24376,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -24387,10 +24391,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24653,6 +24653,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -24664,10 +24668,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25172,6 +25172,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -25183,10 +25187,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25288,6 +25288,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -25299,10 +25303,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25993,6 +25993,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -26004,10 +26008,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26372,6 +26372,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -26383,10 +26387,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26848,6 +26848,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -26859,10 +26863,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28701,6 +28701,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -28712,10 +28716,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28999,6 +28999,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -29010,10 +29014,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29173,6 +29173,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -29184,10 +29188,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29235,6 +29235,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -29246,10 +29250,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29402,6 +29402,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -29413,10 +29417,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29621,6 +29621,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -29632,10 +29636,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29891,6 +29891,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -29902,10 +29906,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30058,6 +30058,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -30069,10 +30073,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30328,6 +30328,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -30339,10 +30343,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30546,6 +30546,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -30557,10 +30561,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30601,6 +30601,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -30612,10 +30616,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30815,6 +30815,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -30826,10 +30830,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31332,6 +31332,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -31343,10 +31347,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31848,6 +31848,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -31859,10 +31863,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32007,6 +32007,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -32018,10 +32022,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32112,6 +32112,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -32123,10 +32127,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32432,6 +32432,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -32443,10 +32447,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32595,6 +32595,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -32606,10 +32610,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32868,6 +32868,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -32879,10 +32883,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33359,6 +33359,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -33370,10 +33374,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33629,6 +33629,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -33640,10 +33644,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33906,6 +33906,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -33917,10 +33921,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34497,6 +34497,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -34508,10 +34512,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34664,6 +34664,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -34675,10 +34679,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35152,6 +35152,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -35163,10 +35167,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35652,6 +35652,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -35663,10 +35667,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35928,6 +35928,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -35939,10 +35943,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36180,6 +36180,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -36191,10 +36195,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36457,6 +36457,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -36468,10 +36472,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36725,6 +36725,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -36736,10 +36740,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37216,6 +37216,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -37227,10 +37231,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37383,6 +37383,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -37394,10 +37398,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37759,6 +37759,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -37770,10 +37774,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37987,6 +37987,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -37998,10 +38002,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38156,6 +38156,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -38167,10 +38171,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38558,6 +38558,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -38569,10 +38573,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38893,6 +38893,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -38904,10 +38908,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38995,6 +38995,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -39006,10 +39010,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39180,6 +39180,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -39191,10 +39195,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39348,6 +39348,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -39359,10 +39363,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39566,6 +39566,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -39577,10 +39581,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39838,6 +39838,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -39849,10 +39853,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40350,6 +40350,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -40361,10 +40365,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40460,6 +40460,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -40471,10 +40475,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41729,6 +41729,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -41740,10 +41744,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41839,6 +41839,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -41850,10 +41854,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42233,6 +42233,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -42244,10 +42248,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42599,6 +42599,10 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
                 "url": "https://bsc-dataseed1.ninicoin.io"
             },
             {
@@ -42610,10 +42614,6 @@
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc1.cipig.net:18655",
-                "ws_url": "wss://bsc1.cipig.net:38655"
             }
         ],
         "token_address_url": "tokentxns?a=",

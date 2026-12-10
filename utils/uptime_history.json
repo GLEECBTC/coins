@@ -936,6 +936,9 @@
   "BNB": {
     "all": {},
     "by_server": {
+      "https://bnb.electrum1.cipig.net:18655": {
+        "1796911021": "online"
+      },
       "https://bsc-dataseed1.ninicoin.io": {
         "1792993807": "online"
       },
@@ -950,6 +953,9 @@
       },
       "https://bsc1.cipig.net:18655": {
         "1792993807": "online"
+      },
+      "wss://bnb.electrum1.cipig.net:38655": {
+        "1796911021": "online"
       },
       "wss://bsc-rpc.publicnode.com": {
         "1792993807": "online"
@@ -5443,6 +5449,9 @@
       },
       "mona.electrum1.cipig.net:30071": {
         "1795957083": "online"
+      },
+      "mona.electrum2.cipig.net:30071": {
+        "1796911021": "online"
       }
     }
   },
@@ -5469,6 +5478,9 @@
       },
       "mona.electrum1.cipig.net:30071": {
         "1795957083": "online"
+      },
+      "mona.electrum2.cipig.net:30071": {
+        "1796911021": "online"
       }
     }
   },
