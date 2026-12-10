@@ -16,8 +16,8 @@
             "ws_url": "wss://bsc-rpc.publicnode.com"
         },
         {
-            "url": "https://bsc1.cipig.net:18655",
-            "ws_url": "wss://bsc1.cipig.net:38655"
+            "url": "https://bnb.electrum1.cipig.net:18655",
+            "ws_url": "wss://bnb.electrum1.cipig.net:38655"
         }
     ]
 }
