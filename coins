@@ -4442,25 +4442,6 @@
     }
   },
   {
-    "coin": "EMC2",
-    "name": "einsteinium",
-    "fname": "Einsteinium",
-    "sign_message_prefix": "Einsteinium Signed Message:\n",
-    "rpcport": 41879,
-    "pubtype": 33,
-    "p2shtype": 5,
-    "wiftype": 176,
-    "txfee": 100000,
-    "dust": 54600,
-    "mm2": 1,
-    "required_confirmations": 5,
-    "avg_blocktime": 60,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/41'"
-  },
-  {
     "coin": "ENA-ERC20",
     "name": "ena_erc20",
     "fname": "Ethena",
