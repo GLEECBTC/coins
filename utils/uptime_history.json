@@ -951,8 +951,17 @@
       "https://bsc-rpc.publicnode.com": {
         "1792993807": "online"
       },
+      "https://bsc.blockrazor.xyz": {
+        "1797011372": "online"
+      },
+      "https://bsc.rpc.blxrbdn.com": {
+        "1797011372": "online"
+      },
       "https://bsc1.cipig.net:18655": {
         "1792993807": "online"
+      },
+      "https://rpc-bsc.48.club": {
+        "1797011372": "online"
       },
       "wss://bnb.electrum1.cipig.net:38655": {
         "1796911021": "online"
@@ -1022,6 +1031,18 @@
       "1796028985": "online"
     },
     "by_server": {
+      "_metadata": {
+        "neptune.api.sv:50001": {
+          "contact": [
+            {
+              "github": "www-satoshi-io"
+            },
+            {
+              "twitter": "SatoshiSupport"
+            }
+          ]
+        }
+      },
       "electrum.api.sv:50001": {
         "1796028985": "online"
       },
@@ -1029,7 +1050,8 @@
         "1796028985": "online"
       },
       "neptune.api.sv:50001": {
-        "1796028985": "online"
+        "1796028985": "online",
+        "1797011372": "offline"
       },
       "sv.electrumr.sv:50001": {
         "1796028985": "online"
@@ -1832,7 +1854,8 @@
   },
   "CLC": {
     "all": {
-      "1792993807": "offline"
+      "1792993807": "offline",
+      "1797011372": "online"
     },
     "by_server": {
       "_metadata": {
@@ -1868,10 +1891,12 @@
         }
       },
       "v2.cryptocollider.com:10001": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1797011372": "online"
       },
       "v2.cryptocollider.com:5001": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1797011372": "online"
       },
       "v2.cryptocollider.com:8443": {
         "1792993807": "offline"
@@ -5509,7 +5534,8 @@
         "1796894648": "online"
       },
       "https://rpc.api.moonriver.moonbeam.network": {
-        "1796702149": "online"
+        "1796702149": "online",
+        "1797011372": "offline"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -5524,7 +5550,8 @@
         "1796894648": "online"
       },
       "wss://wss.api.moonriver.moonbeam.network": {
-        "1796702149": "online"
+        "1796702149": "online",
+        "1797011372": "offline"
       }
     }
   },
@@ -6012,7 +6039,8 @@
       },
       "https://rpc.cosmos.directory/osmosis": {
         "1792993807": "online",
-        "1796957790": "offline"
+        "1796957790": "offline",
+        "1797011372": "online"
       },
       "https://rpc.osmosis.zone": {
         "1792993807": "online"
@@ -7721,7 +7749,8 @@
         "1793717199": "online",
         "1794359738": "offline",
         "1794380539": "online",
-        "1796957790": "offline"
+        "1796957790": "offline",
+        "1797011372": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -8139,7 +8168,8 @@
         "1793717199": "online",
         "1794359738": "offline",
         "1794380539": "online",
-        "1796957790": "offline"
+        "1796957790": "offline",
+        "1797011372": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
