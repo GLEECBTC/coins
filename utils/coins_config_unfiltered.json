@@ -96,17 +96,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -514,17 +514,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -794,17 +794,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -855,17 +855,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1024,17 +1024,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1296,17 +1296,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1517,17 +1517,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1830,17 +1830,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1979,17 +1979,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2360,17 +2360,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2741,17 +2741,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2854,17 +2854,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3013,17 +3013,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3231,17 +3231,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3292,17 +3292,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3516,17 +3516,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4228,17 +4228,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4393,17 +4393,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4552,17 +4552,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5084,17 +5084,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5413,17 +5413,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5653,17 +5653,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5988,17 +5988,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6281,18 +6281,6 @@
                         "github": "gorillapool"
                     }
                 ]
-            },
-            {
-                "url": "neptune.api.sv:50001",
-                "contact": [
-                    {
-                        "github": "www-satoshi-io"
-                    },
-                    {
-                        "twitter": "SatoshiSupport"
-                    }
-                ],
-                "protocol": "TCP"
             },
             {
                 "url": "sv.electrumr.sv:50001",
@@ -6714,17 +6702,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6864,17 +6852,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7276,17 +7264,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7661,17 +7649,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7882,17 +7870,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8504,17 +8492,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8618,17 +8606,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8931,17 +8919,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9228,8 +9216,32 @@
         },
         "derivation_path": "m/44'/141'",
         "trezor_coin": "Komodo",
-        "electrum": [],
-        "delisted": true,
+        "electrum": [
+            {
+                "url": "v2.cryptocollider.com:10001",
+                "contact": [
+                    {
+                        "email": "electrumx@cryptocollider.com"
+                    },
+                    {
+                        "discord": "collider#6160"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "v2.cryptocollider.com:5001",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "electrumx@cryptocollider.com"
+                    },
+                    {
+                        "discord": "collider#6160"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/"
     },
     "CLP-BEP20": {
@@ -9271,17 +9283,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9384,17 +9396,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10185,17 +10197,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10240,17 +10252,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10547,17 +10559,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11317,17 +11329,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11675,17 +11687,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12028,17 +12040,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12141,17 +12153,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12866,17 +12878,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12969,17 +12981,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13030,17 +13042,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13309,17 +13321,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13370,17 +13382,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13869,17 +13881,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13976,17 +13988,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14254,17 +14266,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15343,17 +15355,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15507,17 +15519,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15622,17 +15634,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15884,17 +15896,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16408,17 +16420,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16607,17 +16619,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16729,17 +16741,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16943,17 +16955,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17227,17 +17239,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17347,17 +17359,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17819,17 +17831,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17878,17 +17890,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17940,17 +17952,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18394,17 +18406,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18450,17 +18462,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19140,17 +19152,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19552,17 +19564,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19719,17 +19731,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20216,17 +20228,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20545,17 +20557,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20660,17 +20672,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20774,17 +20786,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20835,17 +20847,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20990,17 +21002,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21106,17 +21118,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21314,17 +21326,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21755,17 +21767,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21970,17 +21982,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22086,17 +22098,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22306,17 +22318,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22404,17 +22416,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22630,17 +22642,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23360,17 +23372,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23790,17 +23802,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23953,17 +23965,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24009,17 +24021,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24130,17 +24142,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24304,17 +24316,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24469,17 +24481,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24910,17 +24922,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25070,17 +25082,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25355,17 +25367,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26163,17 +26175,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26273,17 +26285,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26380,17 +26392,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26708,17 +26720,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27269,10 +27281,6 @@
             {
                 "url": "https://moonriver.drpc.org",
                 "ws_url": "wss://moonriver.drpc.org"
-            },
-            {
-                "url": "https://rpc.api.moonriver.moonbeam.network",
-                "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -27422,17 +27430,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27483,17 +27491,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27684,17 +27692,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28400,17 +28408,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28638,17 +28646,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28754,17 +28762,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29031,17 +29039,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29635,17 +29643,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29751,17 +29759,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30624,17 +30632,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31004,17 +31012,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31620,17 +31628,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33920,17 +33928,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34342,17 +34350,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34516,17 +34524,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34578,17 +34586,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34742,17 +34750,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34961,17 +34969,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35229,17 +35237,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35396,17 +35404,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35664,17 +35672,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35882,17 +35890,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35937,17 +35945,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36151,17 +36159,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36761,17 +36769,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37286,17 +37294,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37506,17 +37514,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37615,17 +37623,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37932,17 +37940,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38095,17 +38103,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38365,17 +38373,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38858,17 +38866,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39140,17 +39148,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39415,17 +39423,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40007,17 +40015,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40174,17 +40182,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40657,17 +40665,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41156,17 +41164,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41429,17 +41437,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41831,17 +41839,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42194,17 +42202,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42554,17 +42562,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43044,17 +43052,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43211,17 +43219,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43585,17 +43593,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43871,17 +43879,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44040,17 +44048,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44575,17 +44583,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44907,17 +44915,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45025,17 +45033,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45278,17 +45286,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45443,17 +45451,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45661,17 +45669,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45993,17 +46001,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46603,17 +46611,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46726,17 +46734,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48072,17 +48080,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48182,17 +48190,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48709,17 +48717,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48766,6 +48774,9 @@
             },
             {
                 "url": "https://osmosis.rpc.stakin-nodes.com"
+            },
+            {
+                "url": "https://rpc.cosmos.directory/osmosis"
             },
             {
                 "url": "https://rpc.osmosis.zone"
@@ -49101,17 +49112,17 @@
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
-                "url": "https://bsc-dataseed1.ninicoin.io"
-            },
-            {
-                "url": "https://bsc-dataseed2.defibit.io"
-            },
-            {
-                "url": "https://bsc-dataseed3.bnbchain.org"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.blockrazor.xyz"
+            },
+            {
+                "url": "https://bsc.rpc.blxrbdn.com"
+            },
+            {
+                "url": "https://rpc-bsc.48.club"
             }
         ],
         "token_address_url": "tokentxns?a=",
