@@ -3878,6 +3878,9 @@
   "HYPE": {
     "all": {},
     "by_server": {
+      "https://999.rpc.thirdweb.com": {
+        "1796957790": "online"
+      },
       "https://hyperevm.rpc.sentio.xyz": {
         "1792993807": "online"
       },
@@ -3891,6 +3894,9 @@
         "1794293453": "online",
         "1796003794": "offline",
         "1796028985": "online"
+      },
+      "https://rpc.hyperlend.finance": {
+        "1796957790": "online"
       },
       "https://rpc.hyperliquid.xyz/evm": {
         "1792993807": "online"
@@ -6005,7 +6011,8 @@
         "1792993807": "online"
       },
       "https://rpc.cosmos.directory/osmosis": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1796957790": "offline"
       },
       "https://rpc.osmosis.zone": {
         "1792993807": "online"
@@ -7713,7 +7720,8 @@
         "1793625583": "offline",
         "1793717199": "online",
         "1794359738": "offline",
-        "1794380539": "online"
+        "1794380539": "online",
+        "1796957790": "offline"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -8084,6 +8092,9 @@
       "https://gnosis.api.pocket.network": {
         "1792993807": "online"
       },
+      "https://gnosis.drpc.org": {
+        "1796957790": "online"
+      },
       "https://rpc.gnosischain.com": {
         "1792993807": "online"
       },
@@ -8093,6 +8104,9 @@
       "wss://gnosis.api.pocket.network": {
         "1792993807": "online",
         "1795134881": "offline"
+      },
+      "wss://gnosis.drpc.org": {
+        "1796957790": "online"
       },
       "wss://rpc.gnosischain.com/wss": {
         "1792993807": "online"
@@ -8124,7 +8138,8 @@
         "1793625583": "offline",
         "1793717199": "online",
         "1794359738": "offline",
-        "1794380539": "online"
+        "1794380539": "online",
+        "1796957790": "offline"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"

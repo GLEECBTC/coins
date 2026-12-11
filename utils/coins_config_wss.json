@@ -332,6 +332,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -998,6 +1002,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -1252,6 +1260,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -2398,6 +2410,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -4557,6 +4573,10 @@
                 "ws_url": "wss://gnosis.api.pocket.network"
             },
             {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
+            },
+            {
                 "url": "https://rpc.gnosischain.com",
                 "ws_url": "wss://rpc.gnosischain.com/wss"
             }
@@ -6513,6 +6533,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -7433,6 +7457,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -8912,6 +8940,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -9899,6 +9931,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10352,6 +10388,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -10607,6 +10647,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10844,6 +10888,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10944,6 +10992,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -13249,6 +13301,10 @@
                 "ws_url": "wss://gnosis.api.pocket.network"
             },
             {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
+            },
+            {
                 "url": "https://rpc.gnosischain.com",
                 "ws_url": "wss://rpc.gnosischain.com/wss"
             }
@@ -13847,6 +13903,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -14059,6 +14119,10 @@
                 "ws_url": "wss://gnosis.api.pocket.network"
             },
             {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
+            },
+            {
                 "url": "https://rpc.gnosischain.com",
                 "ws_url": "wss://rpc.gnosischain.com/wss"
             }
@@ -14157,6 +14221,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -14473,6 +14541,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -17872,6 +17944,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -18491,6 +18567,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -20608,6 +20688,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -22485,6 +22569,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -22738,6 +22826,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -23695,6 +23787,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -25616,6 +25712,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -26723,6 +26823,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -27118,6 +27222,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -28102,6 +28210,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -29929,6 +30041,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -30177,6 +30293,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -30812,6 +30932,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -31331,6 +31455,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -31481,6 +31609,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -32622,6 +32754,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -32933,6 +33069,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -33326,6 +33466,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -33562,6 +33706,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -35441,6 +35589,10 @@
             {
                 "url": "https://arbitrum-one-rpc.publicnode.com",
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
+            },
+            {
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -35636,6 +35788,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -37486,9 +37642,6 @@
             },
             {
                 "url": "https://osmosis.rpc.stakin-nodes.com"
-            },
-            {
-                "url": "https://rpc.cosmos.directory/osmosis"
             },
             {
                 "url": "https://rpc.osmosis.zone"

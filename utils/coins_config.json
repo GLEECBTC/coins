@@ -46,9 +46,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -363,9 +360,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -414,7 +408,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -1195,7 +1190,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -1467,7 +1463,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -2312,9 +2309,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -2919,7 +2913,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -2972,9 +2967,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -3415,9 +3407,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -4624,9 +4613,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -5898,6 +5884,10 @@
                 "ws_url": "wss://gnosis.api.pocket.network"
             },
             {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
+            },
+            {
                 "url": "https://rpc.gnosischain.com",
                 "ws_url": "wss://rpc.gnosischain.com/wss"
             }
@@ -6167,9 +6157,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -8576,7 +8563,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -9346,9 +9334,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -9996,7 +9981,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -10049,9 +10035,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -10454,9 +10437,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -12107,7 +12087,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -13564,7 +13545,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -14113,9 +14095,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -14167,7 +14146,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -14497,7 +14477,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -14602,9 +14583,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -14764,7 +14742,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -14868,6 +14847,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -17535,9 +17518,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -17747,6 +17727,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -18579,7 +18563,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -18638,9 +18623,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -18804,6 +18786,10 @@
                 "ws_url": "wss://gnosis.api.pocket.network"
             },
             {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
+            },
+            {
                 "url": "https://rpc.gnosischain.com",
                 "ws_url": "wss://rpc.gnosischain.com/wss"
             }
@@ -18907,7 +18893,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -19301,7 +19288,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -19354,9 +19342,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -20121,7 +20106,7 @@
         "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "nodes": [
             {
-                "url": "https://hyperevm.rpc.sentio.xyz"
+                "url": "https://999.rpc.thirdweb.com"
             },
             {
                 "url": "https://hyperliquid-rpc.publicnode.com"
@@ -20131,10 +20116,7 @@
                 "ws_url": "wss://hyperliquid.drpc.org"
             },
             {
-                "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
-                "url": "https://rpc.hypurrscan.io"
+                "url": "https://rpc.hyperlend.finance"
             }
         ],
         "explorer_block_url": "block/",
@@ -21225,9 +21207,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -22600,9 +22579,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -23666,9 +23642,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -23717,7 +23690,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -24446,7 +24420,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -26361,9 +26336,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -26689,9 +26661,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -27133,7 +27102,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -29562,7 +29532,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -29842,7 +29813,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -30984,7 +30956,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -33725,7 +33698,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -34724,9 +34698,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -35158,7 +35129,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -35211,9 +35183,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -35595,7 +35564,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -35648,9 +35618,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -36301,9 +36268,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -36856,7 +36820,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -37871,9 +37836,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -38252,9 +38214,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -38637,9 +38596,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -38798,9 +38754,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -39246,7 +39199,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -39351,9 +39305,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -39574,6 +39525,10 @@
                 "ws_url": "wss://gnosis.api.pocket.network"
             },
             {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
+            },
+            {
                 "url": "https://rpc.gnosischain.com",
                 "ws_url": "wss://rpc.gnosischain.com/wss"
             }
@@ -39616,7 +39571,7 @@
         "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "nodes": [
             {
-                "url": "https://hyperevm.rpc.sentio.xyz"
+                "url": "https://999.rpc.thirdweb.com"
             },
             {
                 "url": "https://hyperliquid-rpc.publicnode.com"
@@ -39626,10 +39581,7 @@
                 "ws_url": "wss://hyperliquid.drpc.org"
             },
             {
-                "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
-                "url": "https://rpc.hypurrscan.io"
+                "url": "https://rpc.hyperlend.finance"
             }
         ],
         "explorer_block_url": "block/"
@@ -40281,7 +40233,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -40325,7 +40278,7 @@
         "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "nodes": [
             {
-                "url": "https://hyperevm.rpc.sentio.xyz"
+                "url": "https://999.rpc.thirdweb.com"
             },
             {
                 "url": "https://hyperliquid-rpc.publicnode.com"
@@ -40335,10 +40288,7 @@
                 "ws_url": "wss://hyperliquid.drpc.org"
             },
             {
-                "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
-                "url": "https://rpc.hypurrscan.io"
+                "url": "https://rpc.hyperlend.finance"
             }
         ],
         "explorer_block_url": "block/"
@@ -40440,9 +40390,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -40878,7 +40825,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -41096,7 +41044,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -41155,9 +41104,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -41371,7 +41317,7 @@
         "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "nodes": [
             {
-                "url": "https://hyperevm.rpc.sentio.xyz"
+                "url": "https://999.rpc.thirdweb.com"
             },
             {
                 "url": "https://hyperliquid-rpc.publicnode.com"
@@ -41381,10 +41327,7 @@
                 "ws_url": "wss://hyperliquid.drpc.org"
             },
             {
-                "url": "https://hyperliquid.rpc.blxrbdn.com"
-            },
-            {
-                "url": "https://rpc.hypurrscan.io"
+                "url": "https://rpc.hyperlend.finance"
             }
         ],
         "explorer_block_url": "block/"
@@ -42670,7 +42613,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -42999,7 +42943,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -43052,9 +42997,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -43386,9 +43328,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -43437,7 +43376,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -43704,6 +43644,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -44748,9 +44692,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -45398,9 +45339,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -46114,7 +46052,8 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum-one.rpc.sentio.xyz"
+                "url": "https://arbitrum.drpc.org",
+                "ws_url": "wss://arbitrum.drpc.org"
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
@@ -46167,9 +46106,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -46328,6 +46264,10 @@
             {
                 "url": "https://gnosis.api.pocket.network",
                 "ws_url": "wss://gnosis.api.pocket.network"
+            },
+            {
+                "url": "https://gnosis.drpc.org",
+                "ws_url": "wss://gnosis.drpc.org"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -46847,9 +46787,6 @@
             {
                 "url": "https://avalanche.drpc.org",
                 "ws_url": "wss://avalanche.drpc.org"
-            },
-            {
-                "url": "https://avalanche.rpc.sentio.xyz"
             },
             {
                 "url": "https://avax.api.pocket.network"
@@ -48831,9 +48768,6 @@
                 "url": "https://osmosis.rpc.stakin-nodes.com"
             },
             {
-                "url": "https://rpc.cosmos.directory/osmosis"
-            },
-            {
                 "url": "https://rpc.osmosis.zone"
             }
         ],
@@ -49121,9 +49055,6 @@
                 "ws_url": "wss://avalanche.drpc.org"
             },
             {
-                "url": "https://avalanche.rpc.sentio.xyz"
-            },
-            {
                 "url": "https://avax.api.pocket.network"
             }
         ],
@@ -49285,10 +49216,6 @@
             {
                 "url": "electrum.tarcoin.org:50004",
                 "protocol": "WSS"
-            },
-            {
-                "url": "node1.electrum.tarcoin.org:50002",
-                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
@@ -49341,10 +49268,6 @@
             {
                 "url": "electrum.tarcoin.org:50004",
                 "protocol": "WSS"
-            },
-            {
-                "url": "node1.electrum.tarcoin.org:50002",
-                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/"
