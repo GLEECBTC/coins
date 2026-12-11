@@ -1,0 +1,24 @@
+[
+    {
+        "url": "pool.polarka.org:50002",
+        "protocol": "SSL",
+        "ws_url": "pool.polarka.org:50004",
+        "contact": [
+            {
+                "email": "bzafod@proton.me"
+            },
+            {
+                "github": "Polarka-monitor"
+            }
+        ]
+    },
+    {
+        "url": "electrum.tnexplore.com:50002",
+        "protocol": "SSL",
+        "contact": [
+            {
+                "gitlab": "ironfist-2000"
+            }
+        ]
+    }
+]
