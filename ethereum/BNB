@@ -3,13 +3,13 @@
     "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
     "rpc_nodes": [
         {
-            "url": "https://bsc-dataseed2.defibit.io"
+            "url": "https://bsc.blockrazor.xyz"
         },
         {
-            "url": "https://bsc-dataseed3.bnbchain.org"
+            "url": "https://rpc-bsc.48.club"
         },
         {
-            "url": "https://bsc-dataseed1.ninicoin.io"
+            "url": "https://bsc.rpc.blxrbdn.com"
         },
         {
             "url": "https://bsc-rpc.publicnode.com",
