@@ -11,6 +11,10 @@
             "ws_url": "wss://rpc.gnosischain.com/wss"
         },
         {
+            "url": "https://gnosis.drpc.org",
+            "ws_url": "wss://gnosis.drpc.org"
+        },
+        {
             "url": "https://gnosis-rpc.publicnode.com",
             "ws_url": "wss://gnosis-rpc.publicnode.com"
         }
