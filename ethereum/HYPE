@@ -3,10 +3,7 @@
   "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
   "rpc_nodes": [
     {
-      "url": "https://rpc.hypurrscan.io"
-    },
-    {
-      "url": "https://hyperevm.rpc.sentio.xyz"
+      "url": "https://999.rpc.thirdweb.com"
     },
     {
       "url": "https://hyperliquid.drpc.org",
@@ -16,7 +13,7 @@
       "url": "https://hyperliquid-rpc.publicnode.com"
     },
     {
-      "url": "https://hyperliquid.rpc.blxrbdn.com"
+      "url": "https://rpc.hyperlend.finance"
     }
   ]
 }
