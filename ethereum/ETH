@@ -17,6 +17,9 @@
         {
             "url": "https://eth.api.pocket.network",
             "ws_url": "wss://eth.api.pocket.network"
+        },
+        {
+            "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
         }
     ]
 }
