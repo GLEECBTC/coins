@@ -6,7 +6,8 @@
             "url": "https://bsc.blockrazor.xyz"
         },
         {
-            "url": "https://rpc-bsc.48.club"
+            "url": "https://rpc-bsc.48.club",
+            "ws_url": "wss://rpc-bsc.48.club/ws"
         },
         {
             "url": "https://bsc.rpc.blxrbdn.com"
