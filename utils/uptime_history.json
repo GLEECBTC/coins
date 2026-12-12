@@ -938,7 +938,8 @@
     "by_server": {
       "https://bnb.electrum1.cipig.net:18655": {
         "1796911021": "online",
-        "1797033845": "offline"
+        "1797033845": "offline",
+        "1797036795": "online"
       },
       "https://bsc-dataseed1.ninicoin.io": {
         "1792993807": "online"
@@ -966,7 +967,8 @@
       },
       "wss://bnb.electrum1.cipig.net:38655": {
         "1796911021": "online",
-        "1797033845": "offline"
+        "1797033845": "offline",
+        "1797036795": "online"
       },
       "wss://bsc-rpc.publicnode.com": {
         "1792993807": "online"
@@ -2163,6 +2165,9 @@
       },
       "dash.electrum2.cipig.net:30061": {
         "1792993807": "online"
+      },
+      "dash.stackwallet.com:60002": {
+        "1797036795": "online"
       }
     }
   },
@@ -7756,7 +7761,8 @@
         "1794359738": "offline",
         "1794380539": "online",
         "1796957790": "offline",
-        "1797011372": "online"
+        "1797011372": "online",
+        "1797036795": "offline"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -8175,7 +8181,8 @@
         "1794359738": "offline",
         "1794380539": "online",
         "1796957790": "offline",
-        "1797011372": "online"
+        "1797011372": "online",
+        "1797036795": "offline"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
