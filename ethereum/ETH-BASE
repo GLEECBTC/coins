@@ -15,6 +15,10 @@
         {
             "url": "https://base-rpc.publicnode.com",
             "ws_url": "wss://base-rpc.publicnode.com"
+        },
+        {
+            "url": "https://base.drpc.org",
+            "ws_url": "wss://base.drpc.org"
         }
     ]
 }

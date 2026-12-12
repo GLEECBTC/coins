@@ -17,6 +17,9 @@
     {
       "url": "https://polygon-bor-rpc.publicnode.com",
       "ws_url": "wss://polygon-bor-rpc.publicnode.com"
+    },
+    {
+      "url": "https://rpc-mainnet.matic.quiknode.pro"
     }
   ]
 }
