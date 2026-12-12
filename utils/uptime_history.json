@@ -937,7 +937,8 @@
     "all": {},
     "by_server": {
       "https://bnb.electrum1.cipig.net:18655": {
-        "1796911021": "online"
+        "1796911021": "online",
+        "1797033845": "offline"
       },
       "https://bsc-dataseed1.ninicoin.io": {
         "1792993807": "online"
@@ -964,7 +965,8 @@
         "1797011372": "online"
       },
       "wss://bnb.electrum1.cipig.net:38655": {
-        "1796911021": "online"
+        "1796911021": "online",
+        "1797033845": "offline"
       },
       "wss://bsc-rpc.publicnode.com": {
         "1792993807": "online"
@@ -2727,6 +2729,9 @@
       },
       "doge.electrum2.cipig.net:30060": {
         "1792993807": "online"
+      },
+      "dogecoin.stackwallet.com:50022": {
+        "1797033845": "online"
       }
     }
   },
@@ -5535,7 +5540,8 @@
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796702149": "online",
-        "1797011372": "offline"
+        "1797011372": "offline",
+        "1797033845": "online"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1792993807": "online",
