@@ -46,5 +46,9 @@
       }
     ],
     "ws_url": "dash.electrum2.cipig.net:30061"
+  },
+  {
+    "url" : "dash.stackwallet.com:60002",
+    "protocol" : "SSL"
   }
 ]
