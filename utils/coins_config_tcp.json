@@ -47,6 +47,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -270,6 +273,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -365,6 +371,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -417,6 +426,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -463,6 +475,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -697,6 +713,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -982,6 +1001,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -1152,6 +1175,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -1204,6 +1230,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -1375,6 +1404,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -1484,6 +1516,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -1656,6 +1691,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -2020,6 +2058,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/",
@@ -2222,6 +2263,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/",
@@ -2404,6 +2448,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -2755,6 +2802,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -2807,6 +2857,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -3029,6 +3082,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -3256,6 +3312,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -3482,6 +3541,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -3995,6 +4057,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -4286,6 +4351,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -5199,6 +5267,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -5368,6 +5439,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -5536,6 +5610,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -5588,6 +5665,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -6434,6 +6514,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -6689,6 +6772,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -6804,6 +6891,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -7165,6 +7255,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -7276,6 +7369,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -7453,6 +7549,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -7758,6 +7857,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -7923,6 +8026,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -8079,6 +8185,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -8307,6 +8416,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -8468,6 +8580,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -8653,6 +8768,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -8705,6 +8823,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -8809,6 +8930,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -9030,6 +9154,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -9207,6 +9334,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -9447,6 +9577,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -10291,6 +10424,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -11411,6 +11547,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -11457,6 +11596,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -11968,6 +12111,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/",
@@ -12023,6 +12169,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/",
@@ -12070,6 +12219,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -12245,6 +12398,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/",
@@ -12358,6 +12514,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -12404,6 +12563,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -12462,6 +12625,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -12508,6 +12674,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -12626,6 +12796,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -12791,6 +12964,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -12907,6 +13083,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -13424,6 +13603,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -14915,6 +15097,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -14967,6 +15152,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -15135,6 +15323,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -15671,6 +15862,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -15838,6 +16032,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -15890,6 +16087,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -15948,6 +16148,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -16174,6 +16377,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -16226,6 +16432,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -16280,6 +16489,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -16565,6 +16777,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -16617,6 +16832,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -16783,6 +17001,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -17130,6 +17351,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -17241,6 +17465,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -17338,6 +17565,9 @@
             {
                 "url": "https://hyperliquid.drpc.org",
                 "ws_url": "wss://hyperliquid.drpc.org"
+            },
+            {
+                "url": "https://hyperliquid.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc.hyperlend.finance"
@@ -17510,6 +17740,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -18082,6 +18315,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -18356,6 +18592,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -18410,6 +18649,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -19429,6 +19671,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -19481,6 +19726,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -20114,6 +20362,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -20283,6 +20534,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -20335,6 +20589,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -20381,6 +20638,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -20547,6 +20808,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -21082,6 +21346,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -21574,6 +21841,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -21742,6 +22012,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -21798,6 +22071,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/",
@@ -22697,6 +22973,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -22919,6 +23198,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -23031,6 +23313,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -23142,6 +23427,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -23462,6 +23750,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -23570,6 +23861,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -23627,6 +23922,10 @@
             {
                 "url": "https://moonriver.drpc.org",
                 "ws_url": "wss://moonriver.drpc.org"
+            },
+            {
+                "url": "https://rpc.api.moonriver.moonbeam.network",
+                "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -24138,6 +24437,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -24887,6 +25189,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -25227,6 +25532,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -25285,6 +25594,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -25530,6 +25842,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -25819,6 +26134,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -25938,6 +26256,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -26200,6 +26521,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -26424,6 +26748,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -26591,6 +26918,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -26702,6 +27032,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -26814,6 +27147,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -27034,6 +27370,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -28200,6 +28539,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -28912,6 +29254,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -29021,6 +29366,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -29067,6 +29415,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -29606,6 +29958,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -29902,6 +30257,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -30124,6 +30482,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -30236,6 +30597,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/",
@@ -30345,6 +30709,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -30397,6 +30764,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -30507,6 +30877,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -30732,6 +31105,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -30788,6 +31165,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -30840,6 +31220,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -31062,6 +31445,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -31449,6 +31835,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -31501,6 +31890,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -31607,6 +31999,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -31968,6 +32364,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -32014,6 +32413,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -32131,6 +32534,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -32239,6 +32645,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -32297,6 +32707,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -32927,6 +33340,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -32973,6 +33389,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -33089,6 +33509,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -33315,6 +33738,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -33419,6 +33845,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -33591,6 +34020,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -33691,6 +34123,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -33802,6 +34237,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -33854,6 +34292,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -34075,6 +34516,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -34297,6 +34741,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -34343,6 +34790,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -34401,6 +34852,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -34678,6 +35132,9 @@
                 "ws_url": "wss://hyperliquid.drpc.org"
             },
             {
+                "url": "https://hyperliquid.rpc.blxrbdn.com"
+            },
+            {
                 "url": "https://rpc.hyperlend.finance"
             }
         ],
@@ -34848,6 +35305,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -34902,6 +35362,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -35343,6 +35806,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -35393,6 +35859,9 @@
                 "ws_url": "wss://hyperliquid.drpc.org"
             },
             {
+                "url": "https://hyperliquid.rpc.blxrbdn.com"
+            },
+            {
                 "url": "https://rpc.hyperlend.finance"
             }
         ],
@@ -35440,6 +35909,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -35498,6 +35971,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -35886,6 +36362,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -35942,6 +36422,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -36109,6 +36592,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -36161,6 +36647,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -36219,6 +36708,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -36441,6 +36933,9 @@
             {
                 "url": "https://hyperliquid.drpc.org",
                 "ws_url": "wss://hyperliquid.drpc.org"
+            },
+            {
+                "url": "https://hyperliquid.rpc.blxrbdn.com"
             },
             {
                 "url": "https://rpc.hyperlend.finance"
@@ -37032,6 +37527,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -37306,6 +37805,10 @@
                 "ws_url": "wss://base.api.pocket.network"
             },
             {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
+            },
+            {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
             },
             {
@@ -37419,6 +37922,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -37592,6 +38098,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -37758,6 +38267,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -37810,6 +38322,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -37921,6 +38436,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -38092,6 +38610,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -38144,6 +38665,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -38196,6 +38720,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -38353,6 +38880,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -38760,6 +39291,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -39346,6 +39880,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -39392,6 +39929,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -39514,6 +40055,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -39921,6 +40465,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -39967,6 +40514,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -40201,6 +40752,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -40588,6 +41142,9 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            },
+            {
+                "url": "https://rpc-arbitrum.blockmachine.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -40640,6 +41197,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -40686,6 +41246,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             },
             {
                 "url": "https://base.public.blockpi.network/v1/rpc/public"
@@ -40860,6 +41424,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"
@@ -41221,6 +41788,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -43311,6 +43881,9 @@
             },
             {
                 "url": "https://avax.api.pocket.network"
+            },
+            {
+                "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
             }
         ],
         "explorer_block_url": "block/"
@@ -43424,6 +43997,9 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro"
             }
         ],
         "explorer_block_url": "block/"

@@ -265,6 +265,9 @@
       "https://avax.api.pocket.network": {
         "1792993807": "online"
       },
+      "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc": {
+        "1797087058": "online"
+      },
       "wss://avalanche-c-chain-rpc.publicnode.com": {
         "1792993807": "online"
       },
@@ -5553,7 +5556,8 @@
         "1796702149": "online",
         "1797011372": "offline",
         "1797033845": "online",
-        "1797064668": "offline"
+        "1797064668": "offline",
+        "1797087058": "online"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -6355,6 +6359,9 @@
       },
       "https://polygon.gateway.tenderly.co": {
         "1792993807": "online"
+      },
+      "https://rpc-mainnet.matic.quiknode.pro": {
+        "1797087058": "online"
       },
       "wss://poly.api.pocket.network": {
         "1792993807": "online",
@@ -7769,7 +7776,8 @@
         "1794380539": "online",
         "1796957790": "offline",
         "1797011372": "online",
-        "1797036795": "offline"
+        "1797036795": "offline",
+        "1797087058": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -8189,7 +8197,8 @@
         "1794380539": "online",
         "1796957790": "offline",
         "1797011372": "online",
-        "1797036795": "offline"
+        "1797036795": "offline",
+        "1797087058": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
