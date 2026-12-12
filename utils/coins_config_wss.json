@@ -386,6 +386,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -823,6 +827,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -5929,6 +5937,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -6944,6 +6956,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10209,6 +10225,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -10675,6 +10695,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -10937,6 +10961,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -11029,6 +11057,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -18366,6 +18398,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -21219,6 +21255,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -21272,6 +21312,10 @@
             {
                 "url": "https://moonriver.drpc.org",
                 "ws_url": "wss://moonriver.drpc.org"
+            },
+            {
+                "url": "https://rpc.api.moonriver.moonbeam.network",
+                "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -22728,6 +22772,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -26230,6 +26278,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -27680,6 +27732,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -28397,6 +28453,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -28780,6 +28840,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -28991,6 +29055,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -29455,6 +29523,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -30643,6 +30715,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -31588,6 +31664,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -31981,6 +32061,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -32987,6 +33071,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -33249,6 +33337,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -34208,6 +34300,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -35167,6 +35263,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -35697,6 +35797,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -36321,6 +36425,10 @@
             {
                 "url": "https://base.api.pocket.network",
                 "ws_url": "wss://base.api.pocket.network"
+            },
+            {
+                "url": "https://base.drpc.org",
+                "ws_url": "wss://base.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
