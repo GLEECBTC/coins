@@ -106,7 +106,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -154,6 +155,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -524,7 +528,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -577,6 +582,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -804,7 +812,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -865,7 +874,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -917,6 +927,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -1034,7 +1047,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1081,6 +1095,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -1243,6 +1260,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -1306,7 +1326,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1408,6 +1429,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -1527,7 +1551,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1574,6 +1599,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -1840,7 +1868,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1989,7 +2018,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2212,6 +2242,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -2370,7 +2403,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2574,6 +2608,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -2751,7 +2788,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2803,6 +2841,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -2864,7 +2905,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3023,7 +3065,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3076,6 +3119,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -3241,7 +3287,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3302,7 +3349,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3350,6 +3398,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -3461,6 +3512,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -3526,7 +3580,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4238,7 +4293,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4342,6 +4398,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -4403,7 +4462,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4562,7 +4622,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4662,6 +4723,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -5094,7 +5158,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5423,7 +5488,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5510,6 +5576,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -5663,7 +5732,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5716,6 +5786,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -5828,6 +5901,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -5998,7 +6074,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6046,6 +6123,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -6712,7 +6792,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6862,7 +6943,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7274,7 +7356,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7327,6 +7410,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -7659,7 +7745,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7759,6 +7846,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -7880,7 +7970,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8323,6 +8414,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -8436,6 +8530,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -8502,7 +8599,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8616,7 +8714,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8929,7 +9028,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9029,6 +9129,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -9293,7 +9396,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9406,7 +9510,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9459,6 +9564,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -9656,6 +9764,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -9940,6 +10051,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -10207,7 +10321,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10262,7 +10377,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10310,6 +10426,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -10504,6 +10623,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -10569,7 +10691,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10793,6 +10916,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -10845,6 +10971,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -11277,6 +11406,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -11343,7 +11475,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11701,7 +11834,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12054,7 +12188,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12167,7 +12302,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12215,6 +12351,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -12896,7 +13035,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12999,7 +13139,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13060,7 +13201,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13339,7 +13481,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13400,7 +13543,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13453,6 +13597,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -13510,6 +13657,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -13727,6 +13877,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -13834,6 +13987,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -13899,7 +14055,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14006,7 +14163,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14055,6 +14213,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -14284,7 +14445,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14442,6 +14604,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -14709,6 +14874,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -14813,6 +14981,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -14980,6 +15151,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -15247,6 +15421,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -15302,6 +15479,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -15373,7 +15553,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15421,6 +15602,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -15475,6 +15659,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -15537,7 +15724,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15652,7 +15840,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15700,6 +15889,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -15914,7 +16106,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16438,7 +16631,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16637,7 +16831,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16759,7 +16954,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16906,6 +17102,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -16973,7 +17172,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17257,7 +17457,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17309,6 +17510,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -17377,7 +17581,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17425,6 +17630,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -17587,6 +17795,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -17639,6 +17850,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -17849,7 +18063,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17908,7 +18123,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17970,7 +18186,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18311,6 +18528,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -18424,7 +18644,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18480,7 +18701,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18694,6 +18916,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -18750,6 +18975,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -19110,6 +19338,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -19170,7 +19401,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19418,6 +19650,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -19582,7 +19817,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19630,6 +19866,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -19684,6 +19923,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -19749,7 +19991,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19802,6 +20045,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -19910,6 +20156,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -20186,6 +20435,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -20246,7 +20498,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20509,6 +20762,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -20575,7 +20831,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20623,6 +20880,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -20690,7 +20950,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20737,6 +20998,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -20804,7 +21068,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20865,7 +21130,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21020,7 +21286,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21068,6 +21335,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -21136,7 +21406,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21344,7 +21615,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21785,7 +22057,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22000,7 +22273,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22051,6 +22325,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -22116,7 +22393,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22336,7 +22614,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22434,7 +22713,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22486,6 +22766,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -22660,7 +22943,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23390,7 +23674,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23438,6 +23723,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -23552,6 +23840,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -23603,6 +23894,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -23820,7 +24114,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23983,7 +24278,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24039,7 +24335,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24092,6 +24389,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -24160,7 +24460,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24207,6 +24508,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -24266,6 +24570,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -24334,7 +24641,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24385,6 +24693,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -24499,7 +24810,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24880,6 +25192,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -24940,7 +25255,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25100,7 +25416,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25148,6 +25465,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -25319,6 +25639,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -25385,7 +25708,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25437,6 +25761,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -25886,6 +26213,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -26133,6 +26463,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -26193,7 +26526,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26241,6 +26575,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -26303,7 +26640,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26410,7 +26748,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26463,6 +26802,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -26626,6 +26968,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -26738,7 +27083,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27069,6 +27415,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -27176,6 +27525,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -27289,10 +27641,6 @@
             {
                 "url": "https://moonriver.drpc.org",
                 "ws_url": "wss://moonriver.drpc.org"
-            },
-            {
-                "url": "https://rpc.api.moonriver.moonbeam.network",
-                "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
         ],
         "explorer_block_url": "block/",
@@ -27452,7 +27800,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27513,7 +27862,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27714,7 +28064,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27766,6 +28117,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -28430,7 +28784,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28668,7 +29023,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28716,6 +29072,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -28784,7 +29143,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28893,6 +29253,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -28948,6 +29311,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -29061,7 +29427,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29114,6 +29481,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -29605,6 +29975,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -29665,7 +30038,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29716,6 +30090,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -29781,7 +30158,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30283,6 +30661,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -30393,6 +30774,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -30507,6 +30891,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -30654,7 +31041,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30702,6 +31090,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -30810,6 +31201,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -30923,6 +31317,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -31034,7 +31431,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31085,6 +31483,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -31650,7 +32051,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31701,6 +32103,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -31760,6 +32165,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -32054,6 +32462,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -32455,6 +32866,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -32512,6 +32926,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -32564,6 +32981,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -33446,6 +33866,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -33503,6 +33926,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -33555,6 +33981,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -33663,6 +34092,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -33828,6 +34260,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -33950,7 +34385,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34312,6 +34748,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -34372,7 +34811,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34546,7 +34986,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34608,7 +35049,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34659,6 +35101,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -34772,7 +35217,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34825,6 +35271,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -34991,7 +35440,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35094,6 +35544,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -35259,7 +35712,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35363,6 +35817,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -35426,7 +35883,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35477,6 +35935,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -35694,7 +36155,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35747,6 +36209,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -35912,7 +36377,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35967,7 +36433,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36015,6 +36482,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -36121,6 +36591,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -36181,7 +36654,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36338,6 +36812,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -36676,6 +37153,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -36791,7 +37271,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36945,6 +37426,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -37054,6 +37538,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -37316,7 +37803,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37476,6 +37964,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -37536,7 +38027,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37645,7 +38137,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37962,7 +38455,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38065,6 +38559,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -38125,7 +38622,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38177,6 +38675,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -38395,7 +38896,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38447,6 +38949,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -38665,6 +39170,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -38829,6 +39337,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -38888,7 +39399,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39107,6 +39619,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -39170,7 +39685,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39380,6 +39896,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -39445,7 +39964,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40037,7 +40557,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40085,6 +40606,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -40142,6 +40666,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -40204,7 +40731,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40627,6 +41155,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -40687,7 +41218,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40738,6 +41270,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -41186,7 +41721,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41237,6 +41773,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -41459,7 +41998,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41861,7 +42401,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41908,6 +42449,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -41962,6 +42506,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -42107,6 +42654,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -42224,7 +42774,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42584,7 +43135,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42689,6 +43241,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -42856,6 +43411,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -42908,6 +43466,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -43074,7 +43635,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43181,6 +43743,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -43241,7 +43806,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43503,6 +44069,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -43615,7 +44184,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43901,7 +44471,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43949,6 +44520,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -44070,7 +44644,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44605,7 +45180,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44653,6 +45229,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -44818,6 +45397,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -44937,7 +45519,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45055,7 +45638,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45308,7 +45892,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45473,7 +46058,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45526,6 +46112,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -45691,7 +46280,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45744,6 +46334,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -45963,6 +46556,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -46023,7 +46619,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46230,6 +46827,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -46633,7 +47233,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46756,7 +47357,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46861,6 +47463,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -47047,6 +47652,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -47103,6 +47711,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -47196,6 +47807,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -47255,6 +47869,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -47309,6 +47926,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -47361,6 +47981,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -47419,6 +48042,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -47480,6 +48106,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -47536,6 +48165,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -47597,6 +48229,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -47649,6 +48284,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -47707,6 +48345,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -47768,6 +48409,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -47822,6 +48466,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -47874,6 +48521,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -47934,6 +48584,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -47988,6 +48641,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -48040,6 +48696,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -48102,7 +48761,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48150,6 +48810,9 @@
             {
                 "url": "https://eth.drpc.org",
                 "ws_url": "wss://eth.drpc.org"
+            },
+            {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
             },
             {
                 "url": "https://ethereum-rpc.publicnode.com",
@@ -48212,7 +48875,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48739,7 +49403,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -49020,6 +49685,9 @@
                 "ws_url": "wss://eth.drpc.org"
             },
             {
+                "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            },
+            {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
@@ -49134,7 +49802,8 @@
                 "url": "https://bsc.rpc.blxrbdn.com"
             },
             {
-                "url": "https://rpc-bsc.48.club"
+                "url": "https://rpc-bsc.48.club",
+                "ws_url": "wss://rpc-bsc.48.club/ws"
             }
         ],
         "token_address_url": "tokentxns?a=",

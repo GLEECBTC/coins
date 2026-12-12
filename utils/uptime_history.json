@@ -975,6 +975,9 @@
       },
       "wss://bsc1.cipig.net:38655": {
         "1792993807": "online"
+      },
+      "wss://rpc-bsc.48.club/ws": {
+        "1797064668": "offline"
       }
     }
   },
@@ -3019,6 +3022,9 @@
       },
       "https://eth.drpc.org": {
         "1792993807": "online"
+      },
+      "https://ethereum-mainnet.rpc.thyme.sh/public": {
+        "1797064668": "online"
       },
       "https://ethereum-rpc.publicnode.com": {
         "1792993807": "online"
@@ -5546,7 +5552,8 @@
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796702149": "online",
         "1797011372": "offline",
-        "1797033845": "online"
+        "1797033845": "online",
+        "1797064668": "offline"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1792993807": "online",
