@@ -10504,6 +10504,32 @@
     "derivation_path": "m/44'/60'"
   },
   {
+    "coin": "SHBC",
+    "name": "shbeebcoin",
+    "fname": "Shbeeb Coin",
+    "rpcport": 9732,
+    "pubtype": 63,
+    "p2shtype": 125,
+    "wiftype": 191,
+    "segwit": true,
+    "bech32_hrp": "shb",
+    "txfee": 1000,
+    "dust": 546,
+    "decimals": 8,
+    "mm2": 1,
+    "wallet_only": true,
+    "sign_message_prefix": "Bitcoin Signed Message:\n",
+    "required_confirmations": 10,
+    "avg_blocktime": 120,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/shbeebsloan-cyber/shbeeb-chain",
+      "homepage": "https://shbeebcoin.com"
+    }
+  },
+  {
     "coin": "SHIB-BEP20",
     "name": "shib_bep20",
     "fname": "Shiba Inu",

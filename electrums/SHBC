@@ -1,0 +1,12 @@
+[
+    {
+        "url": "shbeebcoin.com:50002",
+        "protocol": "SSL",
+        "ws_url": "shbeebcoin.com:50004",
+        "contact": [
+            {
+                "email": "support@shbeebpool.com"
+            }
+        ]
+    }
+]
