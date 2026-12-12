@@ -15,6 +15,9 @@
         },
         {
             "url": "https://public-arb-mainnet.fastnode.io"
+        },
+        {
+            "url": "https://rpc-arbitrum.blockmachine.io"
         }
     ]
 }

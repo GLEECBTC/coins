@@ -15,6 +15,9 @@
     },
     {
       "url": "https://avax.api.pocket.network"
+    },
+    {
+      "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"
     }
   ]
 }
