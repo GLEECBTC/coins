@@ -1360,11 +1360,13 @@
       },
       "btx-electrumx.coinsmunity.com:50002": {
         "1792993807": "offline",
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797177678": "offline"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797177678": "offline"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -1403,11 +1405,13 @@
       },
       "btx-electrumx.coinsmunity.com:50002": {
         "1792993807": "offline",
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797177678": "offline"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797177678": "offline"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -3000,7 +3004,8 @@
       "https://etc.etcdesktop.com": {
         "1792993807": "online",
         "1793516861": "offline",
-        "1793553574": "online"
+        "1793553574": "online",
+        "1797177678": "offline"
       },
       "https://rpc.classix.dev": {
         "1796702149": "online"
@@ -3530,6 +3535,9 @@
   "FLR": {
     "all": {},
     "by_server": {
+      " https://rpc.ankr.com/flare": {
+        "1797177678": "online"
+      },
       "https://flare-api.flare.network/ext/C/rpc": {
         "1792993807": "online"
       },
@@ -5427,6 +5435,9 @@
       "https://mantle-rpc.publicnode.com": {
         "1792993807": "online"
       },
+      "https://mantle.api.pocket.network": {
+        "1797177678": "online"
+      },
       "https://mantle.drpc.org": {
         "1792993807": "online"
       },
@@ -5464,6 +5475,9 @@
       },
       "https://rpc.monad.xyz": {
         "1792993807": "online"
+      },
+      "https://rpc.swiftnodes.io/rpc/monad": {
+        "1797177678": "online"
       },
       "https://rpc3.monad.xyz": {
         "1792993807": "online"
@@ -7787,6 +7801,9 @@
   "USDT-FLR": {
     "all": {},
     "by_server": {
+      " https://rpc.ankr.com/flare": {
+        "1797177678": "online"
+      },
       "https://flare-api.flare.network/ext/C/rpc": {
         "1792993807": "online"
       },

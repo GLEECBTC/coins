@@ -6547,15 +6547,6 @@
         },
         "electrum": [
             {
-                "url": "btx-electrumx.coinsmunity.com:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "[MadCatMining]#0677"
-                    }
-                ]
-            },
-            {
                 "url": "btx.electrum1.cipig.net:20069",
                 "protocol": "SSL",
                 "contact": [
@@ -6623,15 +6614,6 @@
             "homepage": "https://bitcore.cc"
         },
         "electrum": [
-            {
-                "url": "btx-electrumx.coinsmunity.com:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "[MadCatMining]#0677"
-                    }
-                ]
-            },
             {
                 "url": "btx.electrum1.cipig.net:20069",
                 "protocol": "SSL",
@@ -11625,6 +11607,9 @@
                 "ws_url": "wss://mantle-rpc.publicnode.com"
             },
             {
+                "url": "https://mantle.api.pocket.network"
+            },
+            {
                 "url": "https://mantle.drpc.org",
                 "ws_url": "wss://mantle.drpc.org"
             },
@@ -11907,9 +11892,6 @@
         "swap_contract_address": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
-            {
-                "url": "https://etc.etcdesktop.com"
-            },
             {
                 "url": "https://rpc.classix.dev"
             },
@@ -23426,6 +23408,9 @@
                 "ws_url": "wss://mantle-rpc.publicnode.com"
             },
             {
+                "url": "https://mantle.api.pocket.network"
+            },
+            {
                 "url": "https://mantle.drpc.org",
                 "ws_url": "wss://mantle.drpc.org"
             },
@@ -23488,6 +23473,9 @@
             },
             {
                 "url": "https://rpc.monad.xyz"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/monad"
             }
         ],
         "explorer_block_url": "block/",
@@ -35092,6 +35080,9 @@
                 "ws_url": "wss://mantle-rpc.publicnode.com"
             },
             {
+                "url": "https://mantle.api.pocket.network"
+            },
+            {
                 "url": "https://mantle.drpc.org",
                 "ws_url": "wss://mantle.drpc.org"
             },
@@ -35157,6 +35148,9 @@
             },
             {
                 "url": "https://rpc.monad.xyz"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/monad"
             }
         ],
         "explorer_block_url": "block/"
@@ -35984,6 +35978,9 @@
                 "ws_url": "wss://mantle-rpc.publicnode.com"
             },
             {
+                "url": "https://mantle.api.pocket.network"
+            },
+            {
                 "url": "https://mantle.drpc.org",
                 "ws_url": "wss://mantle.drpc.org"
             },
@@ -36049,6 +36046,9 @@
             },
             {
                 "url": "https://rpc.monad.xyz"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/monad"
             }
         ],
         "explorer_block_url": "block/"
@@ -36444,6 +36444,9 @@
             },
             {
                 "url": "https://rpc.monad.xyz"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/monad"
             }
         ],
         "explorer_block_url": "block/"
@@ -37956,6 +37959,9 @@
             },
             {
                 "url": "https://rpc.monad.xyz"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/monad"
             }
         ],
         "explorer_block_url": "block/"
