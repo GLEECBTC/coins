@@ -9,6 +9,9 @@
       "url": "https://rpc-mantle.blockmachine.io"
     },
     {
+      "url": "https://mantle.api.pocket.network"
+    },
+    {
       "url": "https://mantle-rpc.publicnode.com",
       "ws_url": "wss://mantle-rpc.publicnode.com"
     },

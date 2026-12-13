@@ -13,6 +13,9 @@
       "ws_url": "wss://wss.monad-rpc.huginn.tech"
     },
     {
+      "url": "https://rpc.swiftnodes.io/rpc/monad"
+    },
+    {
       "url": "https://infra.originstake.com/monad/evm"
     }
   ]
