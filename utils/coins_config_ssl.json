@@ -14504,6 +14504,9 @@
                 "url": "https://flare.rpc.thirdweb.com"
             },
             {
+                "url": "https://rpc.ankr.com/flare"
+            },
+            {
                 "url": "https://rpc.au.cc/flare"
             },
             {
@@ -23893,10 +23896,6 @@
             },
             {
                 "url": "https://moonbeam.api.pocket.network"
-            },
-            {
-                "url": "https://moonbeam.drpc.org",
-                "ws_url": "wss://moonbeam.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -36793,6 +36792,9 @@
             },
             {
                 "url": "https://flare.rpc.thirdweb.com"
+            },
+            {
+                "url": "https://rpc.ankr.com/flare"
             },
             {
                 "url": "https://rpc.au.cc/flare"
