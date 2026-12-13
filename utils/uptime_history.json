@@ -3544,6 +3544,9 @@
       "https://flare.rpc.thirdweb.com": {
         "1792993807": "online"
       },
+      "https://rpc.ankr.com/flare": {
+        "1797198263": "online"
+      },
       "https://rpc.au.cc/flare": {
         "1792993807": "online",
         "1794900461": "offline",
@@ -3734,7 +3737,8 @@
       "https://moonbeam.drpc.org": {
         "1793625583": "online",
         "1794724948": "offline",
-        "1796309109": "online"
+        "1796309109": "online",
+        "1797198263": "offline"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -3744,7 +3748,8 @@
       "wss://moonbeam.drpc.org": {
         "1793625583": "online",
         "1794724948": "offline",
-        "1796309109": "online"
+        "1796309109": "online",
+        "1797198263": "offline"
       }
     }
   },
@@ -7809,6 +7814,9 @@
       },
       "https://flare.rpc.thirdweb.com": {
         "1792993807": "online"
+      },
+      "https://rpc.ankr.com/flare": {
+        "1797198263": "online"
       },
       "https://rpc.au.cc/flare": {
         "1792993807": "online",

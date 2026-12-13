@@ -14522,14 +14522,14 @@
         "fallback_swap_contract": "0xDB3d24F21745B9C1953BD643E1a6CA8A34C4F47c",
         "nodes": [
             {
-                "url": " https://rpc.ankr.com/flare"
-            },
-            {
                 "url": "https://flare-api.flare.network/ext/C/rpc",
                 "ws_url": "wss://flare-api.flare.network/ext/C/ws"
             },
             {
                 "url": "https://flare.rpc.thirdweb.com"
+            },
+            {
+                "url": "https://rpc.ankr.com/flare"
             },
             {
                 "url": "https://rpc.au.cc/flare"
@@ -23964,10 +23964,6 @@
             },
             {
                 "url": "https://moonbeam.api.pocket.network"
-            },
-            {
-                "url": "https://moonbeam.drpc.org",
-                "ws_url": "wss://moonbeam.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -36879,14 +36875,14 @@
         "fallback_swap_contract": "0xDB3d24F21745B9C1953BD643E1a6CA8A34C4F47c",
         "nodes": [
             {
-                "url": " https://rpc.ankr.com/flare"
-            },
-            {
                 "url": "https://flare-api.flare.network/ext/C/rpc",
                 "ws_url": "wss://flare-api.flare.network/ext/C/ws"
             },
             {
                 "url": "https://flare.rpc.thirdweb.com"
+            },
+            {
+                "url": "https://rpc.ankr.com/flare"
             },
             {
                 "url": "https://rpc.au.cc/flare"
