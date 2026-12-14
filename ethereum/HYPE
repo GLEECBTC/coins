@@ -10,10 +10,11 @@
       "ws_url": "wss://hyperliquid.drpc.org"
     },
     {
-      "url": "https://hyperliquid-rpc.publicnode.com"
+      "url": "https://hyperliquid-rpc.publicnode.com",
+      "ws_url": "wss://hyperliquid-rpc.publicnode.com"
     },
     {
-      "url": "https://rpc.hyperlend.finance"
+      "url": "https://api.blockvectra.com/v1/hyperevm_mainnet/public"
     },
     {
       "url": "https://hyperliquid.rpc.blxrbdn.com"
