@@ -6,7 +6,7 @@
       "url": "https://rpc-mainnet.kcc.network"
     },
     {
-      "url": "https://kcs-mainnet.gateway.tatum.io"
+      "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
     },
     {
       "url": "https://321.rpc.thirdweb.com"

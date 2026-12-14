@@ -6,7 +6,8 @@
       "url": "https://rpc.mantle.xyz"
     },
     {
-      "url": "https://rpc-mantle.blockmachine.io"
+      "url": "https://rpc-mantle.blockmachine.io",
+      "ws_url": "wss://rpc-mantle.blockmachine.io"
     },
     {
       "url": "https://mantle.api.pocket.network"

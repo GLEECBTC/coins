@@ -12,7 +12,7 @@
       "url": "https://rpc.swiftnodes.io/rpc/etc"
     },
     {
-      "url": "https://etc.etcdesktop.com"
+      "url": "https://api.blockvectra.com/v1/ethereum_classic_mainnet/public"
     }
   ]
 }
