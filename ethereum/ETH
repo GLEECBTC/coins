@@ -7,8 +7,8 @@
             "ws_url": "wss://ethereum-rpc.publicnode.com"
         },
         {
-            "url": "https://eth.drpc.org",
-            "ws_url": "wss://eth.drpc.org"
+            "url": "https://eth.nodely.dev",
+            "ws_url": "wss://eth.nodely.dev/ws"
         },
         {
             "url": "https://mainnet.gateway.tenderly.co",
@@ -19,7 +19,8 @@
             "ws_url": "wss://eth.api.pocket.network"
         },
         {
-            "url": "https://ethereum-mainnet.rpc.thyme.sh/public"
+            "url": "https://rpc-eth.blockmachine.io",
+            "ws_url": "wss://rpc-eth.blockmachine.io"
         }
     ]
 }
