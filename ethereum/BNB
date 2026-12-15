@@ -7,11 +7,11 @@
             "ws_url": "wss://rpc-bsc.blockmachine.io"
         },
         {
-            "url": "https://rpc-bsc.48.club",
-            "ws_url": "wss://rpc-bsc.48.club/ws"
+            "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
+            "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
         },
         {
-            "url": "https://bsc.rpc.blxrbdn.com"
+            "url": "https://bnb-mainnet.g.alchemy.com/public"
         },
         {
             "url": "https://bsc-rpc.publicnode.com",
