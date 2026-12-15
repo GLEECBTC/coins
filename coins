@@ -2227,7 +2227,6 @@
     "segwit": true,
     "bech32_hrp": "bc",
     "txfee": 0,
-    "estimate_fee_mode": "ECONOMICAL",
     "mm2": 1,
     "sign_message_prefix": "Bitcoin Signed Message:\n",
     "required_confirmations": 1,
@@ -2259,7 +2258,6 @@
     },
     "orderbook_ticker": "BTC",
     "txfee": 0,
-    "estimate_fee_mode": "ECONOMICAL",
     "mm2": 1,
     "required_confirmations": 1,
     "avg_blocktime": 600,
@@ -4440,25 +4438,6 @@
       "github": "https://github.com/aelfProject",
       "homepage": "https://aelf.io/"
     }
-  },
-  {
-    "coin": "EMC2",
-    "name": "einsteinium",
-    "fname": "Einsteinium",
-    "sign_message_prefix": "Einsteinium Signed Message:\n",
-    "rpcport": 41879,
-    "pubtype": 33,
-    "p2shtype": 5,
-    "wiftype": 176,
-    "txfee": 100000,
-    "dust": 54600,
-    "mm2": 1,
-    "required_confirmations": 5,
-    "avg_blocktime": 60,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/41'"
   },
   {
     "coin": "ENA-ERC20",
@@ -8770,6 +8749,7 @@
     "protocol": {
       "type": "UTXO"
     },
+    "derivation_path": "m/44'/0'",
     "links": {
       "github": "https://github.com/kittehcoin/KittehCoin2.0",
       "homepage": "https://kittehcoin.ca"
@@ -12534,7 +12514,6 @@
     "segwit": true,
     "bech32_hrp": "tb",
     "txfee": 0,
-    "estimate_fee_mode": "ECONOMICAL",
     "mm2": 1,
     "is_testnet": true,
     "required_confirmations": 0,
@@ -12559,7 +12538,6 @@
     },
     "orderbook_ticker": "tBTC",
     "txfee": 0,
-    "estimate_fee_mode": "ECONOMICAL",
     "mm2": 1,
     "is_testnet": true,
     "required_confirmations": 0,

@@ -48,8 +48,11 @@
     ]
   },
   {
-    "url": "0xrpc.io:60002",
-    "protocol": "SSL",
-    "ws_url": "0xrpc.io:60004"
+    "url": "electrum-ltc.petrkr.net:60002",
+    "protocol": "SSL"
+  },
+  {
+    "url": "litecoin.stackwallet.com:20063",
+    "protocol": "SSL"
   }
 ]

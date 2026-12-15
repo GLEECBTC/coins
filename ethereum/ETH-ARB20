@@ -10,10 +10,15 @@
             "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
         },
         {
-            "url": "https://arbitrum-one.rpc.sentio.xyz"
+            "url": "https://arbitrum.drpc.org",
+            "ws_url": "wss://arbitrum.drpc.org"
         },
         {
             "url": "https://public-arb-mainnet.fastnode.io"
+        },
+        {
+            "url": "https://rpc-arbitrum.blockmachine.io",
+            "ws_url": "wss://rpc-arbitrum.blockmachine.io"
         }
     ]
 }

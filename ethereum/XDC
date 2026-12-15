@@ -12,6 +12,10 @@
       "url": "https://50.rpc.thirdweb.com"
     },
     {
+      "url": "https://xdc.drpc.org",
+      "ws_url": "wss://xdc.drpc.org"
+    },
+    {
       "url": "https://rpc.plugin.global/xdcmainnet",
       "ws_url": "wss://rpc.plugin.global/ws/xdcmainnet"
     }
