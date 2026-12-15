@@ -13,7 +13,7 @@
     },
     {
       "url": "https://xdc.drpc.org",
-      "ws_url": wss://xdc.drpc.org"
+      "ws_url": "wss://xdc.drpc.org"
     },
     {
       "url": "https://rpc.plugin.global/xdcmainnet",
