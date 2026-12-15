@@ -4,7 +4,7 @@
   "rpc_nodes": [
     {
       "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-      "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public
+      "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
     },
     {
       "url": "https://avalanche-c-chain-rpc.publicnode.com",
