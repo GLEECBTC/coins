@@ -2429,23 +2429,28 @@
         "1793203949": "online"
       },
       "electrumx.dgc.ewmcx.org:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797357619": "offline"
       },
       "electrumx.dgc.ewmcx.org:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797357619": "offline"
       },
       "electrumx.dgc.ewmcx.org:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797357619": "offline"
       },
       "failover.dgc.ewmcx.biz:50002": {
         "1792993807": "online",
         "1794293453": "offline",
-        "1794359738": "online"
+        "1794359738": "online",
+        "1797357619": "offline"
       },
       "failover.dgc.ewmcx.biz:50003": {
         "1792993807": "online",
         "1794293453": "offline",
-        "1794359738": "online"
+        "1794359738": "online",
+        "1797357619": "offline"
       }
     }
   },
@@ -3639,7 +3644,8 @@
   "FLUX": {
     "all": {
       "1792993807": "online",
-      "1796702149": "offline"
+      "1796702149": "offline",
+      "1797357619": "online"
     },
     "by_server": {
       "electrumx.runonflux.io:50001": {
@@ -3654,7 +3660,8 @@
         "1793026562": "online",
         "1793553574": "offline",
         "1794724948": "online",
-        "1796702149": "offline"
+        "1796702149": "offline",
+        "1797357619": "online"
       },
       "electrumx2.runonflux.io:50004": {
         "1792993807": "offline"

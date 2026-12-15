@@ -8976,6 +8976,8 @@
         "pubtype": 60,
         "p2shtype": 85,
         "wiftype": 188,
+        "txfee": 10000,
+        "dingo_fee": true,
         "txversion": 4,
         "overwintered": 1,
         "mm2": 1,
@@ -11646,26 +11648,6 @@
                         "discord": "668310974083629056"
                     }
                 ]
-            },
-            {
-                "url": "electrumx.dgc.ewmcx.org:50001",
-                "protocol": "TCP"
-            },
-            {
-                "url": "electrumx.dgc.ewmcx.org:50002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrumx.dgc.ewmcx.org:50003",
-                "protocol": "WSS"
-            },
-            {
-                "url": "failover.dgc.ewmcx.biz:50002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "failover.dgc.ewmcx.biz:50003",
-                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block.dws?"
@@ -17475,8 +17457,12 @@
             "github": "https://github.com/RunOnFlux/fluxd",
             "homepage": "https://www.runonflux.io"
         },
-        "electrum": [],
-        "delisted": true,
+        "electrum": [
+            {
+                "url": "electrumx2.runonflux.io:50001",
+                "protocol": "TCP"
+            }
+        ],
         "explorer_block_url": "block/",
         "binance_id": "FLUX"
     },
@@ -43188,6 +43174,8 @@
         "pubtype": 60,
         "p2shtype": 85,
         "wiftype": 188,
+        "txfee": 10000,
+        "dingo_fee": true,
         "txversion": 4,
         "overwintered": 1,
         "mm2": 1,
@@ -43297,6 +43285,8 @@
         "pubtype": 60,
         "p2shtype": 85,
         "wiftype": 188,
+        "txfee": 10000,
+        "dingo_fee": true,
         "txversion": 4,
         "overwintered": 1,
         "mm2": 1,
@@ -44013,6 +44003,8 @@
         "pubtype": 60,
         "p2shtype": 85,
         "wiftype": 188,
+        "txfee": 10000,
+        "dingo_fee": true,
         "txversion": 4,
         "overwintered": 1,
         "mm2": 1,
