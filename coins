@@ -15842,7 +15842,6 @@
     "consensus_branch_id": "0x77190ad9",
     "txfee": 70000,
     "mm2": 1,
-    "wallet_only": true,
     "required_confirmations": 3,
     "avg_blocktime": 25,
     "protocol": {
