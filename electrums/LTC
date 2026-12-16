@@ -46,5 +46,13 @@
         "discord": "cipi#4502"
       }
     ]
+  },
+  {
+    "url": "electrum-ltc.petrkr.net:60002",
+    "protocol": "SSL"
+  },
+  {
+    "url": "litecoin.stackwallet.com:20063",
+    "protocol": "SSL"
   }
 ]

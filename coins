@@ -622,6 +622,7 @@
     "txversion": 4,
     "overwintered": 1,
     "mm2": 1,
+    "wallet_only": true,
     "avg_blocktime": 60,
     "protocol": {
       "type": "ZHTLC",
@@ -2189,6 +2190,33 @@
     }
   },
   {
+    "coin": "BSV",
+    "name": "bitcoinsv",
+    "fname": "Bitcoin SV",
+    "rpcport": 8332,
+    "pubtype": 0,
+    "p2shtype": 5,
+    "wiftype": 128,
+    "txfee": 1000,
+    "segwit": false,
+    "fork_id": "0x40",
+    "signature_version": "fork_id",
+    "mm2": 1,
+    "wallet_only": true,
+    "sign_message_prefix": "Bitcoin Signed Message:\n",
+    "required_confirmations": 1,
+    "avg_blocktime": 600,
+    "protocol": {
+      "type": "UTXO",
+      "chain_variant": "BTC"
+    },
+    "derivation_path": "m/44'/236'",
+    "links": {
+      "github": "https://github.com/bitcoin-sv/bitcoin-sv",
+      "homepage": "https://bsvblockchain.com"
+    }
+  },
+  {
     "coin": "BTC",
     "name": "bitcoin",
     "fname": "Bitcoin",
@@ -2199,7 +2227,6 @@
     "segwit": true,
     "bech32_hrp": "bc",
     "txfee": 0,
-    "estimate_fee_mode": "ECONOMICAL",
     "mm2": 1,
     "sign_message_prefix": "Bitcoin Signed Message:\n",
     "required_confirmations": 1,
@@ -2231,7 +2258,6 @@
     },
     "orderbook_ticker": "BTC",
     "txfee": 0,
-    "estimate_fee_mode": "ECONOMICAL",
     "mm2": 1,
     "required_confirmations": 1,
     "avg_blocktime": 600,
@@ -2905,6 +2931,8 @@
     "pubtype": 60,
     "p2shtype": 85,
     "wiftype": 188,
+    "txfee": 10000,
+    "dingo_fee": true,
     "txversion": 4,
     "overwintered": 1,
     "mm2": 1,
@@ -2956,6 +2984,25 @@
       "protocol_data": {
         "platform": "BNB",
         "contract_address": "0xb096DF47073A39041D9ffeD5d4E1d1b0D5D6b8E7"
+      }
+    },
+    "derivation_path": "m/44'/60'"
+  },
+  {
+    "coin": "CHZ-BASE",
+    "name": "chz_base",
+    "fname": "Chiliz",
+    "rpcport": 80,
+    "mm2": 1,
+    "chain_id": 8453,
+    "decimals": 18,
+    "avg_blocktime": 0.2,
+    "required_confirmations": 10,
+    "protocol": {
+      "type": "ERC20",
+      "protocol_data": {
+        "platform": "ETH-BASE",
+        "contract_address": "0x70c8392DE9b39a1E48d12A70Af6FF4Be25D6D0A2"
       }
     },
     "derivation_path": "m/44'/60'"
@@ -4149,31 +4196,6 @@
     }
   },
   {
-    "coin": "DEV",
-    "name": "dogecoinev",
-    "fname": "DogecoinEV",
-    "rpcport": 42069,
-    "pubtype": 30,
-    "p2shtype": 22,
-    "wiftype": 158,
-    "segwit": false,
-    "txfee": 1000000,
-    "dingo_fee": true,
-    "dust": 1000000,
-    "mm2": 1,
-    "sign_message_prefix": "DogecoinEV Signed Message:\n",
-    "required_confirmations": 5,
-    "avg_blocktime": 60,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/1420'",
-    "links": {
-      "github": "https://github.com/DogecoinEV-Foundation/DogecoinEV",
-      "homepage": "https://dogecoinev.com"
-    }
-  },
-  {
     "coin": "MYDOGE",
     "name": "mydogecoin",
     "fname": "Mydogecoin",
@@ -4418,25 +4440,6 @@
       "github": "https://github.com/aelfProject",
       "homepage": "https://aelf.io/"
     }
-  },
-  {
-    "coin": "EMC2",
-    "name": "einsteinium",
-    "fname": "Einsteinium",
-    "sign_message_prefix": "Einsteinium Signed Message:\n",
-    "rpcport": 41879,
-    "pubtype": 33,
-    "p2shtype": 5,
-    "wiftype": 176,
-    "txfee": 100000,
-    "dust": 54600,
-    "mm2": 1,
-    "required_confirmations": 5,
-    "avg_blocktime": 60,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/41'"
   },
   {
     "coin": "ENA-ERC20",
@@ -8729,6 +8732,32 @@
     "derivation_path": "m/44'/60'"
   },
   {
+    "coin": "MEOWS",
+    "name": "kittehcoin",
+    "fname": "KittehCoin",
+    "rpcport": 22565,
+    "pubtype": 45,
+    "p2shtype": 22,
+    "wiftype": 173,
+    "segwit": true,
+    "bech32_hrp": "meows",
+    "txfee": 1000,
+    "dust": 5460,
+    "decimals": 8,
+    "mm2": 1,
+    "sign_message_prefix": "KittehCoin Signed Message:\n",
+    "required_confirmations": 6,
+    "avg_blocktime": 60,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/44'/0'",
+    "links": {
+      "github": "https://github.com/kittehcoin/KittehCoin2.0",
+      "homepage": "https://kittehcoin.ca"
+    }
+  },
+  {
     "coin": "MEWC",
     "name": "meowcoin",
     "fname": "Meowcoin",
@@ -9816,6 +9845,25 @@
     }
   },
   {
+    "coin": "PAXG-BASE",
+    "name": "paxg_base",
+    "fname": "PAX Gold",
+    "rpcport": 80,
+    "mm2": 1,
+    "chain_id": 8453,
+    "decimals": 18,
+    "avg_blocktime": 0.2,
+    "required_confirmations": 10,
+    "protocol": {
+      "type": "ERC20",
+      "protocol_data": {
+        "platform": "ETH-BASE",
+        "contract_address": "0xe904AEA5E1b110c9174728fA2efFc8aeD19E98Ef"
+      }
+    },
+    "derivation_path": "m/44'/60'"
+  },
+  {
     "coin": "PAXG-PLG20",
     "name": "paxg_plg20",
     "fname": "PAX Gold",
@@ -10037,6 +10085,29 @@
     "derivation_path": "m/44'/60'",
     "links": {
       "homepage": "https://www.pepe.vip"
+    }
+  },
+  {
+    "coin": "PEPEW",
+    "name": "PEPEPOW",
+    "fname": "PEPE-POW",
+    "rpcport": 8834,
+    "pubtype": 55,
+    "p2shtype": 16,
+    "wiftype": 204,
+    "segwit": false,
+    "txfee": 1000,
+    "confpath": "USERHOME/.PEPEPOWcore/PEPEPOW.conf",
+    "mm2": 1,
+    "sign_message_prefix": "DarkCoin Signed Message:\n",
+    "required_confirmations": 8,
+    "avg_blocktime": 20,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/MattF42/PePe-core",
+      "homepage": "https://pepepow.org"
     }
   },
   {
@@ -11036,6 +11107,8 @@
     "dust": 5460,
     "segwit": true,
     "bech32_hrp": "rin",
+    "fork_id": "0x00034840",
+    "signature_version": "fork_id",
     "mm2": 1,
     "required_confirmations": 2,
     "avg_blocktime": 60,
@@ -11062,6 +11135,8 @@
     "dust": 5460,
     "segwit": true,
     "bech32_hrp": "rin",
+    "fork_id": "0x00034840",
+    "signature_version": "fork_id",
     "address_format": {
       "format": "segwit"
     },
@@ -12441,7 +12516,6 @@
     "segwit": true,
     "bech32_hrp": "tb",
     "txfee": 0,
-    "estimate_fee_mode": "ECONOMICAL",
     "mm2": 1,
     "is_testnet": true,
     "required_confirmations": 0,
@@ -12466,7 +12540,6 @@
     },
     "orderbook_ticker": "tBTC",
     "txfee": 0,
-    "estimate_fee_mode": "ECONOMICAL",
     "mm2": 1,
     "is_testnet": true,
     "required_confirmations": 0,
@@ -14077,6 +14150,8 @@
     "pubtype": 60,
     "p2shtype": 85,
     "wiftype": 188,
+    "txfee": 10000,
+    "dingo_fee": true,
     "txversion": 4,
     "overwintered": 1,
     "mm2": 1,
@@ -14098,6 +14173,8 @@
     "pubtype": 60,
     "p2shtype": 85,
     "wiftype": 188,
+    "txfee": 10000,
+    "dingo_fee": true,
     "txversion": 4,
     "overwintered": 1,
     "mm2": 1,
@@ -14355,6 +14432,8 @@
     "pubtype": 60,
     "p2shtype": 85,
     "wiftype": 188,
+    "txfee": 10000,
+    "dingo_fee": true,
     "txversion": 4,
     "overwintered": 1,
     "mm2": 1,
@@ -15416,6 +15495,25 @@
     "derivation_path": "m/44'/60'"
   },
   {
+    "coin": "YFI-BASE",
+    "name": "yfi_base",
+    "fname": "yearn.finance",
+    "rpcport": 80,
+    "mm2": 1,
+    "chain_id": 8453,
+    "decimals": 18,
+    "avg_blocktime": 0.2,
+    "required_confirmations": 10,
+    "protocol": {
+      "type": "ERC20",
+      "protocol_data": {
+        "platform": "ETH-BASE",
+        "contract_address": "0x9EaF8C1E34F05a589EDa6BAfdF391Cf6Ad3CB239"
+      }
+    },
+    "derivation_path": "m/44'/60'"
+  },
+  {
     "coin": "YFI-BEP20",
     "name": "yfi_bep20",
     "fname": "yearn.finance",
@@ -15744,6 +15842,7 @@
     "consensus_branch_id": "0x77190ad9",
     "txfee": 70000,
     "mm2": 1,
+    "wallet_only": true,
     "required_confirmations": 3,
     "avg_blocktime": 25,
     "protocol": {
@@ -16461,7 +16560,7 @@
     },
     "derivation_path": "m/44'/5718349'",
     "links": {
-      "github": "https://github.com/wamcoin-Project/wam-coin",
+      "github": "https://github.com/wam-coin/wamcore",
       "homepage": "https://wamcoin.org"
     }
   },
@@ -16839,5 +16938,77 @@
       "github": "https://github.com/gamgsp/gspcoin",
       "homepage": "https://gspcoin.us"
     }
+  },
+  {
+    "coin": "SOL",
+    "name": "solana",
+    "fname": "Solana",
+    "mm2": 1,
+    "wallet_only": true,
+    "is_testnet": false,
+    "decimals": 9,
+    "avg_blocktime": 0.4,
+    "required_confirmations": 1,
+    "protocol": {
+      "type": "SOLANA",
+      "protocol_data": {}
+    },
+    "derivation_path": "m/44'/501'"
+  },
+  {
+    "coin": "TESTSOL",
+    "name": "solana_devnet",
+    "fname": "Solana (Devnet)",
+    "mm2": 1,
+    "wallet_only": false,
+    "is_testnet": true,
+    "decimals": 9,
+    "avg_blocktime": 0.4,
+    "required_confirmations": 1,
+    "protocol": {
+      "type": "SOLANA",
+      "protocol_data": {}
+    },
+    "derivation_path": "m/44'/501'"
+  },
+  {
+    "coin": "USDC-SOL",
+    "name": "usdc_sol",
+    "fname": "USD Coin (Solana)",
+    "mm2": 1,
+    "wallet_only": true,
+    "is_testnet": false,
+    "avg_blocktime": 0.4,
+    "required_confirmations": 1,
+    "protocol": {
+      "type": "SOLANATOKEN",
+      "protocol_data": {
+        "platform": "SOL",
+        "decimals": 6,
+        "mint_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "program_id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+      }
+    },
+    "derivation_path": "m/44'/501'"
+  },
+  {
+    "coin": "TESTUSDC-TESTSOL",
+    "name": "usdc_sol_devnet",
+    "fname": "USD Coin (Solana Devnet)",
+    "mm2": 1,
+    "wallet_only": false,
+    "is_testnet": true,
+    "avg_blocktime": 0.4,
+    "required_confirmations": 1,
+    "protocol": {
+      "type": "SOLANATOKEN",
+      "protocol_data": {
+        "platform": "TESTSOL",
+        "decimals": 6,
+        "mint_address": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+        "program_id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+      }
+    },
+    "derivation_path": "m/44'/501'"
   }
 ]

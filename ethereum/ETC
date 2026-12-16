@@ -3,8 +3,7 @@
   "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
   "rpc_nodes": [
     {
-      "url": "https://0xrpc.io/etc",
-      "ws_url": "wss://0xrpc.io/etc"
+      "url": "https://rpc.classix.dev"
     },
     {
       "url": "https://rpc.etcmc.xyz"
@@ -13,7 +12,7 @@
       "url": "https://rpc.swiftnodes.io/rpc/etc"
     },
     {
-      "url": "https://etc.etcdesktop.com"
+      "url": "https://api.blockvectra.com/v1/ethereum_classic_mainnet/public"
     }
   ]
 }

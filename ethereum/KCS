@@ -6,6 +6,12 @@
       "url": "https://rpc-mainnet.kcc.network"
     },
     {
+      "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
+    },
+    {
+      "url": "https://321.rpc.thirdweb.com"
+    },
+    {
       "url": "https://kcc-rpc.com"
     }
   ]

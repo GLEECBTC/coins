@@ -3,21 +3,23 @@
     "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
     "rpc_nodes": [
         {
-            "url": "https://bsc-dataseed2.defibit.io"
+            "url": "https://rpc-bsc.blockmachine.io",
+            "ws_url": "wss://rpc-bsc.blockmachine.io"
         },
         {
-            "url": "https://bsc-dataseed3.bnbchain.org"
+            "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
+            "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
         },
         {
-            "url": "https://bsc-dataseed1.ninicoin.io"
+            "url": "https://bnb-mainnet.g.alchemy.com/public"
         },
         {
             "url": "https://bsc-rpc.publicnode.com",
             "ws_url": "wss://bsc-rpc.publicnode.com"
         },
         {
-            "url": "https://bsc1.cipig.net:18655",
-            "ws_url": "wss://bsc1.cipig.net:38655"
+            "url": "https://bnb.electrum1.cipig.net:18655",
+            "ws_url": "wss://bnb.electrum1.cipig.net:38655"
         }
     ]
 }

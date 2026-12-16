@@ -1,0 +1,26 @@
+[
+  {
+    "url": "electrum.pepepow.net:50002",
+    "protocol": "SSL",
+    "contact": [
+      { "discord": "925046926607515678" }
+    ],
+    "ws_url": "electrum.pepepow.net:50004"
+  },
+  {
+    "url": "electrum2.pepepow.net:50002",
+    "protocol": "SSL",
+    "contact": [
+      { "discord": "925046926607515678" }
+    ],
+    "ws_url": "electrum2.pepepow.net:50004"
+  },
+  {
+    "url": "pepewx3.duckdns.org:50002",
+    "protocol": "SSL",
+    "contact": [
+      { "discord": "1495442044640952366" }
+    ],
+    "ws_url": "pepewx3.duckdns.org:50004"
+  }
+]
