@@ -3606,7 +3606,8 @@
       },
       "flop-electrum.wattxchange.app:443": {
         "1792993807": "offline",
-        "1795901211": "online"
+        "1795901211": "online",
+        "1797399408": "offline"
       }
     }
   },
@@ -8697,7 +8698,8 @@
         "1793203949": "online"
       },
       "https://plasma.api.onfinality.io/public": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797399408": "offline"
       },
       "https://plasma.drpc.org": {
         "1793026562": "offline"
@@ -9122,15 +9124,18 @@
       },
       "electrum2.blackcoin.nl:20011": {
         "1792993807": "online",
-        "1795547916": "offline"
+        "1795547916": "offline",
+        "1797399408": "online"
       },
       "electrum2.blackcoin.nl:20012": {
         "1792993807": "online",
-        "1795547916": "offline"
+        "1795547916": "offline",
+        "1797399408": "online"
       },
       "electrum2.blackcoin.nl:20014": {
         "1792993807": "online",
-        "1795547916": "offline"
+        "1795547916": "offline",
+        "1797399408": "online"
       },
       "electrum3.blackcoin.nl:30011": {
         "1792993807": "online"

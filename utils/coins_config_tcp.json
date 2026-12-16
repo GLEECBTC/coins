@@ -4832,6 +4832,15 @@
                 ]
             },
             {
+                "url": "electrum2.blackcoin.nl:20012",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "michelvankessel#7656"
+                    }
+                ]
+            },
+            {
                 "url": "electrum3.blackcoin.nl:30012",
                 "protocol": "SSL",
                 "contact": [
@@ -18264,7 +18273,7 @@
         "coin": "ILV-BEP20",
         "type": "BEP-20",
         "name": "Illuvium",
-        "coinpaprika_id": "",
+        "coinpaprika_id": "ilv-illuvium",
         "coingecko_id": "illuvium",
         "livecoinwatch_id": "ILV",
         "explorer_url": "https://bscscan.com/",
@@ -40342,10 +40351,6 @@
         "nodes": [
             {
                 "url": "https://9745.rpc.thirdweb.com"
-            },
-            {
-                "url": "https://plasma.api.onfinality.io/public",
-                "ws_url": "wss://plasma.api.onfinality.io/public-ws"
             },
             {
                 "url": "https://plasma.gateway.tenderly.co"

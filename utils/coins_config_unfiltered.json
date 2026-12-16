@@ -5379,6 +5379,33 @@
                 ]
             },
             {
+                "url": "electrum2.blackcoin.nl:20011",
+                "contact": [
+                    {
+                        "discord": "michelvankessel#7656"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "electrum2.blackcoin.nl:20012",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "michelvankessel#7656"
+                    }
+                ]
+            },
+            {
+                "url": "electrum2.blackcoin.nl:20014",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "michelvankessel#7656"
+                    }
+                ]
+            },
+            {
                 "url": "electrum3.blackcoin.nl:30011",
                 "contact": [
                     {
@@ -17285,15 +17312,6 @@
                         "discord": "technovision"
                     }
                 ]
-            },
-            {
-                "url": "flop-electrum.wattxchange.app:443",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "nucash"
-                    }
-                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -21313,7 +21331,7 @@
         "coin": "ILV-BEP20",
         "type": "BEP-20",
         "name": "Illuvium",
-        "coinpaprika_id": "",
+        "coinpaprika_id": "ilv-illuvium",
         "coingecko_id": "illuvium",
         "livecoinwatch_id": "ILV",
         "explorer_url": "https://bscscan.com/",
@@ -46219,10 +46237,6 @@
         "nodes": [
             {
                 "url": "https://9745.rpc.thirdweb.com"
-            },
-            {
-                "url": "https://plasma.api.onfinality.io/public",
-                "ws_url": "wss://plasma.api.onfinality.io/public-ws"
             },
             {
                 "url": "https://plasma.gateway.tenderly.co"
