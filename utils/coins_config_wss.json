@@ -4322,6 +4322,15 @@
                 ]
             },
             {
+                "url": "electrum2.blackcoin.nl:20014",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "michelvankessel#7656"
+                    }
+                ]
+            },
+            {
                 "url": "electrum3.blackcoin.nl:30014",
                 "protocol": "WSS",
                 "contact": [
@@ -13294,53 +13303,6 @@
         "token_address_url": "tokentxns?a=",
         "explorer_block_url": "block/"
     },
-    "FLOP": {
-        "coin": "FLOP",
-        "type": "UTXO",
-        "name": "Flopcoin",
-        "coinpaprika_id": "flop-flopcoin",
-        "coingecko_id": "",
-        "livecoinwatch_id": "FLOP",
-        "explorer_url": "https://explorer.flopcoin.net/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Flopcoin Signed Message:\n",
-        "fname": "Flopcoin",
-        "rpcport": 32552,
-        "pubtype": 35,
-        "p2shtype": 22,
-        "wiftype": 158,
-        "segwit": false,
-        "txfee": 1000000,
-        "mm2": 1,
-        "required_confirmations": 5,
-        "avg_blocktime": 60,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/3'",
-        "links": {
-            "github": "https://github.com/Flopcoin/Flopcoin",
-            "homepage": "https://flopcoin.net"
-        },
-        "electrum": [
-            {
-                "url": "flop-electrum.wattxchange.app:443",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "nucash"
-                    }
-                ]
-            }
-        ],
-        "explorer_block_url": "block/"
-    },
     "FLOW-BEP20": {
         "coin": "FLOW-BEP20",
         "type": "BEP-20",
@@ -16672,7 +16634,7 @@
         "coin": "ILV-BEP20",
         "type": "BEP-20",
         "name": "Illuvium",
-        "coinpaprika_id": "",
+        "coinpaprika_id": "ilv-illuvium",
         "coingecko_id": "illuvium",
         "livecoinwatch_id": "ILV",
         "explorer_url": "https://bscscan.com/",
@@ -36689,50 +36651,6 @@
             }
         ],
         "explorer_block_url": "block/"
-    },
-    "XPL": {
-        "coin": "XPL",
-        "type": "Plasma",
-        "name": "Plasma",
-        "coinpaprika_id": "xpl-plasma",
-        "coingecko_id": "plasma",
-        "livecoinwatch_id": "_XPL",
-        "explorer_url": "https://plasmascan.to/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "fname": "Plasma",
-        "rpcport": 80,
-        "mm2": 1,
-        "chain_id": 9745,
-        "required_confirmations": 5,
-        "avg_blocktime": 1,
-        "protocol": {
-            "type": "ETH",
-            "protocol_data": {
-                "chain_id": 9745
-            }
-        },
-        "derivation_path": "m/44'/60'",
-        "max_eth_tx_type": 2,
-        "swap_gas_fee_policy": "Medium",
-        "links": {
-            "homepage": "https://www.plasma.org"
-        },
-        "swap_contract_address": "0x61EEC271c38D713F47774bC3F87916f518995048",
-        "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
-        "nodes": [
-            {
-                "url": "https://plasma.api.onfinality.io/public",
-                "ws_url": "wss://plasma.api.onfinality.io/public-ws"
-            }
-        ],
-        "explorer_block_url": "block/",
-        "binance_id": "XPL"
     },
     "XPM": {
         "coin": "XPM",
