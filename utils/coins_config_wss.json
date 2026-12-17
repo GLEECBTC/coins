@@ -5567,6 +5567,15 @@
                 ]
             },
             {
+                "url": "electrum3.btcz.rocks:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "426842722436120577"
+                    }
+                ]
+            },
+            {
                 "url": "electrum4.btcz.rocks:50004",
                 "protocol": "WSS",
                 "contact": [
@@ -6025,15 +6034,6 @@
         },
         "electrum": [
             {
-                "url": "btx-electrumx.coinsmunity.com:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "[MadCatMining]#0677"
-                    }
-                ]
-            },
-            {
                 "url": "btx.electrum1.cipig.net:30069",
                 "protocol": "WSS",
                 "contact": [
@@ -6101,15 +6101,6 @@
             "homepage": "https://bitcore.cc"
         },
         "electrum": [
-            {
-                "url": "btx-electrumx.coinsmunity.com:50003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "[MadCatMining]#0677"
-                    }
-                ]
-            },
             {
                 "url": "btx.electrum1.cipig.net:30069",
                 "protocol": "WSS",
@@ -36651,6 +36642,50 @@
             }
         ],
         "explorer_block_url": "block/"
+    },
+    "XPL": {
+        "coin": "XPL",
+        "type": "Plasma",
+        "name": "Plasma",
+        "coinpaprika_id": "xpl-plasma",
+        "coingecko_id": "plasma",
+        "livecoinwatch_id": "_XPL",
+        "explorer_url": "https://plasmascan.to/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "fname": "Plasma",
+        "rpcport": 80,
+        "mm2": 1,
+        "chain_id": 9745,
+        "required_confirmations": 5,
+        "avg_blocktime": 1,
+        "protocol": {
+            "type": "ETH",
+            "protocol_data": {
+                "chain_id": 9745
+            }
+        },
+        "derivation_path": "m/44'/60'",
+        "max_eth_tx_type": 2,
+        "swap_gas_fee_policy": "Medium",
+        "links": {
+            "homepage": "https://www.plasma.org"
+        },
+        "swap_contract_address": "0x61EEC271c38D713F47774bC3F87916f518995048",
+        "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
+        "nodes": [
+            {
+                "url": "https://plasma.api.onfinality.io/public",
+                "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            }
+        ],
+        "explorer_block_url": "block/",
+        "binance_id": "XPL"
     },
     "XPM": {
         "coin": "XPM",

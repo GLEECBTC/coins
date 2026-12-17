@@ -1257,10 +1257,12 @@
         "1792993807": "online"
       },
       "electrum3.btcz.rocks:50002": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1797472582": "online"
       },
       "electrum3.btcz.rocks:50004": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1797472582": "online"
       },
       "electrum4.btcz.rocks:50002": {
         "1792993807": "online"
@@ -1395,13 +1397,15 @@
         "1792993807": "offline",
         "1793203949": "online",
         "1797177678": "offline",
-        "1797239628": "online"
+        "1797239628": "online",
+        "1797472582": "offline"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
         "1793203949": "online",
         "1797177678": "offline",
-        "1797239628": "online"
+        "1797239628": "online",
+        "1797472582": "offline"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -1442,13 +1446,15 @@
         "1792993807": "offline",
         "1793203949": "online",
         "1797177678": "offline",
-        "1797239628": "online"
+        "1797239628": "online",
+        "1797472582": "offline"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
         "1793203949": "online",
         "1797177678": "offline",
-        "1797239628": "online"
+        "1797239628": "online",
+        "1797472582": "offline"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -8699,7 +8705,8 @@
       },
       "https://plasma.api.onfinality.io/public": {
         "1792993807": "online",
-        "1797399408": "offline"
+        "1797399408": "offline",
+        "1797472582": "online"
       },
       "https://plasma.drpc.org": {
         "1793026562": "offline"
