@@ -11154,6 +11154,60 @@
     }
   },
   {
+    "coin": "XCL",
+    "name": "projectxcl",
+    "fname": "Project Excelsior",
+    "sign_message_prefix": "Project Excelsior Signed Message:\n",
+    "rpcport": 9332,
+    "pubtype": 75,
+    "p2shtype": 28,
+    "wiftype": 176,
+    "segwit": true,
+    "bech32_hrp": "xcl",
+    "txfee": 0,
+    "dust": 54600,
+    "mm2": 1,
+    "required_confirmations": 2,
+    "avg_blocktime": 60,
+    "derivation_path": "m/44'/9332'",
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/projectxcel/projectxcl",
+      "homepage": "https://projectxcl.com"
+    }
+  },
+  {
+    "coin": "XCL-segwit",
+    "name": "projectxcl",
+    "fname": "Project Excelsior",
+    "sign_message_prefix": "Project Excelsior Signed Message:\n",
+    "rpcport": 9332,
+    "pubtype": 75,
+    "p2shtype": 28,
+    "wiftype": 176,
+    "segwit": true,
+    "bech32_hrp": "xcl",
+    "address_format": {
+      "format": "segwit"
+    },
+    "orderbook_ticker": "XCL",
+    "txfee": 0,
+    "dust": 54600,
+    "mm2": 1,
+    "required_confirmations": 2,
+    "avg_blocktime": 60,
+    "derivation_path": "m/84'/9332'",
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/projectxcel/projectxcl",
+      "homepage": "https://projectxcl.com"
+    }
+  },
+  {
     "coin": "DOC",
     "asset": "DOC",
     "fname": "DOC",
