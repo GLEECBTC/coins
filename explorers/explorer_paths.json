@@ -4,6 +4,11 @@
     "explorer_address_url": "address/",
     "explorer_block_url": "block/"
   },
+  "https://tnexplore.com/": {
+    "explorer_tx_url": "tx/",
+    "explorer_address_url": "address/",
+    "explorer_block_url": "block/"
+  },
 
   "https://explorer.kittehcoin.ca/": {
     "explorer_tx_url": "tx/",
