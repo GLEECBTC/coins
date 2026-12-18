@@ -13490,6 +13490,128 @@
         ],
         "explorer_block_url": "block/"
     },
+    "FDCX": {
+        "coin": "FDCX",
+        "type": "UTXO",
+        "name": "FDCX",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.feardc.net/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "FDCX Signed Message:\n",
+        "fname": "FDCX",
+        "rpcport": 3328,
+        "pubtype": 35,
+        "p2shtype": 40,
+        "wiftype": 163,
+        "segwit": true,
+        "bech32_hrp": "fdcx",
+        "txfee": 1000,
+        "dust": 546,
+        "mm2": 1,
+        "required_confirmations": 10,
+        "mature_confirmations": 101,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/3327'",
+        "links": {
+            "github": "https://github.com/fdcx-chain/fdcx-core",
+            "homepage": "https://feardc.net"
+        },
+        "electrum": [
+            {
+                "url": "electrum-base.feardc.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "webmaster@feardc.net"
+                    }
+                ]
+            },
+            {
+                "url": "electrum-phobos.feardc.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "webmaster@feardc.net"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "FDCX-segwit": {
+        "coin": "FDCX-segwit",
+        "type": "UTXO",
+        "name": "FDCX",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.feardc.net/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "FDCX Signed Message:\n",
+        "fname": "FDCX",
+        "rpcport": 3328,
+        "pubtype": 35,
+        "p2shtype": 40,
+        "wiftype": 163,
+        "segwit": true,
+        "bech32_hrp": "fdcx",
+        "address_format": {
+            "format": "segwit"
+        },
+        "orderbook_ticker": "FDCX",
+        "txfee": 1000,
+        "dust": 546,
+        "mm2": 1,
+        "required_confirmations": 10,
+        "mature_confirmations": 101,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/84'/3327'",
+        "links": {
+            "github": "https://github.com/fdcx-chain/fdcx-core",
+            "homepage": "https://feardc.net"
+        },
+        "electrum": [
+            {
+                "url": "electrum-base.feardc.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "webmaster@feardc.net"
+                    }
+                ]
+            },
+            {
+                "url": "electrum-phobos.feardc.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "webmaster@feardc.net"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "FDUSD-ERC20": {
         "coin": "FDUSD-ERC20",
         "type": "ERC-20",

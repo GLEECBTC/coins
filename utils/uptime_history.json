@@ -3198,6 +3198,44 @@
       }
     }
   },
+  "FDCX": {
+    "all": {
+      "1797615631": "online"
+    },
+    "by_server": {
+      "electrum-base.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-base.feardc.net:50004": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50004": {
+        "1797615631": "online"
+      }
+    }
+  },
+  "FDCX-segwit": {
+    "all": {
+      "1797615631": "online"
+    },
+    "by_server": {
+      "electrum-base.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-base.feardc.net:50004": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50004": {
+        "1797615631": "online"
+      }
+    }
+  },
   "FIRO": {
     "all": {
       "1792993807": "online"
