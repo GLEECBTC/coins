@@ -5734,7 +5734,8 @@
       "https://moonriver.drpc.org": {
         "1793026562": "online",
         "1796238430": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1797636034": "offline"
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796702149": "online",
@@ -5753,7 +5754,8 @@
       "wss://moonriver.drpc.org": {
         "1793026562": "online",
         "1796238430": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1797636034": "offline"
       },
       "wss://wss.api.moonriver.moonbeam.network": {
         "1796702149": "online",
@@ -6157,6 +6159,22 @@
       },
       "nmc2.bitcoins.sk:57002": {
         "1792993807": "online"
+      }
+    }
+  },
+  "NORTH": {
+    "all": {
+      "1797636034": "online"
+    },
+    "by_server": {
+      "electrum.tnexplore.com:50002": {
+        "1797636034": "online"
+      },
+      "pool.polarka.org:50002": {
+        "1797636034": "online"
+      },
+      "pool.polarka.org:50004": {
+        "1797636034": "online"
       }
     }
   },

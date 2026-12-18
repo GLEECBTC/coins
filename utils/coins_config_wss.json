@@ -22465,10 +22465,6 @@
                 "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://moonriver.drpc.org",
-                "ws_url": "wss://moonriver.drpc.org"
-            },
-            {
                 "url": "https://rpc.api.moonriver.moonbeam.network",
                 "ws_url": "wss://wss.api.moonriver.moonbeam.network"
             }
@@ -23158,6 +23154,63 @@
             {
                 "url": "nmc.electrum2.cipig.net:30052",
                 "protocol": "WSS"
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "NORTH": {
+        "coin": "NORTH",
+        "type": "UTXO",
+        "name": "TrueNorth",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://tnexplore.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "TrueNorth Signed Message:\n",
+        "fname": "TrueNorth",
+        "rpcport": 9554,
+        "pubtype": 53,
+        "p2shtype": 65,
+        "wiftype": 180,
+        "segwit": true,
+        "bech32_hrp": "north",
+        "address_format": {
+            "format": "segwit"
+        },
+        "txfee": 1000,
+        "dust": 5460,
+        "decimals": 8,
+        "mm2": 1,
+        "required_confirmations": 5,
+        "mature_confirmations": 100,
+        "avg_blocktime": 120,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/84'/1867'",
+        "links": {
+            "github": "https://github.com/truenorth-project/truenorth",
+            "homepage": "https://www.tncoin.xyz"
+        },
+        "electrum": [
+            {
+                "url": "pool.polarka.org:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "bzafod@proton.me"
+                    },
+                    {
+                        "github": "Polarka-monitor"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
