@@ -3,13 +3,15 @@
     "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
     "rpc_nodes": [
         {
-            "url": "https://bsc.blockrazor.xyz"
+            "url": "https://rpc-bsc.blockmachine.io",
+            "ws_url": "wss://rpc-bsc.blockmachine.io"
         },
         {
-            "url": "https://rpc-bsc.48.club"
+            "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
+            "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
         },
         {
-            "url": "https://bsc.rpc.blxrbdn.com"
+            "url": "https://bnb-mainnet.g.alchemy.com/public"
         },
         {
             "url": "https://bsc-rpc.publicnode.com",

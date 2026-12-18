@@ -46,5 +46,9 @@
       }
     ],
     "ws_url": "doge.electrum1.cipig.net:30060"
+  },
+  {
+    "url" : "dogecoin.stackwallet.com:50022",
+    "protocol" : "SSL"
   }
 ]

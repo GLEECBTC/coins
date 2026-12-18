@@ -5,6 +5,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -21,6 +24,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -256,6 +262,9 @@
       "https://avalanche-c-chain-rpc.publicnode.com": {
         "1792993807": "online"
       },
+      "https://avalanche-rpc.blockreq.com/v1/rpc/public": {
+        "1797307036": "online"
+      },
       "https://avalanche.drpc.org": {
         "1792993807": "online"
       },
@@ -265,8 +274,14 @@
       "https://avax.api.pocket.network": {
         "1792993807": "online"
       },
+      "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc": {
+        "1797087058": "online"
+      },
       "wss://avalanche-c-chain-rpc.publicnode.com": {
         "1792993807": "online"
+      },
+      "wss://avalanche-rpc.blockreq.com/v1/rpc/public": {
+        "1797307036": "online"
       },
       "wss://avalanche.drpc.org": {
         "1792993807": "online",
@@ -364,6 +379,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -380,6 +398,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -936,8 +957,13 @@
   "BNB": {
     "all": {},
     "by_server": {
+      "https://bnb-mainnet.g.alchemy.com/public": {
+        "1797307036": "online"
+      },
       "https://bnb.electrum1.cipig.net:18655": {
-        "1796911021": "online"
+        "1796911021": "online",
+        "1797033845": "offline",
+        "1797036795": "online"
       },
       "https://bsc-dataseed1.ninicoin.io": {
         "1792993807": "online"
@@ -947,6 +973,9 @@
       },
       "https://bsc-dataseed3.bnbchain.org": {
         "1792993807": "online"
+      },
+      "https://bsc-rpc.blockreq.com/v1/rpc/public": {
+        "1797307036": "online"
       },
       "https://bsc-rpc.publicnode.com": {
         "1792993807": "online"
@@ -963,14 +992,28 @@
       "https://rpc-bsc.48.club": {
         "1797011372": "online"
       },
+      "https://rpc-bsc.blockmachine.io": {
+        "1797239628": "online"
+      },
       "wss://bnb.electrum1.cipig.net:38655": {
-        "1796911021": "online"
+        "1796911021": "online",
+        "1797033845": "offline",
+        "1797036795": "online"
+      },
+      "wss://bsc-rpc.blockreq.com/v1/rpc/public": {
+        "1797307036": "online"
       },
       "wss://bsc-rpc.publicnode.com": {
         "1792993807": "online"
       },
       "wss://bsc1.cipig.net:38655": {
         "1792993807": "online"
+      },
+      "wss://rpc-bsc.48.club/ws": {
+        "1797064668": "offline"
+      },
+      "wss://rpc-bsc.blockmachine.io": {
+        "1797239628": "online"
       }
     }
   },
@@ -1214,10 +1257,12 @@
         "1792993807": "online"
       },
       "electrum3.btcz.rocks:50002": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1797472582": "online"
       },
       "electrum3.btcz.rocks:50004": {
-        "1792993807": "offline"
+        "1792993807": "offline",
+        "1797472582": "online"
       },
       "electrum4.btcz.rocks:50002": {
         "1792993807": "online"
@@ -1350,11 +1395,19 @@
       },
       "btx-electrumx.coinsmunity.com:50002": {
         "1792993807": "offline",
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797177678": "offline",
+        "1797239628": "online",
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797177678": "offline",
+        "1797239628": "online",
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -1393,11 +1446,19 @@
       },
       "btx-electrumx.coinsmunity.com:50002": {
         "1792993807": "offline",
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797177678": "offline",
+        "1797239628": "online",
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797177678": "offline",
+        "1797239628": "online",
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -1802,6 +1863,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -1909,6 +1973,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -2013,6 +2080,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -2029,6 +2099,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -2161,6 +2234,9 @@
       },
       "dash.electrum2.cipig.net:30061": {
         "1792993807": "online"
+      },
+      "dash.stackwallet.com:60002": {
+        "1797036795": "online"
       }
     }
   },
@@ -2363,23 +2439,28 @@
         "1793203949": "online"
       },
       "electrumx.dgc.ewmcx.org:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797357619": "offline"
       },
       "electrumx.dgc.ewmcx.org:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797357619": "offline"
       },
       "electrumx.dgc.ewmcx.org:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797357619": "offline"
       },
       "failover.dgc.ewmcx.biz:50002": {
         "1792993807": "online",
         "1794293453": "offline",
-        "1794359738": "online"
+        "1794359738": "online",
+        "1797357619": "offline"
       },
       "failover.dgc.ewmcx.biz:50003": {
         "1792993807": "online",
         "1794293453": "offline",
-        "1794359738": "online"
+        "1794359738": "online",
+        "1797357619": "offline"
       }
     }
   },
@@ -2694,6 +2775,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -2727,6 +2811,9 @@
       },
       "doge.electrum2.cipig.net:30060": {
         "1792993807": "online"
+      },
+      "dogecoin.stackwallet.com:50022": {
+        "1797033845": "online"
       }
     }
   },
@@ -2963,6 +3050,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -2981,10 +3071,14 @@
         "1792993807": "online",
         "1795901211": "offline"
       },
+      "https://api.blockvectra.com/v1/ethereum_classic_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://etc.etcdesktop.com": {
         "1792993807": "online",
         "1793516861": "offline",
-        "1793553574": "online"
+        "1793553574": "online",
+        "1797177678": "offline"
       },
       "https://rpc.classix.dev": {
         "1796702149": "online"
@@ -3010,11 +3104,20 @@
       "https://eth.drpc.org": {
         "1792993807": "online"
       },
+      "https://eth.nodely.dev": {
+        "1797307036": "online"
+      },
+      "https://ethereum-mainnet.rpc.thyme.sh/public": {
+        "1797064668": "online"
+      },
       "https://ethereum-rpc.publicnode.com": {
         "1792993807": "online"
       },
       "https://mainnet.gateway.tenderly.co": {
         "1792993807": "online"
+      },
+      "https://rpc-eth.blockmachine.io": {
+        "1797307036": "online"
       },
       "wss://eth.api.pocket.network": {
         "1792993807": "online",
@@ -3025,11 +3128,17 @@
       "wss://eth.drpc.org": {
         "1792993807": "online"
       },
+      "wss://eth.nodely.dev/ws": {
+        "1797307036": "online"
+      },
       "wss://ethereum-rpc.publicnode.com": {
         "1792993807": "online"
       },
       "wss://mainnet.gateway.tenderly.co": {
         "1792993807": "online"
+      },
+      "wss://rpc-eth.blockmachine.io": {
+        "1797307036": "online"
       }
     }
   },
@@ -3038,6 +3147,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -3083,6 +3195,44 @@
       },
       "wss://rpc.energyweb.org/ws": {
         "1792993807": "online"
+      }
+    }
+  },
+  "FDCX": {
+    "all": {
+      "1797615631": "online"
+    },
+    "by_server": {
+      "electrum-base.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-base.feardc.net:50004": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50004": {
+        "1797615631": "online"
+      }
+    }
+  },
+  "FDCX-segwit": {
+    "all": {
+      "1797615631": "online"
+    },
+    "by_server": {
+      "electrum-base.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-base.feardc.net:50004": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50004": {
+        "1797615631": "online"
       }
     }
   },
@@ -3504,18 +3654,25 @@
       },
       "flop-electrum.wattxchange.app:443": {
         "1792993807": "offline",
-        "1795901211": "online"
+        "1795901211": "online",
+        "1797399408": "offline"
       }
     }
   },
   "FLR": {
     "all": {},
     "by_server": {
+      " https://rpc.ankr.com/flare": {
+        "1797177678": "online"
+      },
       "https://flare-api.flare.network/ext/C/rpc": {
         "1792993807": "online"
       },
       "https://flare.rpc.thirdweb.com": {
         "1792993807": "online"
+      },
+      "https://rpc.ankr.com/flare": {
+        "1797198263": "online"
       },
       "https://rpc.au.cc/flare": {
         "1792993807": "online",
@@ -3536,7 +3693,8 @@
   "FLUX": {
     "all": {
       "1792993807": "online",
-      "1796702149": "offline"
+      "1796702149": "offline",
+      "1797357619": "online"
     },
     "by_server": {
       "electrumx.runonflux.io:50001": {
@@ -3551,7 +3709,8 @@
         "1793026562": "online",
         "1793553574": "offline",
         "1794724948": "online",
-        "1796702149": "offline"
+        "1796702149": "offline",
+        "1797357619": "online"
       },
       "electrumx2.runonflux.io:50004": {
         "1792993807": "offline"
@@ -3633,13 +3792,16 @@
         "1792993807": "online"
       },
       "electrum2.netseed.net:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797614967": "offline"
       },
       "electrum2.netseed.net:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797614967": "offline"
       },
       "electrum2.netseed.net:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797614967": "offline"
       }
     }
   },
@@ -3707,7 +3869,8 @@
       "https://moonbeam.drpc.org": {
         "1793625583": "online",
         "1794724948": "offline",
-        "1796309109": "online"
+        "1796309109": "online",
+        "1797198263": "offline"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -3717,7 +3880,8 @@
       "wss://moonbeam.drpc.org": {
         "1793625583": "online",
         "1794724948": "offline",
-        "1796309109": "online"
+        "1796309109": "online",
+        "1797198263": "offline"
       }
     }
   },
@@ -3770,6 +3934,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -3906,11 +4073,17 @@
       "https://999.rpc.thirdweb.com": {
         "1796957790": "online"
       },
+      "https://api.blockvectra.com/v1/hyperevm_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://hyperevm.rpc.sentio.xyz": {
         "1792993807": "online"
       },
       "https://hyperliquid-rpc.publicnode.com": {
         "1794293453": "online"
+      },
+      "https://hyperliquid.api.pocket.network": {
+        "1797307036": "online"
       },
       "https://hyperliquid.drpc.org": {
         "1792993807": "online"
@@ -3928,6 +4101,9 @@
       },
       "https://rpc.hypurrscan.io": {
         "1792993807": "online"
+      },
+      "wss://hyperliquid-rpc.publicnode.com": {
+        "1797239628": "online"
       },
       "wss://hyperliquid.drpc.org": {
         "1792993807": "online"
@@ -4490,6 +4666,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -4990,6 +5169,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -5145,6 +5327,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -5391,6 +5576,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -5408,6 +5596,9 @@
       "https://mantle-rpc.publicnode.com": {
         "1792993807": "online"
       },
+      "https://mantle.api.pocket.network": {
+        "1797177678": "online"
+      },
       "https://mantle.drpc.org": {
         "1792993807": "online"
       },
@@ -5422,6 +5613,9 @@
       },
       "wss://mantle.drpc.org": {
         "1792993807": "online"
+      },
+      "wss://rpc-mantle.blockmachine.io": {
+        "1797239628": "online"
       }
     }
   },
@@ -5433,6 +5627,9 @@
       },
       "https://infra.originstake.com/monad/evm": {
         "1793203949": "online"
+      },
+      "https://monad-mainnet-rpc.natsai.xyz": {
+        "1797307036": "online"
       },
       "https://monad-mainnet-rpc.spidernode.net": {
         "1792993807": "online"
@@ -5446,11 +5643,17 @@
       "https://rpc.monad.xyz": {
         "1792993807": "online"
       },
+      "https://rpc.swiftnodes.io/rpc/monad": {
+        "1797177678": "online"
+      },
       "https://rpc3.monad.xyz": {
         "1792993807": "online"
       },
       "wss://gm.monad.at.htw.tech": {
         "1793026562": "offline"
+      },
+      "wss://monad-mainnet-rpc.natsai.xyz": {
+        "1797307036": "online"
       },
       "wss://wss.monad-rpc.huginn.tech": {
         "1792993807": "online"
@@ -5535,7 +5738,10 @@
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796702149": "online",
-        "1797011372": "offline"
+        "1797011372": "offline",
+        "1797033845": "online",
+        "1797064668": "offline",
+        "1797087058": "online"
       },
       "wss://moonriver.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -5751,6 +5957,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -6329,6 +6538,9 @@
       "https://poly.api.pocket.network": {
         "1792993807": "online"
       },
+      "https://polygon-bor-rpc.blockreq.com/v1/rpc/public": {
+        "1797307036": "online"
+      },
       "https://polygon-bor-rpc.publicnode.com": {
         "1792993807": "online"
       },
@@ -6338,9 +6550,18 @@
       "https://polygon.gateway.tenderly.co": {
         "1792993807": "online"
       },
+      "https://rpc-mainnet.matic.quiknode.pro": {
+        "1797087058": "online"
+      },
+      "https://rpc-polygon.blockmachine.io": {
+        "1797307036": "online"
+      },
       "wss://poly.api.pocket.network": {
         "1792993807": "online",
         "1795134881": "offline"
+      },
+      "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public": {
+        "1797307036": "online"
       },
       "wss://polygon-bor-rpc.publicnode.com": {
         "1792993807": "online"
@@ -6350,6 +6571,9 @@
       },
       "wss://polygon.gateway.tenderly.co": {
         "1792993807": "online"
+      },
+      "wss://rpc-polygon.blockmachine.io": {
+        "1797307036": "online"
       }
     }
   },
@@ -6396,6 +6620,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -6943,6 +7170,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -6976,6 +7206,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -6992,6 +7225,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -7057,6 +7293,9 @@
   "TAO": {
     "all": {},
     "by_server": {
+      "https://api.iteradian.com/rpc/public/bittensor-evm": {
+        "1797239628": "online"
+      },
       "https://bittensor-finney.api.onfinality.io/public": {
         "1794293453": "online"
       },
@@ -7479,6 +7718,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -7603,6 +7845,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -7668,6 +7913,9 @@
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
       },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
+      },
       "https://kcc-rpc.com": {
         "1792993807": "online"
       },
@@ -7682,6 +7930,9 @@
   "USDC-TAO": {
     "all": {},
     "by_server": {
+      "https://api.iteradian.com/rpc/public/bittensor-evm": {
+        "1797239628": "online"
+      },
       "https://bittensor-finney.api.onfinality.io/public": {
         "1794293453": "online"
       },
@@ -7743,6 +7994,9 @@
       "https://rpc.xdcrpc.com": {
         "1792993807": "online"
       },
+      "https://xdc.drpc.org": {
+        "1797307036": "online"
+      },
       "wss://rpc.plugin.global/ws/xdcmainnet": {
         "1793203949": "online",
         "1793625583": "offline",
@@ -7750,21 +8004,32 @@
         "1794359738": "offline",
         "1794380539": "online",
         "1796957790": "offline",
-        "1797011372": "online"
+        "1797011372": "online",
+        "1797036795": "offline",
+        "1797087058": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
+      },
+      "wss://xdc.drpc.org": {
+        "1797307036": "online"
       }
     }
   },
   "USDT-FLR": {
     "all": {},
     "by_server": {
+      " https://rpc.ankr.com/flare": {
+        "1797177678": "online"
+      },
       "https://flare-api.flare.network/ext/C/rpc": {
         "1792993807": "online"
       },
       "https://flare.rpc.thirdweb.com": {
         "1792993807": "online"
+      },
+      "https://rpc.ankr.com/flare": {
+        "1797198263": "online"
       },
       "https://rpc.au.cc/flare": {
         "1792993807": "online",
@@ -7787,6 +8052,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -8029,17 +8297,51 @@
       "1792993807": "online"
     },
     "by_server": {
+      "_metadata": {
+        "electrum.wamcoin.org:50002": {
+          "contact": [
+            {
+              "email": "wam.coin.official@proton.me"
+            }
+          ]
+        },
+        "electrum.wamcoin.org:50004": {
+          "contact": [
+            {
+              "email": "wam.coin.official@proton.me"
+            }
+          ]
+        },
+        "electrum2.wamcoin.org:50002": {
+          "contact": [
+            {
+              "email": "wam.coin.official@proton.me"
+            }
+          ]
+        },
+        "electrum2.wamcoin.org:50004": {
+          "contact": [
+            {
+              "email": "wam.coin.official@proton.me"
+            }
+          ]
+        }
+      },
       "electrum.wamcoin.org:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797239628": "offline"
       },
       "electrum.wamcoin.org:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797239628": "offline"
       },
       "electrum2.wamcoin.org:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797239628": "offline"
       },
       "electrum2.wamcoin.org:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797239628": "offline"
       },
       "wam.zcd.lol:50002": {
         "1793787594": "online"
@@ -8112,6 +8414,44 @@
       }
     }
   },
+  "XCL": {
+    "all": {
+      "1797614967": "online"
+    },
+    "by_server": {
+      "electrum1.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum1.projectxcl.com:50004": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50004": {
+        "1797614967": "online"
+      }
+    }
+  },
+  "XCL-segwit": {
+    "all": {
+      "1797614967": "online"
+    },
+    "by_server": {
+      "electrum1.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum1.projectxcl.com:50004": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50004": {
+        "1797614967": "online"
+      }
+    }
+  },
   "XDAI": {
     "all": {},
     "by_server": {
@@ -8162,6 +8502,9 @@
       "https://rpc.xdcrpc.com": {
         "1792993807": "online"
       },
+      "https://xdc.drpc.org": {
+        "1797307036": "online"
+      },
       "wss://rpc.plugin.global/ws/xdcmainnet": {
         "1793203949": "online",
         "1793625583": "offline",
@@ -8169,10 +8512,15 @@
         "1794359738": "offline",
         "1794380539": "online",
         "1796957790": "offline",
-        "1797011372": "online"
+        "1797011372": "online",
+        "1797036795": "offline",
+        "1797087058": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
+      },
+      "wss://xdc.drpc.org": {
+        "1797307036": "online"
       }
     }
   },
@@ -8439,7 +8787,9 @@
         "1793203949": "online"
       },
       "https://plasma.api.onfinality.io/public": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797399408": "offline",
+        "1797472582": "online"
       },
       "https://plasma.drpc.org": {
         "1793026562": "offline"
@@ -8640,6 +8990,9 @@
     "by_server": {
       "https://321.rpc.thirdweb.com": {
         "1796702149": "online"
+      },
+      "https://api.blockvectra.com/v1/kcc_mainnet/public": {
+        "1797239628": "online"
       },
       "https://kcc-rpc.com": {
         "1792993807": "online"
@@ -8861,15 +9214,18 @@
       },
       "electrum2.blackcoin.nl:20011": {
         "1792993807": "online",
-        "1795547916": "offline"
+        "1795547916": "offline",
+        "1797399408": "online"
       },
       "electrum2.blackcoin.nl:20012": {
         "1792993807": "online",
-        "1795547916": "offline"
+        "1795547916": "offline",
+        "1797399408": "online"
       },
       "electrum2.blackcoin.nl:20014": {
         "1792993807": "online",
-        "1795547916": "offline"
+        "1795547916": "offline",
+        "1797399408": "online"
       },
       "electrum3.blackcoin.nl:30011": {
         "1792993807": "online"

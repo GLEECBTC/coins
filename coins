@@ -2931,6 +2931,8 @@
     "pubtype": 60,
     "p2shtype": 85,
     "wiftype": 188,
+    "txfee": 10000,
+    "dingo_fee": true,
     "txversion": 4,
     "overwintered": 1,
     "mm2": 1,
@@ -5099,6 +5101,62 @@
     "derivation_path": "m/44'/60'",
     "links": {
       "homepage": "https://www.energyweb.org"
+    }
+  },
+  {
+    "coin": "FDCX",
+    "name": "fdcx",
+    "fname": "FDCX",
+    "rpcport": 3328,
+    "pubtype": 35,
+    "p2shtype": 40,
+    "wiftype": 163,
+    "segwit": true,
+    "bech32_hrp": "fdcx",
+    "txfee": 1000,
+    "dust": 546,
+    "mm2": 1,
+    "sign_message_prefix": "FDCX Signed Message:\n",
+    "required_confirmations": 10,
+    "mature_confirmations": 101,
+    "avg_blocktime": 60,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/44'/3327'",
+    "links": {
+      "github": "https://github.com/fdcx-chain/fdcx-core",
+      "homepage": "https://feardc.net"
+    }
+  },
+  {
+    "coin": "FDCX-segwit",
+    "name": "fdcx",
+    "fname": "FDCX",
+    "rpcport": 3328,
+    "pubtype": 35,
+    "p2shtype": 40,
+    "wiftype": 163,
+    "segwit": true,
+    "bech32_hrp": "fdcx",
+    "address_format": {
+      "format": "segwit"
+    },
+    "orderbook_ticker": "FDCX",
+    "txfee": 1000,
+    "dust": 546,
+    "mm2": 1,
+    "sign_message_prefix": "FDCX Signed Message:\n",
+    "required_confirmations": 10,
+    "mature_confirmations": 101,
+    "avg_blocktime": 60,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/84'/3327'",
+    "links": {
+      "github": "https://github.com/fdcx-chain/fdcx-core",
+      "homepage": "https://feardc.net"
     }
   },
   {
@@ -11182,6 +11240,60 @@
     }
   },
   {
+    "coin": "XCL",
+    "name": "projectxcl",
+    "fname": "Project Excelsior",
+    "sign_message_prefix": "Projectxcl Signed Message:\n",
+    "rpcport": 9332,
+    "pubtype": 75,
+    "p2shtype": 28,
+    "wiftype": 176,
+    "segwit": true,
+    "bech32_hrp": "xcl",
+    "txfee": 10000,
+    "dust": 54600,
+    "mm2": 1,
+    "required_confirmations": 2,
+    "avg_blocktime": 60,
+    "derivation_path": "m/44'/9332'",
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/projectxcel/projectxcl",
+      "homepage": "https://projectxcl.com"
+    }
+  },
+  {
+    "coin": "XCL-segwit",
+    "name": "projectxcl",
+    "fname": "Project Excelsior",
+    "sign_message_prefix": "Projectxcl Signed Message:\n",
+    "rpcport": 9332,
+    "pubtype": 75,
+    "p2shtype": 28,
+    "wiftype": 176,
+    "segwit": true,
+    "bech32_hrp": "xcl",
+    "address_format": {
+      "format": "segwit"
+    },
+    "orderbook_ticker": "XCL",
+    "txfee": 10000,
+    "dust": 54600,
+    "mm2": 1,
+    "required_confirmations": 2,
+    "avg_blocktime": 60,
+    "derivation_path": "m/84'/9332'",
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/projectxcel/projectxcl",
+      "homepage": "https://projectxcl.com"
+    }
+  },
+  {
     "coin": "DOC",
     "asset": "DOC",
     "fname": "DOC",
@@ -14178,6 +14290,8 @@
     "pubtype": 60,
     "p2shtype": 85,
     "wiftype": 188,
+    "txfee": 10000,
+    "dingo_fee": true,
     "txversion": 4,
     "overwintered": 1,
     "mm2": 1,
@@ -14199,6 +14313,8 @@
     "pubtype": 60,
     "p2shtype": 85,
     "wiftype": 188,
+    "txfee": 10000,
+    "dingo_fee": true,
     "txversion": 4,
     "overwintered": 1,
     "mm2": 1,
@@ -14456,6 +14572,8 @@
     "pubtype": 60,
     "p2shtype": 85,
     "wiftype": 188,
+    "txfee": 10000,
+    "dingo_fee": true,
     "txversion": 4,
     "overwintered": 1,
     "mm2": 1,

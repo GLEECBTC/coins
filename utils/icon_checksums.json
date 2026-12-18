@@ -83,10 +83,6 @@
     "original": "c2d1a565811434b2e44ed9f077abbd54c052dfc21a9537d7f2e15440d28dde27",
     "processed": "5385c80ab903a14abece2f652959e2746e204873d06dc054e696ed83748b3740"
   },
-  "emc2.png": {
-    "original": "bc7d3451fd9b79e5d7a938cc37e6d080b11d6d3aa366dfccaab12316f2372210",
-    "processed": "b3a79d3a0e91028b86cc3f9e5355ea9a58285f4169000dd36596496b74eb7c69"
-  },
   "xpm.png": {
     "original": "e6b867734d7901e8b60c4bd5d262a49cb93c19ab2fe72f7b2dd02081ec3bc058",
     "processed": "5c21f712ac16151fd1f656091cd30c3e7f7dd5392988a566999f8deaa2993e88"
@@ -1810,5 +1806,13 @@
   "meows.png": {
     "original": "77925dc06eb68514a65bdec5b0481c1f8fe584b6127479042029e1f2ea9f5ed1",
     "processed": "9bbeb963ff089fd56347708276349287ce30fb76ff4122d6dde614694082e315"
+  },
+  "xcl.png": {
+    "original": "673e02d3b494abc03772e909510c0f471124f570d1b42a95be80a9f8065d6005",
+    "processed": "ce37dcda87ced9ca7bf1dea8488636acbebc457e1310f68de439007e737e1c85"
+  },
+  "fdcx.png": {
+    "original": "d40aa72cec1de1cdce19f1d84a33899d0a81092804838a0788d7c0777cb64b79",
+    "processed": "d003a4182290c05266283fbebf1298ca9f73bb0bd8799e8339410684a08db319"
   }
 }
