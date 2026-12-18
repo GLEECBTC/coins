@@ -1398,14 +1398,16 @@
         "1793203949": "online",
         "1797177678": "offline",
         "1797239628": "online",
-        "1797472582": "offline"
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
         "1793203949": "online",
         "1797177678": "offline",
         "1797239628": "online",
-        "1797472582": "offline"
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -1447,14 +1449,16 @@
         "1793203949": "online",
         "1797177678": "offline",
         "1797239628": "online",
-        "1797472582": "offline"
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
         "1793203949": "online",
         "1797177678": "offline",
         "1797239628": "online",
-        "1797472582": "offline"
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -3750,13 +3754,16 @@
         "1792993807": "online"
       },
       "electrum2.netseed.net:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797614967": "offline"
       },
       "electrum2.netseed.net:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797614967": "offline"
       },
       "electrum2.netseed.net:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797614967": "offline"
       }
     }
   },
@@ -8366,6 +8373,44 @@
       },
       "electrum2.wojakcoin.cash:50003": {
         "1792993807": "online"
+      }
+    }
+  },
+  "XCL": {
+    "all": {
+      "1797614967": "online"
+    },
+    "by_server": {
+      "electrum1.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum1.projectxcl.com:50004": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50004": {
+        "1797614967": "online"
+      }
+    }
+  },
+  "XCL-segwit": {
+    "all": {
+      "1797614967": "online"
+    },
+    "by_server": {
+      "electrum1.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum1.projectxcl.com:50004": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50004": {
+        "1797614967": "online"
       }
     }
   },
