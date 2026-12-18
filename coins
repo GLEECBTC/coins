@@ -11164,7 +11164,7 @@
     "wiftype": 176,
     "segwit": true,
     "bech32_hrp": "xcl",
-    "txfee": 0,
+    "txfee": 10000,
     "dust": 54600,
     "mm2": 1,
     "required_confirmations": 2,
@@ -11193,7 +11193,7 @@
       "format": "segwit"
     },
     "orderbook_ticker": "XCL",
-    "txfee": 0,
+    "txfee": 10000,
     "dust": 54600,
     "mm2": 1,
     "required_confirmations": 2,
