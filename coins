@@ -5933,25 +5933,6 @@
     "derivation_path": "m/44'/60'"
   },
   {
-    "coin": "GBX-BEP20",
-    "name": "gbx_bep20",
-    "fname": "GoByte",
-    "rpcport": 80,
-    "mm2": 1,
-    "chain_id": 56,
-    "decimals": 18,
-    "avg_blocktime": 0.45,
-    "required_confirmations": 3,
-    "protocol": {
-      "type": "ERC20",
-      "protocol_data": {
-        "platform": "BNB",
-        "contract_address": "0x8E10F08C9A56a93B6adbfBcFda421919B3357596"
-      }
-    },
-    "derivation_path": "m/44'/60'"
-  },
-  {
     "coin": "GENIUS-BEP20",
     "name": "genius_bep20",
     "fname": "Genius",
