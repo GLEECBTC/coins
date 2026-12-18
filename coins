@@ -4304,27 +4304,6 @@
     }
   },
   {
-    "coin": "DP",
-    "sign_message_prefix": "Komodo Signed Message:\n",
-    "asset": "DP",
-    "fname": "DigitalPrice",
-    "is_privacy_coin": true,
-    "rpcport": 28388,
-    "pubtype": 60,
-    "p2shtype": 85,
-    "wiftype": 188,
-    "txversion": 4,
-    "overwintered": 1,
-    "mm2": 1,
-    "required_confirmations": 5,
-    "avg_blocktime": 60,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/141'",
-    "trezor_coin": "Komodo"
-  },
-  {
     "coin": "DOI",
     "name": "doichain",
     "fname": "Doichain",
@@ -5952,30 +5931,6 @@
       }
     },
     "derivation_path": "m/44'/60'"
-  },
-  {
-    "coin": "GBX",
-    "name": "gobyte",
-    "fname": "GoByte",
-    "confpath": "USERHOME/.gobytecore/gobyte.conf",
-    "rpcport": 12454,
-    "pubtype": 38,
-    "p2shtype": 10,
-    "wiftype": 198,
-    "segwit": false,
-    "txfee": 10000,
-    "mm2": 1,
-    "sign_message_prefix": "DarkCoin Signed Message:\n",
-    "required_confirmations": 3,
-    "avg_blocktime": 150,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/176'",
-    "links": {
-      "github": "https://github.com/gobytecoin/gobyte",
-      "homepage": "https://gobyte.network"
-    }
   },
   {
     "coin": "GBX-BEP20",
@@ -10353,24 +10308,6 @@
     "derivation_path": "m/44'/60'"
   },
   {
-    "coin": "PRCY",
-    "name": "prcy",
-    "fname": "PRivaCY Coin",
-    "is_privacy_coin": true,
-    "rpcport": 59683,
-    "pubtype": 55,
-    "p2shtype": 61,
-    "wiftype": 28,
-    "txfee": 0,
-    "mm2": 1,
-    "required_confirmations": 5,
-    "avg_blocktime": 60,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/853'"
-  },
-  {
     "coin": "PRCY-BEP20",
     "name": "prcy_bep20",
     "fname": "PRivaCY Coin",
@@ -12574,27 +12511,6 @@
     }
   },
   {
-    "coin": "THC",
-    "sign_message_prefix": "Komodo Signed Message:\n",
-    "asset": "THC",
-    "fname": "HempCoin",
-    "is_privacy_coin": true,
-    "rpcport": 36790,
-    "pubtype": 60,
-    "p2shtype": 85,
-    "wiftype": 188,
-    "txversion": 4,
-    "overwintered": 1,
-    "mm2": 1,
-    "required_confirmations": 5,
-    "avg_blocktime": 60,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/141'",
-    "trezor_coin": "Komodo"
-  },
-  {
     "coin": "TKL",
     "sign_message_prefix": "Komodo Signed Message:\n",
     "asset": "TOKEL",
@@ -14273,64 +14189,6 @@
       }
     },
     "derivation_path": "m/44'/60'"
-  },
-  {
-    "coin": "VIA",
-    "name": "viacoin",
-    "fname": "Viacoin",
-    "sign_message_prefix": "Viacoin Signed Message:\n",
-    "rpcport": 5222,
-    "pubtype": 71,
-    "p2shtype": 33,
-    "wiftype": 199,
-    "txfee": 100000,
-    "dust": 54600,
-    "required_confirmations": 7,
-    "mature_confirmations": 3600,
-    "avg_blocktime": 24,
-    "segwit": true,
-    "bech32_hrp": "via",
-    "mm2": 1,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/14'",
-    "trezor_coin": "Viacoin",
-    "links": {
-      "github": "https://github.com/viacoin",
-      "homepage": "https://viacoin.org"
-    }
-  },
-  {
-    "coin": "VIA-segwit",
-    "name": "viacoin",
-    "fname": "Viacoin",
-    "sign_message_prefix": "Viacoin Signed Message:\n",
-    "rpcport": 5222,
-    "pubtype": 71,
-    "p2shtype": 33,
-    "wiftype": 199,
-    "txfee": 100000,
-    "dust": 54600,
-    "required_confirmations": 7,
-    "mature_confirmations": 3600,
-    "avg_blocktime": 24,
-    "segwit": true,
-    "bech32_hrp": "via",
-    "address_format": {
-      "format": "segwit"
-    },
-    "orderbook_ticker": "VIA",
-    "mm2": 1,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/84'/14'",
-    "trezor_coin": "Viacoin",
-    "links": {
-      "github": "https://github.com/viacoin",
-      "homepage": "https://viacoin.org"
-    }
   },
   {
     "coin": "VIRTUAL-ERC20",
@@ -16514,30 +16372,6 @@
       "chain_variant": "BTC"
     },
     "derivation_path": "m/44'/1'"
-  },
-  {
-    "coin": "UFO",
-    "name": "ufo",
-    "fname": "Uniform Fiscal Object",
-    "sign_message_prefix": "UFO Signed Message:\n",
-    "rpcport": 8087,
-    "pubtype": 27,
-    "p2shtype": 68,
-    "wiftype": 155,
-    "txfee": 100000,
-    "segwit": true,
-    "bech32_hrp": "uf",
-    "mm2": 1,
-    "required_confirmations": 6,
-    "avg_blocktime": 1.5,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/202'",
-    "links": {
-      "github": "https://github.com/fiscalobject/ufo",
-      "homepage": "https://ufobject.com"
-    }
   },
   {
     "coin": "WAM",
