@@ -9568,7 +9568,7 @@
     "decimals": 8,
     "mm2": 1,
     "sign_message_prefix": "TrueNorth Signed Message:\n",
-    "required_confirmations": 10,
+    "required_confirmations": 5,
     "mature_confirmations": 100,
     "avg_blocktime": 120,
     "protocol": {
