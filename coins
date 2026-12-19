@@ -5059,6 +5059,62 @@
     }
   },
   {
+    "coin": "FDCX",
+    "name": "fdcx",
+    "fname": "FDCX",
+    "rpcport": 3328,
+    "pubtype": 35,
+    "p2shtype": 40,
+    "wiftype": 163,
+    "segwit": true,
+    "bech32_hrp": "fdcx",
+    "txfee": 1000,
+    "dust": 546,
+    "mm2": 1,
+    "sign_message_prefix": "FDCX Signed Message:\n",
+    "required_confirmations": 10,
+    "mature_confirmations": 101,
+    "avg_blocktime": 60,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/44'/3327'",
+    "links": {
+      "github": "https://github.com/fdcx-chain/fdcx-core",
+      "homepage": "https://feardc.net"
+    }
+  },
+  {
+    "coin": "FDCX-segwit",
+    "name": "fdcx",
+    "fname": "FDCX",
+    "rpcport": 3328,
+    "pubtype": 35,
+    "p2shtype": 40,
+    "wiftype": 163,
+    "segwit": true,
+    "bech32_hrp": "fdcx",
+    "address_format": {
+      "format": "segwit"
+    },
+    "orderbook_ticker": "FDCX",
+    "txfee": 1000,
+    "dust": 546,
+    "mm2": 1,
+    "sign_message_prefix": "FDCX Signed Message:\n",
+    "required_confirmations": 10,
+    "mature_confirmations": 101,
+    "avg_blocktime": 60,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/84'/3327'",
+    "links": {
+      "github": "https://github.com/fdcx-chain/fdcx-core",
+      "homepage": "https://feardc.net"
+    }
+  },
+  {
     "coin": "FDUSD-ERC20",
     "name": "fdusd_erc20",
     "fname": "First Digital USD",
@@ -9465,6 +9521,36 @@
     }
   },
   {
+    "coin": "NORTH",
+    "name": "truenorth",
+    "fname": "TrueNorth",
+    "rpcport": 9554,
+    "pubtype": 53,
+    "p2shtype": 65,
+    "wiftype": 180,
+    "segwit": true,
+    "bech32_hrp": "north",
+    "address_format": {
+      "format": "segwit"
+    },
+    "txfee": 1000,
+    "dust": 5460,
+    "decimals": 8,
+    "mm2": 1,
+    "sign_message_prefix": "TrueNorth Signed Message:\n",
+    "required_confirmations": 5,
+    "mature_confirmations": 100,
+    "avg_blocktime": 120,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/84'/1867'",
+    "links": {
+      "github": "https://github.com/truenorth-project/truenorth",
+      "homepage": "https://www.tncoin.xyz"
+    }
+  },
+  {
     "coin": "NVC",
     "name": "novacoin",
     "fname": "Novacoin",
@@ -11045,6 +11131,60 @@
     "links": {
       "github": "https://github.com/rincoin-community/rincoin-core",
       "homepage": "https://www.rincoin.tech"
+    }
+  },
+  {
+    "coin": "XCL",
+    "name": "projectxcl",
+    "fname": "Project Excelsior",
+    "sign_message_prefix": "Projectxcl Signed Message:\n",
+    "rpcport": 9332,
+    "pubtype": 75,
+    "p2shtype": 28,
+    "wiftype": 176,
+    "segwit": true,
+    "bech32_hrp": "xcl",
+    "txfee": 10000,
+    "dust": 54600,
+    "mm2": 1,
+    "required_confirmations": 2,
+    "avg_blocktime": 60,
+    "derivation_path": "m/44'/9332'",
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/projectxcel/projectxcl",
+      "homepage": "https://projectxcl.com"
+    }
+  },
+  {
+    "coin": "XCL-segwit",
+    "name": "projectxcl",
+    "fname": "Project Excelsior",
+    "sign_message_prefix": "Projectxcl Signed Message:\n",
+    "rpcport": 9332,
+    "pubtype": 75,
+    "p2shtype": 28,
+    "wiftype": 176,
+    "segwit": true,
+    "bech32_hrp": "xcl",
+    "address_format": {
+      "format": "segwit"
+    },
+    "orderbook_ticker": "XCL",
+    "txfee": 10000,
+    "dust": 54600,
+    "mm2": 1,
+    "required_confirmations": 2,
+    "avg_blocktime": 60,
+    "derivation_path": "m/84'/9332'",
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/projectxcel/projectxcl",
+      "homepage": "https://projectxcl.com"
     }
   },
   {
@@ -16801,5 +16941,28 @@
       }
     },
     "derivation_path": "m/44'/501'"
+  },
+  {
+    "coin": "PEER",
+    "name": "peercash",
+    "fname": "PeerCash",
+    "rpcport": 80,
+    "mm2": 1,
+    "chain_id": 620156,
+    "max_eth_tx_type": 0,
+    "sign_message_prefix": "Ethereum Signed Message:\n",
+    "required_confirmations": 3,
+    "avg_blocktime": 13,
+    "protocol": {
+      "type": "ETH",
+      "protocol_data": {
+        "chain_id": 620156
+      }
+    },
+    "derivation_path": "m/44'/60'",
+    "links": {
+      "github": "https://github.com/PeerCashChain/PeerCashChain",
+      "homepage": "https://peercash.io"
+    }
   }
 ]

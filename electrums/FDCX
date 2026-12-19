@@ -1,0 +1,22 @@
+[
+    {
+        "url": "electrum-phobos.feardc.net:50002",
+        "protocol": "SSL",
+        "ws_url": "electrum-phobos.feardc.net:50004",
+        "contact": [
+            {
+                "email": "webmaster@feardc.net"
+            }
+        ]
+    },
+    {
+        "url": "electrum-base.feardc.net:50002",
+        "protocol": "SSL",
+        "ws_url": "electrum-base.feardc.net:50004",
+        "contact": [
+            {
+                "email": "webmaster@feardc.net"
+            }
+        ]
+    }
+]

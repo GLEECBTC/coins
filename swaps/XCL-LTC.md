@@ -1,0 +1,5 @@
+[taker fee (LTC)](https://blockchair.com/litecoin/transaction/37af607884ff555b64d7af5173903be5f9cc9a23e512629c51c3d8e5c3dd2e61)  
+[maker payment (XCL)](https://explorer.projectxcl.com/tx/4747602be44bf5663c139bb178df954d2354fa07a7f42078111c584b638e2cce)  
+[taker payment (LTC)](https://blockchair.com/litecoin/transaction/947ebfd09cdb7e95c7d598bca1f4355a88bde07d852264cba96ac5f4a2613c17)  
+[taker payment spent (LTC)](https://blockchair.com/litecoin/transaction/56eb048a8325654f50028accc3a227e60b45ff5f9f822b47a738ea71d46f1bd1)  
+[maker payment spent (XCL)](https://explorer.projectxcl.com/tx/c0cd4e54a6cc2b885ad891d54839b2f1bb52c8d2902554c1bba7adffb1a3414b)  

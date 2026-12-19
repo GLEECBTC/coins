@@ -1,0 +1,20 @@
+[
+  {
+    "url": "electrum1.projectxcl.com:50002",
+    "protocol": "SSL",
+    "ws_url": "electrum1.projectxcl.com:50004",
+    "contact": [
+      {"email": "dev@projectxcl.com"},
+      {"github": "https://github.com/projectxcel/projectxcl"}
+    ]
+  },
+  {
+    "url": "electrum2.projectxcl.com:50002",
+    "protocol": "SSL",
+    "ws_url": "electrum2.projectxcl.com:50004",
+    "contact": [
+      {"email": "dev@projectxcl.com"},
+      {"github": "https://github.com/projectxcel/projectxcl"}
+    ]
+  }
+]

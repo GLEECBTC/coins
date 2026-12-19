@@ -1398,14 +1398,16 @@
         "1793203949": "online",
         "1797177678": "offline",
         "1797239628": "online",
-        "1797472582": "offline"
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
         "1793203949": "online",
         "1797177678": "offline",
         "1797239628": "online",
-        "1797472582": "offline"
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -1447,14 +1449,16 @@
         "1793203949": "online",
         "1797177678": "offline",
         "1797239628": "online",
-        "1797472582": "offline"
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx-electrumx.coinsmunity.com:50003": {
         "1792993807": "offline",
         "1793203949": "online",
         "1797177678": "offline",
         "1797239628": "online",
-        "1797472582": "offline"
+        "1797472582": "offline",
+        "1797614967": "online"
       },
       "btx.electrum1.cipig.net:20069": {
         "1792993807": "online"
@@ -3194,6 +3198,44 @@
       }
     }
   },
+  "FDCX": {
+    "all": {
+      "1797615631": "online"
+    },
+    "by_server": {
+      "electrum-base.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-base.feardc.net:50004": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50004": {
+        "1797615631": "online"
+      }
+    }
+  },
+  "FDCX-segwit": {
+    "all": {
+      "1797615631": "online"
+    },
+    "by_server": {
+      "electrum-base.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-base.feardc.net:50004": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50002": {
+        "1797615631": "online"
+      },
+      "electrum-phobos.feardc.net:50004": {
+        "1797615631": "online"
+      }
+    }
+  },
   "FIRO": {
     "all": {
       "1792993807": "online"
@@ -3750,13 +3792,16 @@
         "1792993807": "online"
       },
       "electrum2.netseed.net:50001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797614967": "offline"
       },
       "electrum2.netseed.net:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797614967": "offline"
       },
       "electrum2.netseed.net:50003": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797614967": "offline"
       }
     }
   },
@@ -5689,7 +5734,9 @@
       "https://moonriver.drpc.org": {
         "1793026562": "online",
         "1796238430": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1797636034": "offline",
+        "1797641648": "online"
       },
       "https://rpc.api.moonriver.moonbeam.network": {
         "1796702149": "online",
@@ -5708,7 +5755,9 @@
       "wss://moonriver.drpc.org": {
         "1793026562": "online",
         "1796238430": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1797636034": "offline",
+        "1797641648": "online"
       },
       "wss://wss.api.moonriver.moonbeam.network": {
         "1796702149": "online",
@@ -6115,6 +6164,22 @@
       }
     }
   },
+  "NORTH": {
+    "all": {
+      "1797636034": "online"
+    },
+    "by_server": {
+      "electrum.tnexplore.com:50002": {
+        "1797636034": "online"
+      },
+      "pool.polarka.org:50002": {
+        "1797636034": "online"
+      },
+      "pool.polarka.org:50004": {
+        "1797636034": "online"
+      }
+    }
+  },
   "NUCLEUSTEST": {
     "all": {},
     "by_server": {
@@ -6249,6 +6314,14 @@
       },
       "electrum2.pc.am:50004": {
         "1792993807": "online"
+      }
+    }
+  },
+  "PEER": {
+    "all": {},
+    "by_server": {
+      "https://rpc.peercash.io": {
+        "1797641648": "online"
       }
     }
   },
@@ -8366,6 +8439,44 @@
       },
       "electrum2.wojakcoin.cash:50003": {
         "1792993807": "online"
+      }
+    }
+  },
+  "XCL": {
+    "all": {
+      "1797614967": "online"
+    },
+    "by_server": {
+      "electrum1.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum1.projectxcl.com:50004": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50004": {
+        "1797614967": "online"
+      }
+    }
+  },
+  "XCL-segwit": {
+    "all": {
+      "1797614967": "online"
+    },
+    "by_server": {
+      "electrum1.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum1.projectxcl.com:50004": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50002": {
+        "1797614967": "online"
+      },
+      "electrum2.projectxcl.com:50004": {
+        "1797614967": "online"
       }
     }
   },

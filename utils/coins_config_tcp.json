@@ -6690,6 +6690,15 @@
         },
         "electrum": [
             {
+                "url": "btx-electrumx.coinsmunity.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
+            {
                 "url": "btx.electrum1.cipig.net:20069",
                 "protocol": "SSL",
                 "contact": [
@@ -6757,6 +6766,15 @@
             "homepage": "https://bitcore.cc"
         },
         "electrum": [
+            {
+                "url": "btx-electrumx.coinsmunity.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "[MadCatMining]#0677"
+                    }
+                ]
+            },
             {
                 "url": "btx.electrum1.cipig.net:20069",
                 "protocol": "SSL",
@@ -13472,6 +13490,128 @@
         ],
         "explorer_block_url": "block/"
     },
+    "FDCX": {
+        "coin": "FDCX",
+        "type": "UTXO",
+        "name": "FDCX",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.feardc.net/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "FDCX Signed Message:\n",
+        "fname": "FDCX",
+        "rpcport": 3328,
+        "pubtype": 35,
+        "p2shtype": 40,
+        "wiftype": 163,
+        "segwit": true,
+        "bech32_hrp": "fdcx",
+        "txfee": 1000,
+        "dust": 546,
+        "mm2": 1,
+        "required_confirmations": 10,
+        "mature_confirmations": 101,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/3327'",
+        "links": {
+            "github": "https://github.com/fdcx-chain/fdcx-core",
+            "homepage": "https://feardc.net"
+        },
+        "electrum": [
+            {
+                "url": "electrum-base.feardc.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "webmaster@feardc.net"
+                    }
+                ]
+            },
+            {
+                "url": "electrum-phobos.feardc.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "webmaster@feardc.net"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "FDCX-segwit": {
+        "coin": "FDCX-segwit",
+        "type": "UTXO",
+        "name": "FDCX",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.feardc.net/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "FDCX Signed Message:\n",
+        "fname": "FDCX",
+        "rpcport": 3328,
+        "pubtype": 35,
+        "p2shtype": 40,
+        "wiftype": 163,
+        "segwit": true,
+        "bech32_hrp": "fdcx",
+        "address_format": {
+            "format": "segwit"
+        },
+        "orderbook_ticker": "FDCX",
+        "txfee": 1000,
+        "dust": 546,
+        "mm2": 1,
+        "required_confirmations": 10,
+        "mature_confirmations": 101,
+        "avg_blocktime": 60,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/84'/3327'",
+        "links": {
+            "github": "https://github.com/fdcx-chain/fdcx-core",
+            "homepage": "https://feardc.net"
+        },
+        "electrum": [
+            {
+                "url": "electrum-base.feardc.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "webmaster@feardc.net"
+                    }
+                ]
+            },
+            {
+                "url": "electrum-phobos.feardc.net:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "webmaster@feardc.net"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "FDUSD-ERC20": {
         "coin": "FDUSD-ERC20",
         "type": "ERC-20",
@@ -15905,10 +16045,6 @@
         "electrum": [
             {
                 "url": "electrum1.netseed.net:50002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrum2.netseed.net:50002",
                 "protocol": "SSL"
             }
         ],
@@ -25163,6 +25299,72 @@
         ],
         "explorer_block_url": "block/"
     },
+    "NORTH": {
+        "coin": "NORTH",
+        "type": "UTXO",
+        "name": "TrueNorth",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://tnexplore.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "TrueNorth Signed Message:\n",
+        "fname": "TrueNorth",
+        "rpcport": 9554,
+        "pubtype": 53,
+        "p2shtype": 65,
+        "wiftype": 180,
+        "segwit": true,
+        "bech32_hrp": "north",
+        "address_format": {
+            "format": "segwit"
+        },
+        "txfee": 1000,
+        "dust": 5460,
+        "decimals": 8,
+        "mm2": 1,
+        "required_confirmations": 5,
+        "mature_confirmations": 100,
+        "avg_blocktime": 120,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/84'/1867'",
+        "links": {
+            "github": "https://github.com/truenorth-project/truenorth",
+            "homepage": "https://www.tncoin.xyz"
+        },
+        "electrum": [
+            {
+                "url": "electrum.tnexplore.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "gitlab": "ironfist-2000"
+                    }
+                ]
+            },
+            {
+                "url": "pool.polarka.org:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "bzafod@proton.me"
+                    },
+                    {
+                        "github": "Polarka-monitor"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "NVC": {
         "coin": "NVC",
         "type": "UTXO",
@@ -29432,6 +29634,138 @@
                     },
                     {
                         "discord": "tk.lg"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "XCL": {
+        "coin": "XCL",
+        "type": "UTXO",
+        "name": "Project Excelsior",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.projectxcl.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Projectxcl Signed Message:\n",
+        "fname": "Project Excelsior",
+        "rpcport": 9332,
+        "pubtype": 75,
+        "p2shtype": 28,
+        "wiftype": 176,
+        "segwit": true,
+        "bech32_hrp": "xcl",
+        "txfee": 10000,
+        "dust": 54600,
+        "mm2": 1,
+        "required_confirmations": 2,
+        "avg_blocktime": 60,
+        "derivation_path": "m/44'/9332'",
+        "protocol": {
+            "type": "UTXO"
+        },
+        "links": {
+            "github": "https://github.com/projectxcel/projectxcl",
+            "homepage": "https://projectxcl.com"
+        },
+        "electrum": [
+            {
+                "url": "electrum1.projectxcl.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "dev@projectxcl.com"
+                    },
+                    {
+                        "github": "https://github.com/projectxcel/projectxcl"
+                    }
+                ]
+            },
+            {
+                "url": "electrum2.projectxcl.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "dev@projectxcl.com"
+                    },
+                    {
+                        "github": "https://github.com/projectxcel/projectxcl"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "XCL-segwit": {
+        "coin": "XCL-segwit",
+        "type": "UTXO",
+        "name": "Project Excelsior",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.projectxcl.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Projectxcl Signed Message:\n",
+        "fname": "Project Excelsior",
+        "rpcport": 9332,
+        "pubtype": 75,
+        "p2shtype": 28,
+        "wiftype": 176,
+        "segwit": true,
+        "bech32_hrp": "xcl",
+        "address_format": {
+            "format": "segwit"
+        },
+        "orderbook_ticker": "XCL",
+        "txfee": 10000,
+        "dust": 54600,
+        "mm2": 1,
+        "required_confirmations": 2,
+        "avg_blocktime": 60,
+        "derivation_path": "m/84'/9332'",
+        "protocol": {
+            "type": "UTXO"
+        },
+        "links": {
+            "github": "https://github.com/projectxcel/projectxcl",
+            "homepage": "https://projectxcl.com"
+        },
+        "electrum": [
+            {
+                "url": "electrum1.projectxcl.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "dev@projectxcl.com"
+                    },
+                    {
+                        "github": "https://github.com/projectxcel/projectxcl"
+                    }
+                ]
+            },
+            {
+                "url": "electrum2.projectxcl.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "dev@projectxcl.com"
+                    },
+                    {
+                        "github": "https://github.com/projectxcel/projectxcl"
                     }
                 ]
             }
@@ -45095,5 +45429,48 @@
             }
         ],
         "explorer_block_url": "block/?cluster=devnet"
+    },
+    "PEER": {
+        "coin": "PEER",
+        "type": "ETH",
+        "name": "PeerCash",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.peercash.io/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "fname": "PeerCash",
+        "rpcport": 80,
+        "mm2": 1,
+        "chain_id": 620156,
+        "max_eth_tx_type": 0,
+        "sign_message_prefix": "Ethereum Signed Message:\n",
+        "required_confirmations": 3,
+        "avg_blocktime": 13,
+        "protocol": {
+            "type": "ETH",
+            "protocol_data": {
+                "chain_id": 620156
+            }
+        },
+        "derivation_path": "m/44'/60'",
+        "links": {
+            "github": "https://github.com/PeerCashChain/PeerCashChain",
+            "homepage": "https://peercash.io"
+        },
+        "swap_contract_address": "0x1de5c61E89475786Ea03667540a44FdC81A9cc3f",
+        "fallback_swap_contract": "0xcf5E4dD53A7F914898b09d451040E78175125aa2",
+        "nodes": [
+            {
+                "url": "https://rpc.peercash.io"
+            }
+        ],
+        "explorer_block_url": "block/"
     }
 }
