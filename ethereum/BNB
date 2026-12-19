@@ -20,6 +20,12 @@
         {
             "url": "https://bnb.electrum1.cipig.net:18655",
             "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+        },
+        {
+            "url": "https://bsc.api.pocket.network"
+        },
+        {
+            "url": "https://bsc-dataseed.bnbchain.org"
         }
     ]
 }
