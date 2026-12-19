@@ -10519,7 +10519,7 @@
     "mm2": 1,
     "wallet_only": true,
     "sign_message_prefix": "Bitcoin Signed Message:\n",
-    "required_confirmations": 10,
+    "required_confirmations": 5,
     "avg_blocktime": 120,
     "protocol": {
       "type": "UTXO"
@@ -10527,7 +10527,8 @@
     "links": {
       "github": "https://github.com/shbeebsloan-cyber/shbeeb-chain",
       "homepage": "https://shbeebcoin.com"
-    }
+    },
+    "derivation_path": "m/44'/9733'"
   },
   {
     "coin": "SHIB-BEP20",
