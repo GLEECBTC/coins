@@ -1818,5 +1818,9 @@
   "north.png": {
     "original": "4201dab06a54da6db4b2ac0f862919d686ef66d9fcc460b19f7f0989baa25ce9",
     "processed": "626be59816c78c905695883a564141ba1ba2bea5df4eca87f1cf5bcbdd7007c6"
+  },
+  "peer.png": {
+    "original": "5cfd177374d8a3b43ceed5a47bfddd39c7984f74094861bbf4c6e008215b063a",
+    "processed": "7d753f7af5114e907ff75499999419a0794d19f015ede373a462310bc91460bf"
   }
 }
