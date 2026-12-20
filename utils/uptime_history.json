@@ -965,6 +965,9 @@
         "1797033845": "offline",
         "1797036795": "online"
       },
+      "https://bsc-dataseed.bnbchain.org": {
+        "1797740761": "online"
+      },
       "https://bsc-dataseed1.ninicoin.io": {
         "1792993807": "online"
       },
@@ -979,6 +982,9 @@
       },
       "https://bsc-rpc.publicnode.com": {
         "1792993807": "online"
+      },
+      "https://bsc.api.pocket.network": {
+        "1797740761": "online"
       },
       "https://bsc.blockrazor.xyz": {
         "1797011372": "online"
@@ -1229,6 +1235,34 @@
     },
     "by_server": {
       "_metadata": {
+        "electrum1.btcz.rocks:50002": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum1.btcz.rocks:50004": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum2.btcz.rocks:50002": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
+        "electrum2.btcz.rocks:50004": {
+          "contact": [
+            {
+              "discord": "517255090633965586"
+            }
+          ]
+        },
         "electrum3.btcz.rocks:50002": {
           "contact": [
             {
@@ -1245,16 +1279,20 @@
         }
       },
       "electrum1.btcz.rocks:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797740761": "offline"
       },
       "electrum1.btcz.rocks:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797740761": "offline"
       },
       "electrum2.btcz.rocks:50002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797740761": "offline"
       },
       "electrum2.btcz.rocks:50004": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797740761": "offline"
       },
       "electrum3.btcz.rocks:50002": {
         "1792993807": "offline",
@@ -6129,10 +6167,12 @@
         "1795347363": "online"
       },
       "nmc2.bitcoins.sk:57001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797740761": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797740761": "offline"
       }
     }
   },
@@ -6157,10 +6197,12 @@
         "1795347363": "online"
       },
       "nmc2.bitcoins.sk:57001": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797740761": "offline"
       },
       "nmc2.bitcoins.sk:57002": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1797740761": "offline"
       }
     }
   },
@@ -7462,7 +7504,8 @@
       "1793553574": "offline",
       "1793717199": "online",
       "1796238430": "offline",
-      "1796702149": "online"
+      "1796702149": "online",
+      "1797740761": "offline"
     },
     "by_server": {
       "1.eu.tokel.electrum.dexstats.info:10077": {
@@ -7470,21 +7513,24 @@
         "1793553574": "offline",
         "1793717199": "online",
         "1796238430": "offline",
-        "1796702149": "online"
+        "1796702149": "online",
+        "1797740761": "offline"
       },
       "1.eu.tokel.electrum.dexstats.info:11077": {
         "1792993807": "online",
         "1793553574": "offline",
         "1793717199": "online",
         "1796238430": "offline",
-        "1796702149": "online"
+        "1796702149": "online",
+        "1797740761": "offline"
       },
       "1.eu.tokel.electrum.dexstats.info:9077": {
         "1792993807": "online",
         "1793553574": "offline",
         "1793717199": "online",
         "1796238430": "offline",
-        "1796702149": "online"
+        "1796702149": "online",
+        "1797740761": "offline"
       },
       "2.eu.tokel.electrum.dexstats.info:10077": {
         "1792993807": "offline"
@@ -8247,6 +8293,46 @@
               "discord": "alviemahmud"
             }
           ]
+        },
+        "vtc.electrum1.cipig.net:20053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum1.cipig.net:30053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum2.cipig.net:20053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum2.cipig.net:30053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
         }
       },
       "electrumx-vtc.cryptoverted.com:55001": {
@@ -8266,6 +8352,18 @@
       },
       "electrumx.javerity.com:5887": {
         "1792993807": "online"
+      },
+      "vtc.electrum1.cipig.net:20053": {
+        "1797740761": "offline"
+      },
+      "vtc.electrum1.cipig.net:30053": {
+        "1797740761": "offline"
+      },
+      "vtc.electrum2.cipig.net:20053": {
+        "1797740761": "offline"
+      },
+      "vtc.electrum2.cipig.net:30053": {
+        "1797740761": "offline"
       }
     }
   },
@@ -8298,6 +8396,46 @@
               "discord": "alviemahmud"
             }
           ]
+        },
+        "vtc.electrum1.cipig.net:20053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum1.cipig.net:30053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum2.cipig.net:20053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
+        },
+        "vtc.electrum2.cipig.net:30053": {
+          "contact": [
+            {
+              "email": "cipi@komodoplatform.com"
+            },
+            {
+              "discord": "cipi#4502"
+            }
+          ]
         }
       },
       "electrumx-vtc.cryptoverted.com:55001": {
@@ -8317,6 +8455,18 @@
       },
       "electrumx.javerity.com:5887": {
         "1792993807": "online"
+      },
+      "vtc.electrum1.cipig.net:20053": {
+        "1797740761": "offline"
+      },
+      "vtc.electrum1.cipig.net:30053": {
+        "1797740761": "offline"
+      },
+      "vtc.electrum2.cipig.net:20053": {
+        "1797740761": "offline"
+      },
+      "vtc.electrum2.cipig.net:30053": {
+        "1797740761": "offline"
       }
     }
   },
