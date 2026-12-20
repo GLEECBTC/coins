@@ -1,5 +1,31 @@
 [
   {
+    "url": "vtc.electrum1.cipig.net:20053",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "email": "cipi@komodoplatform.com"
+      },
+      {
+        "discord": "cipi#4502"
+      }
+    ],
+    "ws_url": "vtc.electrum1.cipig.net:30053"
+  },
+  {
+    "url": "vtc.electrum2.cipig.net:20053",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "email": "cipi@komodoplatform.com"
+      },
+      {
+        "discord": "cipi#4502"
+      }
+    ],
+    "ws_url": "vtc.electrum2.cipig.net:30053"
+  },
+  {
     "url": "electrumx.javerity.com:5885",
     "contact": [
         {
