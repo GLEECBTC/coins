@@ -17,6 +17,9 @@
             "url": "https://public-arb-mainnet.fastnode.io"
         },
         {
+            "url": "https://arbitrum.gateway.tenderly.co"
+        },
+        {
             "url": "https://rpc-arbitrum.blockmachine.io",
             "ws_url": "wss://rpc-arbitrum.blockmachine.io"
         }
