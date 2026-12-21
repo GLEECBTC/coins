@@ -1237,6 +1237,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5130": {
+        "1797841271": "online"
+      },
       "_metadata": {
         "electrum1.btcz.rocks:50002": {
           "contact": [
@@ -3911,7 +3914,8 @@
         "1793625583": "online",
         "1794724948": "offline",
         "1796309109": "online",
-        "1797198263": "offline"
+        "1797198263": "offline",
+        "1797841271": "online"
       },
       "wss://moonbeam.api.onfinality.io/public-ws": {
         "1792993807": "online",
@@ -3922,7 +3926,8 @@
         "1793625583": "online",
         "1794724948": "offline",
         "1796309109": "online",
-        "1797198263": "offline"
+        "1797198263": "offline",
+        "1797841271": "online"
       }
     }
   },
@@ -3956,6 +3961,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5125": {
+        "1797841271": "online"
+      },
       "electrum1.groestlcoin.org:50001": {
         "1792993807": "online"
       },
@@ -5773,7 +5781,8 @@
         "1796702149": "offline",
         "1796705359": "online",
         "1796891878": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1797841271": "offline"
       },
       "https://moonriver.drpc.org": {
         "1793026562": "online",
@@ -5794,7 +5803,8 @@
         "1796702149": "offline",
         "1796705359": "online",
         "1796891878": "offline",
-        "1796894648": "online"
+        "1796894648": "online",
+        "1797841271": "offline"
       },
       "wss://moonriver.drpc.org": {
         "1793026562": "online",
@@ -6677,6 +6687,9 @@
       "1792993807": "online"
     },
     "by_server": {
+      "159.69.73.223:5004": {
+        "1797841271": "online"
+      },
       "allingas.peercoinexplorer.net:50002": {
         "1792993807": "online"
       },
