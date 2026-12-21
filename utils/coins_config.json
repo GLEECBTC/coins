@@ -29166,6 +29166,10 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
+                "url": "https://moonriver.api.onfinality.io/public",
+                "ws_url": "wss://moonriver.api.onfinality.io/public-ws"
+            },
+            {
                 "url": "https://moonriver.drpc.org",
                 "ws_url": "wss://moonriver.drpc.org"
             },
@@ -52212,17 +52216,20 @@
                 "protocol": "WSS"
             },
             {
-                "url": "fulcrum.pepipierre.fr:50002",
-                "protocol": "SSL",
-                "disable_cert_verification": true,
-                "contact": [
-                    {
-                        "email": "contact@e.cash"
-                    },
-                    {
-                        "twitter": "ecashofficial"
-                    }
-                ]
+                "url": "xec.electrum1.cipig.net:20072",
+                "protocol": "SSL"
+            },
+            {
+                "url": "xec.electrum1.cipig.net:30072",
+                "protocol": "WSS"
+            },
+            {
+                "url": "xec.electrum2.cipig.net:20072",
+                "protocol": "SSL"
+            },
+            {
+                "url": "xec.electrum2.cipig.net:30072",
+                "protocol": "WSS"
             }
         ],
         "explorer_block_url": "block/",

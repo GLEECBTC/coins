@@ -5782,7 +5782,8 @@
         "1796705359": "online",
         "1796891878": "offline",
         "1796894648": "online",
-        "1797841271": "offline"
+        "1797841271": "offline",
+        "1797851101": "online"
       },
       "https://moonriver.drpc.org": {
         "1793026562": "online",
@@ -5804,7 +5805,8 @@
         "1796705359": "online",
         "1796891878": "offline",
         "1796894648": "online",
-        "1797841271": "offline"
+        "1797841271": "offline",
+        "1797851101": "online"
       },
       "wss://moonriver.drpc.org": {
         "1793026562": "online",
@@ -8742,6 +8744,18 @@
       },
       "fulcrum.pepipierre.fr:50002": {
         "1792993807": "online"
+      },
+      "xec.electrum1.cipig.net:20072": {
+        "1797851101": "online"
+      },
+      "xec.electrum1.cipig.net:30072": {
+        "1797851101": "online"
+      },
+      "xec.electrum2.cipig.net:20072": {
+        "1797851101": "online"
+      },
+      "xec.electrum2.cipig.net:30072": {
+        "1797851101": "online"
       }
     }
   },
