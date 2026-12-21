@@ -8,5 +8,8 @@
         "url": "allingas.peercoinexplorer.net:50002",
         "protocol": "SSL",
         "ws_url": "allingas.peercoinexplorer.net:50004"
+    },
+    {
+        "url": "159.69.73.223:5004"
     }
 ]
