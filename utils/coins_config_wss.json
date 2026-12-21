@@ -35117,6 +35117,30 @@
                         "discord": "cruelnovo#4936"
                     }
                 ]
+            },
+            {
+                "url": "vtc.electrum1.cipig.net:30053",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "vtc.electrum2.cipig.net:30053",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
@@ -35169,6 +35193,30 @@
                 "contact": [
                     {
                         "discord": "cruelnovo#4936"
+                    }
+                ]
+            },
+            {
+                "url": "vtc.electrum1.cipig.net:30053",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
+                    }
+                ]
+            },
+            {
+                "url": "vtc.electrum2.cipig.net:30053",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "cipi@komodoplatform.com"
+                    },
+                    {
+                        "discord": "cipi#4502"
                     }
                 ]
             }
