@@ -4050,7 +4050,8 @@
       "1792993807": "online",
       "1793203949": "offline",
       "1793312302": "online",
-      "1793516861": "offline"
+      "1793516861": "offline",
+      "1797902766": "online"
     },
     "by_server": {
       "_metadata": {
@@ -4094,31 +4095,36 @@
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       },
       "electrum.hth.foundation:50002": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       },
       "electrum.hth.foundation:50004": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       },
       "electrumx.wattxchange.app:50002": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       },
       "electrumx.wattxchange.app:50004": {
         "1792993807": "online",
         "1793203949": "offline",
         "1793312302": "online",
-        "1793516861": "offline"
+        "1793516861": "offline",
+        "1797902766": "online"
       }
     }
   },
@@ -7273,6 +7279,19 @@
       },
       "https://smartbch.greyh.at": {
         "1792993807": "online"
+      }
+    }
+  },
+  "SHBC": {
+    "all": {
+      "1797902766": "online"
+    },
+    "by_server": {
+      "electrum.shbeebcoin.com:50002": {
+        "1797902766": "online"
+      },
+      "electrum.shbeebcoin.com:50004": {
+        "1797902766": "online"
       }
     }
   },

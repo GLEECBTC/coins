@@ -1822,5 +1822,9 @@
   "peer.png": {
     "original": "5cfd177374d8a3b43ceed5a47bfddd39c7984f74094861bbf4c6e008215b063a",
     "processed": "7d753f7af5114e907ff75499999419a0794d19f015ede373a462310bc91460bf"
+  },
+  "shbc.png": {
+    "original": "216e2ab1f83724ea0874e83356f2ad4aec182e0442e7afa148a7c5b7df16e4ad",
+    "processed": "bcfa260e6de50b7826240619528acab0b42998b8cfbc19dd37ee741a06d2defd"
   }
 }
