@@ -804,6 +804,69 @@
         ],
         "explorer_block_url": "block.dws?"
     },
+    "ACTN-BEP20": {
+        "coin": "ACTN-BEP20",
+        "type": "BEP-20",
+        "name": "Action Coin",
+        "coinpaprika_id": "actn-action-coin",
+        "coingecko_id": "action-coin",
+        "livecoinwatch_id": "ACTN",
+        "explorer_url": "https://bscscan.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "fname": "Action Coin",
+        "rpcport": 80,
+        "mm2": 1,
+        "chain_id": 56,
+        "avg_blocktime": 0.45,
+        "required_confirmations": 3,
+        "protocol": {
+            "type": "ERC20",
+            "protocol_data": {
+                "platform": "BNB",
+                "contract_address": "0xD7380b10bF3886B34Ab3422DEa42E408850375CA"
+            }
+        },
+        "derivation_path": "m/44'/60'",
+        "contract_address": "0xD7380b10bF3886B34Ab3422DEa42E408850375CA",
+        "parent_coin": "BNB",
+        "swap_contract_address": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
+        "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
+        "nodes": [
+            {
+                "url": "https://bnb-mainnet.g.alchemy.com/public"
+            },
+            {
+                "url": "https://bnb.electrum1.cipig.net:18655",
+                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-dataseed.bnbchain.org"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
+                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
+            },
+            {
+                "url": "https://bsc-rpc.publicnode.com",
+                "ws_url": "wss://bsc-rpc.publicnode.com"
+            },
+            {
+                "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://rpc-bsc.blockmachine.io",
+                "ws_url": "wss://rpc-bsc.blockmachine.io"
+            }
+        ],
+        "token_address_url": "tokentxns?a=",
+        "explorer_block_url": "block/"
+    },
     "ADA-BEP20": {
         "coin": "ADA-BEP20",
         "type": "BEP-20",
@@ -17877,6 +17940,56 @@
         ],
         "explorer_block_url": "block/"
     },
+    "GSPC": {
+        "coin": "GSPC",
+        "type": "UTXO",
+        "name": "GSP Coin",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "GSPC",
+        "explorer_url": "https://explorer.gspcoin.us/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "DarkCoin Signed Message:\n",
+        "fname": "GSP Coin",
+        "rpcport": 15167,
+        "pubtype": 38,
+        "p2shtype": 102,
+        "wiftype": 205,
+        "txfee": 10000,
+        "mm2": 1,
+        "confpath": "USERHOME/.gspcoincore/gspcoin.conf",
+        "required_confirmations": 2,
+        "avg_blocktime": 240,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/200'",
+        "links": {
+            "github": "https://github.com/gamgsp/gspcoin",
+            "homepage": "https://gspcoin.us"
+        },
+        "electrum": [
+            {
+                "url": "electrum.gspcoin.us:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "info@globaladsmedia.us"
+                    },
+                    {
+                        "github": "gamgsp"
+                    }
+                ]
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "GST-BEP20": {
         "coin": "GST-BEP20",
         "type": "BEP-20",
@@ -27099,6 +27212,49 @@
         ],
         "explorer_block_url": "block/"
     },
+    "PEER": {
+        "coin": "PEER",
+        "type": "ETH",
+        "name": "PeerCash",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://explorer.peercash.io/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "fname": "PeerCash",
+        "rpcport": 80,
+        "mm2": 1,
+        "chain_id": 620156,
+        "max_eth_tx_type": 0,
+        "sign_message_prefix": "Ethereum Signed Message:\n",
+        "required_confirmations": 3,
+        "avg_blocktime": 13,
+        "protocol": {
+            "type": "ETH",
+            "protocol_data": {
+                "chain_id": 620156
+            }
+        },
+        "derivation_path": "m/44'/60'",
+        "links": {
+            "github": "https://github.com/PeerCashChain/PeerCashChain",
+            "homepage": "https://peercash.io"
+        },
+        "swap_contract_address": "0x1de5c61E89475786Ea03667540a44FdC81A9cc3f",
+        "fallback_swap_contract": "0xcf5E4dD53A7F914898b09d451040E78175125aa2",
+        "nodes": [
+            {
+                "url": "https://rpc.peercash.io"
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
     "PEP": {
         "coin": "PEP",
         "type": "UTXO",
@@ -28583,7 +28739,7 @@
         "name": "Shbeeb Coin",
         "coinpaprika_id": "",
         "coingecko_id": "",
-        "livecoinwatch_id": "",
+        "livecoinwatch_id": "SHBC",
         "explorer_url": "https://shbeebcoin.com/",
         "explorer_tx_url": "tx/",
         "explorer_address_url": "address/",
@@ -28601,8 +28757,6 @@
         "segwit": true,
         "bech32_hrp": "shb",
         "txfee": 1000,
-        "dust": 546,
-        "decimals": 8,
         "mm2": 1,
         "required_confirmations": 5,
         "avg_blocktime": 120,
@@ -34038,6 +34192,98 @@
         ],
         "explorer_block_url": "block/",
         "binance_id": "TAO"
+    },
+    "TAR": {
+        "coin": "TAR",
+        "type": "UTXO",
+        "name": "Tarcoin",
+        "coinpaprika_id": "tar-tarcoin-2",
+        "coingecko_id": "",
+        "livecoinwatch_id": "_TAR",
+        "explorer_url": "https://explorer.tarcoin.org/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Tarcoin Signed Message:\n",
+        "fname": "Tarcoin",
+        "rpcport": 19332,
+        "pubtype": 65,
+        "p2shtype": 127,
+        "wiftype": 128,
+        "segwit": true,
+        "bech32_hrp": "tar",
+        "txfee": 1000,
+        "mm2": 1,
+        "mature_confirmations": 100,
+        "required_confirmations": 1,
+        "avg_blocktime": 600,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/5050'",
+        "links": {
+            "github": "https://github.com/Tarcoin/tarcoin",
+            "homepage": "https://tarcoin.org"
+        },
+        "electrum": [
+            {
+                "url": "electrum.tarcoin.org:50002",
+                "protocol": "SSL"
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "TAR-segwit": {
+        "coin": "TAR-segwit",
+        "type": "UTXO",
+        "name": "Tarcoin",
+        "coinpaprika_id": "tar-tarcoin-2",
+        "coingecko_id": "",
+        "livecoinwatch_id": "_TAR",
+        "explorer_url": "https://explorer.tarcoin.org/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Tarcoin Signed Message:\n",
+        "fname": "Tarcoin",
+        "rpcport": 19332,
+        "pubtype": 65,
+        "p2shtype": 127,
+        "wiftype": 128,
+        "segwit": true,
+        "bech32_hrp": "tar",
+        "address_format": {
+            "format": "segwit"
+        },
+        "orderbook_ticker": "TAR",
+        "txfee": 1000,
+        "mm2": 1,
+        "mature_confirmations": 100,
+        "required_confirmations": 1,
+        "avg_blocktime": 600,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/84'/5050'",
+        "links": {
+            "github": "https://github.com/Tarcoin/tarcoin",
+            "homepage": "https://tarcoin.org"
+        },
+        "electrum": [
+            {
+                "url": "electrum.tarcoin.org:50002",
+                "protocol": "SSL"
+            }
+        ],
+        "explorer_block_url": "block/"
     },
     "TAZ-BEP20": {
         "coin": "TAZ-BEP20",
@@ -41165,6 +41411,65 @@
         ],
         "explorer_block_url": "block/"
     },
+    "XEC": {
+        "coin": "XEC",
+        "type": "UTXO",
+        "name": "eCash",
+        "coinpaprika_id": "xec-ecash",
+        "coingecko_id": "ecash",
+        "livecoinwatch_id": "XEC",
+        "explorer_url": "https://blockchair.com/ecash/",
+        "explorer_tx_url": "transaction/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "eCash Signed Message:\n",
+        "fname": "eCash",
+        "rpcport": 8332,
+        "pubtype": 0,
+        "p2shtype": 5,
+        "wiftype": 128,
+        "txfee": 0,
+        "estimate_fee_blocks": 2,
+        "segwit": false,
+        "fork_id": "0x40",
+        "signature_version": "fork_id",
+        "address_format": {
+            "format": "cashaddress",
+            "network": "ecash"
+        },
+        "mm2": 1,
+        "decimals": 2,
+        "required_confirmations": 1,
+        "avg_blocktime": 600,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/1899'",
+        "links": {
+            "github": "https://github.com/Bitcoin-ABC/bitcoin-abc",
+            "homepage": "https://e.cash"
+        },
+        "electrum": [
+            {
+                "url": "ecash.stackwallet.com:59002",
+                "protocol": "SSL"
+            },
+            {
+                "url": "xec.electrum1.cipig.net:20072",
+                "protocol": "SSL"
+            },
+            {
+                "url": "xec.electrum2.cipig.net:20072",
+                "protocol": "SSL"
+            }
+        ],
+        "explorer_block_url": "block/",
+        "binance_id": "XEC"
+    },
     "XEP-segwit": {
         "coin": "XEP-segwit",
         "type": "UTXO",
@@ -45679,128 +45984,6 @@
         ],
         "explorer_block_url": "block/"
     },
-    "XEC": {
-        "coin": "XEC",
-        "type": "UTXO",
-        "name": "eCash",
-        "coinpaprika_id": "xec-ecash",
-        "coingecko_id": "ecash",
-        "livecoinwatch_id": "XEC",
-        "explorer_url": "https://blockchair.com/ecash/",
-        "explorer_tx_url": "transaction/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "eCash Signed Message:\n",
-        "fname": "eCash",
-        "rpcport": 8332,
-        "pubtype": 0,
-        "p2shtype": 5,
-        "wiftype": 128,
-        "txfee": 0,
-        "estimate_fee_blocks": 2,
-        "segwit": false,
-        "fork_id": "0x40",
-        "signature_version": "fork_id",
-        "address_format": {
-            "format": "cashaddress",
-            "network": "ecash"
-        },
-        "mm2": 1,
-        "decimals": 2,
-        "required_confirmations": 1,
-        "avg_blocktime": 600,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/1899'",
-        "links": {
-            "github": "https://github.com/Bitcoin-ABC/bitcoin-abc",
-            "homepage": "https://e.cash"
-        },
-        "electrum": [
-            {
-                "url": "ecash.stackwallet.com:59002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "xec.electrum1.cipig.net:20072",
-                "protocol": "SSL"
-            },
-            {
-                "url": "xec.electrum2.cipig.net:20072",
-                "protocol": "SSL"
-            }
-        ],
-        "explorer_block_url": "block/",
-        "binance_id": "XEC"
-    },
-    "ACTN-BEP20": {
-        "coin": "ACTN-BEP20",
-        "type": "BEP-20",
-        "name": "Action Coin",
-        "coinpaprika_id": "actn-action-coin",
-        "coingecko_id": "action-coin",
-        "livecoinwatch_id": "ACTN",
-        "explorer_url": "https://bscscan.com/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "fname": "Action Coin",
-        "rpcport": 80,
-        "mm2": 1,
-        "chain_id": 56,
-        "avg_blocktime": 0.45,
-        "required_confirmations": 3,
-        "protocol": {
-            "type": "ERC20",
-            "protocol_data": {
-                "platform": "BNB",
-                "contract_address": "0xD7380b10bF3886B34Ab3422DEa42E408850375CA"
-            }
-        },
-        "derivation_path": "m/44'/60'",
-        "contract_address": "0xD7380b10bF3886B34Ab3422DEa42E408850375CA",
-        "parent_coin": "BNB",
-        "swap_contract_address": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
-        "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
-        "nodes": [
-            {
-                "url": "https://bnb-mainnet.g.alchemy.com/public"
-            },
-            {
-                "url": "https://bnb.electrum1.cipig.net:18655",
-                "ws_url": "wss://bnb.electrum1.cipig.net:38655"
-            },
-            {
-                "url": "https://bsc-dataseed.bnbchain.org"
-            },
-            {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://bsc-rpc.publicnode.com",
-                "ws_url": "wss://bsc-rpc.publicnode.com"
-            },
-            {
-                "url": "https://bsc.api.pocket.network"
-            },
-            {
-                "url": "https://rpc-bsc.blockmachine.io",
-                "ws_url": "wss://rpc-bsc.blockmachine.io"
-            }
-        ],
-        "token_address_url": "tokentxns?a=",
-        "explorer_block_url": "block/"
-    },
     "OSMO": {
         "coin": "OSMO",
         "type": "TENDERMINT",
@@ -46245,148 +46428,6 @@
         ],
         "explorer_block_url": "block/"
     },
-    "TAR": {
-        "coin": "TAR",
-        "type": "UTXO",
-        "name": "Tarcoin",
-        "coinpaprika_id": "tar-tarcoin-2",
-        "coingecko_id": "",
-        "livecoinwatch_id": "_TAR",
-        "explorer_url": "https://explorer.tarcoin.org/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Tarcoin Signed Message:\n",
-        "fname": "Tarcoin",
-        "rpcport": 19332,
-        "pubtype": 65,
-        "p2shtype": 127,
-        "wiftype": 128,
-        "segwit": true,
-        "bech32_hrp": "tar",
-        "txfee": 1000,
-        "mm2": 1,
-        "mature_confirmations": 100,
-        "required_confirmations": 1,
-        "avg_blocktime": 600,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/5050'",
-        "links": {
-            "github": "https://github.com/Tarcoin/tarcoin",
-            "homepage": "https://tarcoin.org"
-        },
-        "electrum": [
-            {
-                "url": "electrum.tarcoin.org:50002",
-                "protocol": "SSL"
-            }
-        ],
-        "explorer_block_url": "block/"
-    },
-    "TAR-segwit": {
-        "coin": "TAR-segwit",
-        "type": "UTXO",
-        "name": "Tarcoin",
-        "coinpaprika_id": "tar-tarcoin-2",
-        "coingecko_id": "",
-        "livecoinwatch_id": "_TAR",
-        "explorer_url": "https://explorer.tarcoin.org/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Tarcoin Signed Message:\n",
-        "fname": "Tarcoin",
-        "rpcport": 19332,
-        "pubtype": 65,
-        "p2shtype": 127,
-        "wiftype": 128,
-        "segwit": true,
-        "bech32_hrp": "tar",
-        "address_format": {
-            "format": "segwit"
-        },
-        "orderbook_ticker": "TAR",
-        "txfee": 1000,
-        "mm2": 1,
-        "mature_confirmations": 100,
-        "required_confirmations": 1,
-        "avg_blocktime": 600,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/84'/5050'",
-        "links": {
-            "github": "https://github.com/Tarcoin/tarcoin",
-            "homepage": "https://tarcoin.org"
-        },
-        "electrum": [
-            {
-                "url": "electrum.tarcoin.org:50002",
-                "protocol": "SSL"
-            }
-        ],
-        "explorer_block_url": "block/"
-    },
-    "GSPC": {
-        "coin": "GSPC",
-        "type": "UTXO",
-        "name": "GSP Coin",
-        "coinpaprika_id": "",
-        "coingecko_id": "",
-        "livecoinwatch_id": "GSPC",
-        "explorer_url": "https://explorer.gspcoin.us/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "DarkCoin Signed Message:\n",
-        "fname": "GSP Coin",
-        "rpcport": 15167,
-        "pubtype": 38,
-        "p2shtype": 102,
-        "wiftype": 205,
-        "txfee": 10000,
-        "mm2": 1,
-        "confpath": "USERHOME/.gspcoincore/gspcoin.conf",
-        "required_confirmations": 2,
-        "avg_blocktime": 240,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/200'",
-        "links": {
-            "github": "https://github.com/gamgsp/gspcoin",
-            "homepage": "https://gspcoin.us"
-        },
-        "electrum": [
-            {
-                "url": "electrum.gspcoin.us:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "info@globaladsmedia.us"
-                    },
-                    {
-                        "github": "gamgsp"
-                    }
-                ]
-            }
-        ],
-        "explorer_block_url": "block/"
-    },
     "SOL": {
         "coin": "SOL",
         "type": "SOLANA",
@@ -46533,48 +46574,5 @@
             }
         ],
         "explorer_block_url": "block/?cluster=devnet"
-    },
-    "PEER": {
-        "coin": "PEER",
-        "type": "ETH",
-        "name": "PeerCash",
-        "coinpaprika_id": "",
-        "coingecko_id": "",
-        "livecoinwatch_id": "",
-        "explorer_url": "https://explorer.peercash.io/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "fname": "PeerCash",
-        "rpcport": 80,
-        "mm2": 1,
-        "chain_id": 620156,
-        "max_eth_tx_type": 0,
-        "sign_message_prefix": "Ethereum Signed Message:\n",
-        "required_confirmations": 3,
-        "avg_blocktime": 13,
-        "protocol": {
-            "type": "ETH",
-            "protocol_data": {
-                "chain_id": 620156
-            }
-        },
-        "derivation_path": "m/44'/60'",
-        "links": {
-            "github": "https://github.com/PeerCashChain/PeerCashChain",
-            "homepage": "https://peercash.io"
-        },
-        "swap_contract_address": "0x1de5c61E89475786Ea03667540a44FdC81A9cc3f",
-        "fallback_swap_contract": "0xcf5E4dD53A7F914898b09d451040E78175125aa2",
-        "nodes": [
-            {
-                "url": "https://rpc.peercash.io"
-            }
-        ],
-        "explorer_block_url": "block/"
     }
 }
