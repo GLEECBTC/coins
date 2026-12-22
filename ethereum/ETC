@@ -9,10 +9,13 @@
       "url": "https://rpc.etcmc.xyz"
     },
     {
-      "url": "https://rpc.swiftnodes.io/rpc/etc"
+      "url": "https://geth-at.etc-network.info"
     },
     {
-      "url": "https://api.blockvectra.com/v1/ethereum_classic_mainnet/public"
+      "url": "https://etc.etcdesktop.com"
+    },
+    {
+      "url": "https://rpc.swiftnodes.io/rpc/etc"
     }
   ]
 }

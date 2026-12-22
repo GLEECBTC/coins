@@ -14,5 +14,8 @@
     "url": "lbc.electrum2.cipig.net:20067",
     "protocol": "SSL",
     "ws_url": "lbc.electrum2.cipig.net:30067"
+  },
+  {
+    "url": "159.69.73.223:5071"
   }
 ]

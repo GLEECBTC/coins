@@ -288,6 +288,24 @@
     }
   },
   {
+    "coin": "ACTN-BEP20",
+    "name": "actn_bep20",
+    "fname": "Action Coin",
+    "rpcport": 80,
+    "mm2": 1,
+    "chain_id": 56,
+    "avg_blocktime": 0.45,
+    "required_confirmations": 3,
+    "protocol": {
+      "type": "ERC20",
+      "protocol_data": {
+        "platform": "BNB",
+        "contract_address": "0xD7380b10bF3886B34Ab3422DEa42E408850375CA"
+      }
+    },
+    "derivation_path": "m/44'/60'"
+  },
+  {
     "coin": "ADA-BEP20",
     "name": "ada_bep20",
     "fname": "Cardano",
@@ -6559,6 +6577,29 @@
     "derivation_path": "m/44'/60'"
   },
   {
+    "coin": "GSPC",
+    "name": "gspcoin",
+    "fname": "GSP Coin",
+    "sign_message_prefix": "DarkCoin Signed Message:\n",
+    "rpcport": 15167,
+    "pubtype": 38,
+    "p2shtype": 102,
+    "wiftype": 205,
+    "txfee": 10000,
+    "mm2": 1,
+    "confpath": "USERHOME/.gspcoincore/gspcoin.conf",
+    "required_confirmations": 2,
+    "avg_blocktime": 240,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/44'/200'",
+    "links": {
+      "github": "https://github.com/gamgsp/gspcoin",
+      "homepage": "https://gspcoin.us"
+    }
+  },
+  {
     "coin": "GST-BEP20",
     "name": "gst_bep20",
     "fname": "Green Satoshi Token",
@@ -9939,6 +9980,29 @@
     } 
   },
   {
+    "coin": "PEER",
+    "name": "peercash",
+    "fname": "PeerCash",
+    "rpcport": 80,
+    "mm2": 1,
+    "chain_id": 620156,
+    "max_eth_tx_type": 0,
+    "sign_message_prefix": "Ethereum Signed Message:\n",
+    "required_confirmations": 3,
+    "avg_blocktime": 13,
+    "protocol": {
+      "type": "ETH",
+      "protocol_data": {
+        "chain_id": 620156
+      }
+    },
+    "derivation_path": "m/44'/60'",
+    "links": {
+      "github": "https://github.com/PeerCashChain/PeerCashChain",
+      "homepage": "https://peercash.io"
+    }
+  },
+  {
     "coin": "PEP",
     "name": "pepecoin",
     "fname": "Pepecoin",
@@ -10484,6 +10548,30 @@
       }
     },
     "derivation_path": "m/44'/60'"
+  },
+  {
+    "coin": "SHBC",
+    "name": "shbeebcoin",
+    "fname": "Shbeeb Coin",
+    "rpcport": 9732,
+    "pubtype": 63,
+    "p2shtype": 125,
+    "wiftype": 191,
+    "segwit": true,
+    "bech32_hrp": "shb",
+    "txfee": 1000,
+    "mm2": 1,
+    "sign_message_prefix": "Bitcoin Signed Message:\n",
+    "required_confirmations": 5,
+    "avg_blocktime": 120,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/shbeebsloan-cyber/shbeeb-chain",
+      "homepage": "https://shbeebcoin.com"
+    },
+    "derivation_path": "m/44'/9733'"
   },
   {
     "coin": "SHIB-BEP20",
@@ -12381,6 +12469,60 @@
     "swap_gas_fee_policy": "Medium",
     "links": {
       "homepage": "https://www.bittensor.com"
+    }
+  },
+  {
+    "coin": "TAR",
+    "name": "tarcoin",
+    "fname": "Tarcoin",
+    "rpcport": 19332,
+    "pubtype": 65,
+    "p2shtype": 127,
+    "wiftype": 128,
+    "segwit": true,
+    "bech32_hrp": "tar",
+    "txfee": 1000,
+    "mm2": 1,
+    "sign_message_prefix": "Tarcoin Signed Message:\n",
+    "mature_confirmations": 100,
+    "required_confirmations": 1,
+    "avg_blocktime": 600,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/44'/5050'",
+    "links": {
+      "github": "https://github.com/Tarcoin/tarcoin",
+      "homepage": "https://tarcoin.org"
+    }
+  },
+  {
+    "coin": "TAR-segwit",
+    "name": "tarcoin",
+    "fname": "Tarcoin",
+    "sign_message_prefix": "Tarcoin Signed Message:\n",
+    "rpcport": 19332,
+    "pubtype": 65,
+    "p2shtype": 127,
+    "wiftype": 128,
+    "segwit": true,
+    "bech32_hrp": "tar",
+    "address_format": {
+      "format": "segwit"
+    },
+    "orderbook_ticker": "TAR",
+    "txfee": 1000,
+    "mm2": 1,
+    "mature_confirmations": 100,
+    "required_confirmations": 1,
+    "avg_blocktime": 600,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/84'/5050'",
+    "links": {
+      "github": "https://github.com/Tarcoin/tarcoin",
+      "homepage": "https://tarcoin.org"
     }
   },
   {
@@ -14917,6 +15059,37 @@
     }
   },
   {
+    "coin": "XEC",
+    "name": "xec",
+    "fname": "eCash",
+    "sign_message_prefix": "eCash Signed Message:\n",
+    "rpcport": 8332,
+    "pubtype": 0,
+    "p2shtype": 5,
+    "wiftype": 128,
+    "txfee": 0,
+    "estimate_fee_blocks": 2,
+    "segwit": false,
+    "fork_id": "0x40",
+    "signature_version": "fork_id",
+    "address_format": {
+      "format": "cashaddress",
+      "network": "ecash"
+    },
+    "mm2": 1,
+    "decimals": 2,
+    "required_confirmations": 1,
+    "avg_blocktime": 600,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/44'/1899'",
+    "links": {
+      "github": "https://github.com/Bitcoin-ABC/bitcoin-abc",
+      "homepage": "https://e.cash"
+    }
+  },
+  {
     "coin": "XEP-segwit",
     "name": "xep",
     "fname": "Electra Protocol",
@@ -16552,55 +16725,6 @@
     }
   },
   {
-    "coin": "XEC",
-    "name": "xec",
-    "fname": "eCash",
-    "sign_message_prefix": "eCash Signed Message:\n",
-    "rpcport": 8332,
-    "pubtype": 0,
-    "p2shtype": 5,
-    "wiftype": 128,
-    "txfee": 0,
-    "estimate_fee_blocks": 2,
-    "segwit": false,
-    "fork_id": "0x40",
-    "signature_version": "fork_id",
-    "address_format": {
-      "format": "cashaddress",
-      "network": "ecash"
-    },
-    "mm2": 1,
-    "decimals": 2,
-    "required_confirmations": 1,
-    "avg_blocktime": 600,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/1899'",
-    "links": {
-      "github": "https://github.com/Bitcoin-ABC/bitcoin-abc",
-      "homepage": "https://e.cash"
-    }
-  },
-  {
-    "coin": "ACTN-BEP20",
-    "name": "actn_bep20",
-    "fname": "Action Coin",
-    "rpcport": 80,
-    "mm2": 1,
-    "chain_id": 56,
-    "avg_blocktime": 0.45,
-    "required_confirmations": 3,
-    "protocol": {
-      "type": "ERC20",
-      "protocol_data": {
-        "platform": "BNB",
-        "contract_address": "0xD7380b10bF3886B34Ab3422DEa42E408850375CA"
-      }
-    },
-    "derivation_path": "m/44'/60'"
-  },
-  {
     "coin": "OSMO",
     "avg_blocktime": 7,
     "name": "osmosis",
@@ -16794,83 +16918,6 @@
     }
   },
   {
-    "coin": "TAR",
-    "name": "tarcoin",
-    "fname": "Tarcoin",
-    "rpcport": 19332,
-    "pubtype": 65,
-    "p2shtype": 127,
-    "wiftype": 128,
-    "segwit": true,
-    "bech32_hrp": "tar",
-    "txfee": 1000,
-    "mm2": 1,
-    "sign_message_prefix": "Tarcoin Signed Message:\n",
-    "mature_confirmations": 100,
-    "required_confirmations": 1,
-    "avg_blocktime": 600,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/5050'",
-    "links": {
-      "github": "https://github.com/Tarcoin/tarcoin",
-      "homepage": "https://tarcoin.org"
-    }
-  },
-  {
-    "coin": "TAR-segwit",
-    "name": "tarcoin",
-    "fname": "Tarcoin",
-    "sign_message_prefix": "Tarcoin Signed Message:\n",
-    "rpcport": 19332,
-    "pubtype": 65,
-    "p2shtype": 127,
-    "wiftype": 128,
-    "segwit": true,
-    "bech32_hrp": "tar",
-    "address_format": {
-      "format": "segwit"
-    },
-    "orderbook_ticker": "TAR",
-    "txfee": 1000,
-    "mm2": 1,
-    "mature_confirmations": 100,
-    "required_confirmations": 1,
-    "avg_blocktime": 600,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/84'/5050'",
-    "links": {
-      "github": "https://github.com/Tarcoin/tarcoin",
-      "homepage": "https://tarcoin.org"
-    }
-  },
-  {
-    "coin": "GSPC",
-    "name": "gspcoin",
-    "fname": "GSP Coin",
-    "sign_message_prefix": "DarkCoin Signed Message:\n",
-    "rpcport": 15167,
-    "pubtype": 38,
-    "p2shtype": 102,
-    "wiftype": 205,
-    "txfee": 10000,
-    "mm2": 1,
-    "confpath": "USERHOME/.gspcoincore/gspcoin.conf",
-    "required_confirmations": 2,
-    "avg_blocktime": 240,
-    "protocol": {
-      "type": "UTXO"
-    },
-    "derivation_path": "m/44'/200'",
-    "links": {
-      "github": "https://github.com/gamgsp/gspcoin",
-      "homepage": "https://gspcoin.us"
-    }
-  },
-  {
     "coin": "SOL",
     "name": "solana",
     "fname": "Solana",
@@ -16941,28 +16988,5 @@
       }
     },
     "derivation_path": "m/44'/501'"
-  },
-  {
-    "coin": "PEER",
-    "name": "peercash",
-    "fname": "PeerCash",
-    "rpcport": 80,
-    "mm2": 1,
-    "chain_id": 620156,
-    "max_eth_tx_type": 0,
-    "sign_message_prefix": "Ethereum Signed Message:\n",
-    "required_confirmations": 3,
-    "avg_blocktime": 13,
-    "protocol": {
-      "type": "ETH",
-      "protocol_data": {
-        "chain_id": 620156
-      }
-    },
-    "derivation_path": "m/44'/60'",
-    "links": {
-      "github": "https://github.com/PeerCashChain/PeerCashChain",
-      "homepage": "https://peercash.io"
-    }
   }
 ]

@@ -1,12 +1,13 @@
 [
   {
-    "url": "fulcrum.pepipierre.fr:50002",
+    "url": "xec.electrum1.cipig.net:20072",
     "protocol": "SSL",
-    "disable_cert_verification": true,
-    "contact": [
-      { "email": "contact@e.cash" },
-      { "twitter": "ecashofficial" }
-    ]
+    "ws_url": "xec.electrum1.cipig.net:30072"
+  },
+  {
+    "url": "xec.electrum2.cipig.net:20072",
+    "protocol": "SSL",
+    "ws_url": "xec.electrum2.cipig.net:30072"
   },
   {
     "url": "ecash.stackwallet.com:59002",
