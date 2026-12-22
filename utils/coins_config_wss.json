@@ -8975,58 +8975,6 @@
         "explorer_block_url": "block/",
         "binance_id": "DGB"
     },
-    "DGC": {
-        "coin": "DGC",
-        "type": "UTXO",
-        "name": "Digitalcoin",
-        "coinpaprika_id": "dgc-digitalcoin",
-        "coingecko_id": "digitalcoin",
-        "livecoinwatch_id": "DGC",
-        "explorer_url": "https://chainz.cryptoid.info/dgc/",
-        "explorer_tx_url": "tx.dws?",
-        "explorer_address_url": "address.dws?",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": false,
-        "sign_message_prefix": "Digitalcoin Signed Message:\n",
-        "fname": "Digitalcoin",
-        "rpcport": 7998,
-        "pubtype": 30,
-        "p2shtype": 5,
-        "wiftype": 128,
-        "txfee": 10000,
-        "mm2": 1,
-        "required_confirmations": 3,
-        "mature_confirmations": 30,
-        "avg_blocktime": 300,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/18'",
-        "electrum": [
-            {
-                "url": "electrum1.getlynx.io:8003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
-            },
-            {
-                "url": "electrum2.getlynx.io:8003",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "668310974083629056"
-                    }
-                ]
-            }
-        ],
-        "explorer_block_url": "block.dws?"
-    },
     "DIA-ERC20": {
         "coin": "DIA-ERC20",
         "type": "ERC-20",
@@ -30573,6 +30521,10 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
+            },
+            {
                 "url": "https://rpc.blockmachine.io",
                 "ws_url": "wss://rpc.blockmachine.io"
             }
@@ -33352,6 +33304,10 @@
             {
                 "url": "https://bittensor-finney.api.onfinality.io/public",
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
             },
             {
                 "url": "https://rpc.blockmachine.io",

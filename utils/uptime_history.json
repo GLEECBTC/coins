@@ -980,6 +980,9 @@
       "https://bsc-dataseed3.bnbchain.org": {
         "1792993807": "online"
       },
+      "https://bsc-mainnet.public.blastapi.io": {
+        "1797951556": "offline"
+      },
       "https://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307036": "online"
       },
@@ -2411,7 +2414,8 @@
   },
   "DGC": {
     "all": {
-      "1792993807": "online"
+      "1792993807": "online",
+      "1797951556": "offline"
     },
     "by_server": {
       "_metadata": {
@@ -2456,6 +2460,34 @@
               "discord": "475820011634819072"
             }
           ]
+        },
+        "electrum1.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum1.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8002": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
+        },
+        "electrum2.getlynx.io:8003": {
+          "contact": [
+            {
+              "discord": "668310974083629056"
+            }
+          ]
         }
       },
       "dgc-ex-four.ewmci.online:50001": {
@@ -2477,16 +2509,20 @@
         "1792993807": "offline"
       },
       "electrum1.getlynx.io:8002": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797951556": "offline"
       },
       "electrum1.getlynx.io:8003": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797951556": "offline"
       },
       "electrum2.getlynx.io:8002": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797951556": "offline"
       },
       "electrum2.getlynx.io:8003": {
-        "1793203949": "online"
+        "1793203949": "online",
+        "1797951556": "offline"
       },
       "electrumx.dgc.ewmcx.org:50001": {
         "1792993807": "online",
@@ -3128,7 +3164,11 @@
         "1792993807": "online",
         "1793516861": "offline",
         "1793553574": "online",
-        "1797177678": "offline"
+        "1797177678": "offline",
+        "1797951556": "online"
+      },
+      "https://geth-at.etc-network.info": {
+        "1797951556": "online"
       },
       "https://rpc.classix.dev": {
         "1796702149": "online"
@@ -7477,7 +7517,8 @@
         "1795957083": "offline",
         "1796238430": "online",
         "1796309109": "offline",
-        "1796776151": "online"
+        "1796776151": "online",
+        "1797951556": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -8122,7 +8163,8 @@
         "1795957083": "offline",
         "1796238430": "online",
         "1796309109": "offline",
-        "1796776151": "online"
+        "1796776151": "online",
+        "1797951556": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
