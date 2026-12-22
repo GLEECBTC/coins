@@ -12,7 +12,7 @@
       ]
     },
     {
-      "url": "flop-electrum.wattxchange.app:443",
+      "url": "electrumx1.flopcoin.net:443",
       "protocol": "WSS",
       "contact": [
         {
@@ -20,4 +20,4 @@
         }
       ]
     }
-  ]
+]
