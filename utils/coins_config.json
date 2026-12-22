@@ -21499,8 +21499,53 @@
             "github": "https://github.com/HTHcoin/helpthehomelesscoin",
             "homepage": "https://hth.foundation"
         },
-        "electrum": [],
-        "delisted": true,
+        "electrum": [
+            {
+                "url": "electrum.hth.foundation:50001",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "electrum.hth.foundation:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrum.hth.foundation:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.wattxchange.app:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
+            {
+                "url": "electrumx.wattxchange.app:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/"
     },
     "HYPE": {
@@ -33169,6 +33214,65 @@
             },
             {
                 "url": "https://public-arb-mainnet.fastnode.io"
+            }
+        ],
+        "explorer_block_url": "block/"
+    },
+    "SHBC": {
+        "coin": "SHBC",
+        "type": "UTXO",
+        "name": "Shbeeb Coin",
+        "coinpaprika_id": "",
+        "coingecko_id": "",
+        "livecoinwatch_id": "",
+        "explorer_url": "https://shbeebcoin.com/",
+        "explorer_tx_url": "tx/",
+        "explorer_address_url": "address/",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Bitcoin Signed Message:\n",
+        "fname": "Shbeeb Coin",
+        "rpcport": 9732,
+        "pubtype": 63,
+        "p2shtype": 125,
+        "wiftype": 191,
+        "segwit": true,
+        "bech32_hrp": "shb",
+        "txfee": 1000,
+        "dust": 546,
+        "decimals": 8,
+        "mm2": 1,
+        "required_confirmations": 5,
+        "avg_blocktime": 120,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "links": {
+            "github": "https://github.com/shbeebsloan-cyber/shbeeb-chain",
+            "homepage": "https://shbeebcoin.com"
+        },
+        "derivation_path": "m/44'/9733'",
+        "electrum": [
+            {
+                "url": "electrum.shbeebcoin.com:50002",
+                "protocol": "SSL",
+                "contact": [
+                    {
+                        "email": "support@shbeebpool.com"
+                    }
+                ]
+            },
+            {
+                "url": "electrum.shbeebcoin.com:50004",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "support@shbeebpool.com"
+                    }
+                ]
             }
         ],
         "explorer_block_url": "block/"
