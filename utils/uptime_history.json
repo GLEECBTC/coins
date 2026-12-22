@@ -3686,6 +3686,13 @@
             }
           ]
         },
+        "electrumx1.flopcoin.net:443": {
+          "contact": [
+            {
+              "discord": "nucash"
+            }
+          ]
+        },
         "flop-electrum.wattxchange.app:443": {
           "contact": [
             {
@@ -3701,6 +3708,9 @@
       "electrumx1.flopcoin.net:10004": {
         "1792993807": "offline",
         "1795699887": "online"
+      },
+      "electrumx1.flopcoin.net:443": {
+        "1797916980": "offline"
       },
       "flop-electrum.wattxchange.app:443": {
         "1792993807": "offline",
@@ -7572,7 +7582,8 @@
       "1793717199": "online",
       "1796238430": "offline",
       "1796702149": "online",
-      "1797740761": "offline"
+      "1797740761": "offline",
+      "1797916980": "online"
     },
     "by_server": {
       "1.eu.tokel.electrum.dexstats.info:10077": {
@@ -7581,7 +7592,8 @@
         "1793717199": "online",
         "1796238430": "offline",
         "1796702149": "online",
-        "1797740761": "offline"
+        "1797740761": "offline",
+        "1797916980": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:11077": {
         "1792993807": "online",
@@ -7589,7 +7601,8 @@
         "1793717199": "online",
         "1796238430": "offline",
         "1796702149": "online",
-        "1797740761": "offline"
+        "1797740761": "offline",
+        "1797916980": "online"
       },
       "1.eu.tokel.electrum.dexstats.info:9077": {
         "1792993807": "online",
@@ -7597,7 +7610,8 @@
         "1793717199": "online",
         "1796238430": "offline",
         "1796702149": "online",
-        "1797740761": "offline"
+        "1797740761": "offline",
+        "1797916980": "online"
       },
       "2.eu.tokel.electrum.dexstats.info:10077": {
         "1792993807": "offline"
