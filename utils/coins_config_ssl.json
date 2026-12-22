@@ -448,11 +448,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -1295,11 +1295,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -1598,11 +1598,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -2950,11 +2950,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -7877,11 +7877,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -9137,11 +9137,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -10856,11 +10856,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -12028,11 +12028,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -12679,11 +12679,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/",
@@ -13040,11 +13040,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -13331,11 +13331,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -16940,11 +16940,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -17299,11 +17299,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -17635,11 +17635,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -21634,11 +21634,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -22438,11 +22438,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -24930,11 +24930,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -25156,6 +25156,10 @@
             },
             {
                 "url": "https://moonbeam.api.pocket.network"
+            },
+            {
+                "url": "https://moonbeam.drpc.org",
+                "ws_url": "wss://moonbeam.drpc.org"
             }
         ],
         "explorer_block_url": "block/",
@@ -27145,11 +27149,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -27457,11 +27461,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -28507,11 +28511,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -30899,11 +30903,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -32297,11 +32301,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -32781,11 +32785,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -34042,11 +34046,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -36475,11 +36479,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -37595,11 +37599,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -38237,11 +38241,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -38474,11 +38478,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -39854,11 +39858,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -40214,11 +40218,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -40702,11 +40706,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -43213,11 +43217,11 @@
                 "url": "https://arbitrum.gateway.tenderly.co"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://arbitrum.web3cdn.rest",
+                "ws_url": "wss://arbitrum.web3cdn.rest"
             },
             {
-                "url": "https://rpc-arbitrum.blockmachine.io",
-                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
+                "url": "https://public-arb-mainnet.fastnode.io"
             }
         ],
         "explorer_block_url": "block/"
@@ -45616,17 +45620,12 @@
                 "protocol": "SSL"
             },
             {
-                "url": "fulcrum.pepipierre.fr:50002",
-                "protocol": "SSL",
-                "disable_cert_verification": true,
-                "contact": [
-                    {
-                        "email": "contact@e.cash"
-                    },
-                    {
-                        "twitter": "ecashofficial"
-                    }
-                ]
+                "url": "xec.electrum1.cipig.net:20072",
+                "protocol": "SSL"
+            },
+            {
+                "url": "xec.electrum2.cipig.net:20072",
+                "protocol": "SSL"
             }
         ],
         "explorer_block_url": "block/",
