@@ -157,10 +157,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -358,12 +354,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -529,10 +525,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -873,10 +865,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -1038,10 +1026,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -1146,12 +1130,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -1202,10 +1186,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -1378,10 +1358,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -1428,12 +1404,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -1543,10 +1519,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -2078,10 +2050,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -2372,10 +2340,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -2558,10 +2522,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -2662,12 +2622,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -2827,10 +2787,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -3059,10 +3015,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -3168,10 +3120,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -3750,10 +3698,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -4034,10 +3978,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -4634,10 +4574,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -4802,10 +4738,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -4920,10 +4852,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -5145,10 +5073,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -5964,10 +5888,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -6333,10 +6253,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -6805,10 +6721,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -6926,10 +6838,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -7037,12 +6945,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -7400,10 +7308,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -7733,10 +7637,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -7847,10 +7747,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -8033,10 +7929,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -8083,12 +7975,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -8357,10 +8249,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -8467,10 +8355,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -8713,10 +8597,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -8769,10 +8649,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -9021,10 +8897,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -9598,12 +9470,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -9714,10 +9586,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -10542,10 +10410,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -10603,10 +10467,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -10653,12 +10513,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -10816,10 +10676,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -10875,10 +10731,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -11050,10 +10902,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -11154,12 +11002,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/",
@@ -11387,10 +11235,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -11437,12 +11281,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -11648,10 +11492,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -11698,12 +11538,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -11754,10 +11594,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -11929,10 +11765,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -12156,10 +11988,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -12339,10 +12167,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -12461,10 +12285,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -12517,10 +12337,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -12748,10 +12564,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -13574,10 +13386,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -13885,10 +13693,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -14002,10 +13806,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -14170,10 +13970,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -14226,10 +14022,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -14717,10 +14509,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -14992,12 +14780,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -15106,10 +14894,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -15166,10 +14950,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -15330,12 +15110,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -15498,10 +15278,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -15670,12 +15446,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -15781,10 +15557,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -16004,10 +15776,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -16060,10 +15828,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -16183,10 +15947,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -16297,10 +16057,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -16515,6 +16271,10 @@
             {
                 "url": "https://hyperliquid.drpc.org",
                 "ws_url": "wss://hyperliquid.drpc.org"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/hyperliquid",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/hyperliquid"
             }
         ],
         "explorer_block_url": "block/",
@@ -16566,10 +16326,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -16838,10 +16594,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -16957,10 +16709,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -17072,10 +16820,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -17408,10 +17152,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -18128,10 +17868,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -18469,10 +18205,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -19155,10 +18887,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -19275,10 +19003,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -19330,10 +19054,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -19432,12 +19152,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -19770,10 +19490,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -19888,10 +19604,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -19949,10 +19661,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -20073,10 +19781,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -20123,12 +19827,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -20437,10 +20141,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -20663,10 +20363,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -20844,10 +20540,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -20965,10 +20657,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -21262,10 +20950,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -21459,10 +21143,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -21570,10 +21250,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -21794,10 +21470,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -21911,10 +21583,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -22338,10 +22006,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -22388,12 +22052,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -22447,10 +22111,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -22953,10 +22613,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -23673,10 +23329,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -23855,10 +23507,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -23914,10 +23562,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -24077,10 +23721,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -24430,12 +24070,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -24486,10 +24126,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -24604,10 +24240,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -24715,12 +24347,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -25047,10 +24679,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -25167,10 +24795,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -25275,10 +24899,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -25447,10 +25067,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -25561,10 +25177,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -25682,10 +25294,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -25732,12 +25340,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -25893,10 +25501,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -26312,10 +25916,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -26373,10 +25973,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -26505,10 +26101,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -26777,10 +26369,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -26838,10 +26426,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -26894,10 +26478,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -27628,10 +27208,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -27689,10 +27265,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -27745,10 +27317,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -27863,10 +27431,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -27913,12 +27477,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -28024,10 +27588,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -28373,10 +27933,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -28669,10 +28225,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -28834,10 +28386,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -29066,10 +28614,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -29116,12 +28660,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -29336,10 +28880,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -29455,10 +28995,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -29555,12 +29091,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -29720,10 +29256,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -29946,10 +29478,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -30002,10 +29530,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -30226,10 +29750,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -30468,10 +29988,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -30719,12 +30235,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -30825,10 +30341,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -30944,10 +30456,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -31220,10 +30728,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -31657,10 +31161,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -31772,10 +31272,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -31999,10 +31495,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -32213,10 +31705,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -32381,10 +31869,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -32602,10 +32086,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -32710,12 +32190,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -32870,10 +32350,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -33038,6 +32514,10 @@
             {
                 "url": "https://hyperliquid.drpc.org",
                 "ws_url": "wss://hyperliquid.drpc.org"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/hyperliquid",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/hyperliquid"
             }
         ],
         "explorer_block_url": "block/"
@@ -33400,6 +32880,10 @@
             {
                 "url": "https://plasma.api.onfinality.io/public",
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/plasma",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
             }
         ],
         "explorer_block_url": "block/"
@@ -33507,10 +32991,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -33566,10 +33046,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -33673,12 +33149,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -33725,6 +33201,10 @@
             {
                 "url": "https://hyperliquid.drpc.org",
                 "ws_url": "wss://hyperliquid.drpc.org"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/hyperliquid",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/hyperliquid"
             }
         ],
         "explorer_block_url": "block/"
@@ -33867,6 +33347,10 @@
             {
                 "url": "https://plasma.api.onfinality.io/public",
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/plasma",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
             }
         ],
         "explorer_block_url": "block/"
@@ -34024,10 +33508,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -34140,10 +33620,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -34240,12 +33716,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -34406,12 +33882,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -34583,10 +34059,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -34681,6 +34153,10 @@
             {
                 "url": "https://hyperliquid.drpc.org",
                 "ws_url": "wss://hyperliquid.drpc.org"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/hyperliquid",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/hyperliquid"
             }
         ],
         "explorer_block_url": "block/"
@@ -34723,6 +34199,10 @@
             {
                 "url": "https://plasma.api.onfinality.io/public",
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/plasma",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
             }
         ],
         "explorer_block_url": "block/"
@@ -35087,10 +34567,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -35143,10 +34619,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -35204,10 +34676,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -35681,12 +35149,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -35742,10 +35210,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -35912,10 +35376,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -35970,10 +35430,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -36020,12 +35476,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -36244,10 +35700,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -36457,12 +35909,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -36505,6 +35957,10 @@
             {
                 "url": "https://plasma.api.onfinality.io/public",
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/plasma",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
             }
         ],
         "explorer_block_url": "block/"
@@ -36555,10 +36011,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -37005,10 +36457,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -37357,6 +36805,10 @@
             {
                 "url": "https://plasma.api.onfinality.io/public",
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/plasma",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
             }
         ],
         "explorer_block_url": "block/",
@@ -37565,10 +37017,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -37726,10 +37174,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -38346,10 +37790,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -38521,10 +37961,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -38682,10 +38118,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -38787,12 +38219,12 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.drpc.org",
-                "ws_url": "wss://arbitrum.drpc.org"
-            },
-            {
                 "url": "https://arbitrum.web3cdn.rest",
                 "ws_url": "wss://arbitrum.web3cdn.rest"
+            },
+            {
+                "url": "https://public-arb-mainnet.rpcnode.dev",
+                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
             }
         ],
         "explorer_block_url": "block/"
@@ -38946,10 +38378,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -39425,10 +38853,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -39557,10 +38981,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -39617,10 +39037,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -39682,10 +39098,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -39745,10 +39157,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -39803,10 +39211,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -39859,10 +39263,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -39921,10 +39321,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -39986,10 +39382,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -40046,10 +39438,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -40111,10 +39499,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -40167,10 +39551,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -40229,10 +39609,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -40294,10 +39670,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -40352,10 +39724,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -40408,10 +39776,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -40472,10 +39836,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -40530,10 +39890,6 @@
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
             },
             {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
-            },
-            {
                 "url": "https://rpc-eth.blockmachine.io",
                 "ws_url": "wss://rpc-eth.blockmachine.io"
             }
@@ -40586,10 +39942,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -40699,10 +40051,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
@@ -40865,6 +40213,10 @@
             },
             {
                 "url": "https://rpc.osmosis.zone"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/osmosis",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/osmosis"
             }
         ],
         "explorer_block_url": "block/",
@@ -41063,10 +40415,6 @@
             {
                 "url": "https://ethereum-rpc.publicnode.com",
                 "ws_url": "wss://ethereum-rpc.publicnode.com"
-            },
-            {
-                "url": "https://mainnet.gateway.tenderly.co",
-                "ws_url": "wss://mainnet.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc-eth.blockmachine.io",
