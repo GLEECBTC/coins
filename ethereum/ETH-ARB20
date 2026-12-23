@@ -10,14 +10,14 @@
             "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
         },
         {
-            "url": "https://arbitrum.drpc.org",
-            "ws_url": "wss://arbitrum.drpc.org"
+            "url": "https://public-arb-mainnet.rpcnode.dev",
+            "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
         },
         {
             "url": "https://public-arb-mainnet.fastnode.io"
         },
         {
-            "url": "https://arbitrum.gateway.tenderly.co"
+            "url": "https://arb-one.api.pocket.network"
         },
         {
             "url": "https://arbitrum.web3cdn.rest",

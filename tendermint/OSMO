@@ -10,6 +10,10 @@
       "url": "https://osmosis.rpc.stakin-nodes.com"
     },
     {
+      "url": "https://rpc.swiftnodes.io/rpc/osmosis",
+      "ws_url": "wss://rpc.swiftnodes.io/ws/osmosis"
+    },
+    {
       "url": "https://osmosis-rpc.publicnode.com",
       "ws_url": "wss://osmosis-rpc.publicnode.com/websocket"
     }

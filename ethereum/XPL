@@ -6,7 +6,8 @@
       "url": "https://rpc.plasma.to"
     },
     {
-      "url": "https://rpc.swiftnodes.io/rpc/plasma"
+      "url": "https://rpc.swiftnodes.io/rpc/plasma",
+      "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
     },
     {
       "url": "https://9745.rpc.thirdweb.com"
