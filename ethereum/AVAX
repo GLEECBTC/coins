@@ -18,7 +18,7 @@
       "url": "https://avax.api.pocket.network"
     },
     {
-      "url": "https://avalanche.gateway.tenderly.co"
+      "url": "https://avalanche.api.onfinality.io/public/ext/bc/C/rpc"
     },
     {
       "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc"

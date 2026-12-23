@@ -14,7 +14,8 @@
       "ws_url": "wss://hyperliquid-rpc.publicnode.com"
     },
     {
-      "url": "https://api.blockvectra.com/v1/hyperevm_mainnet/public"
+      "url": "https://rpc.swiftnodes.io/rpc/hyperliquid",
+      "ws_url": "wss://rpc.swiftnodes.io/ws/hyperliquid"
     },
     {
       "url": "https://hyperliquid.api.pocket.network"
