@@ -11,8 +11,7 @@
       "ws_url": "wss://polygon.gateway.tenderly.co"
     },
     {
-      "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-      "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+      "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
     },
     {
       "url": "https://poly.api.pocket.network",

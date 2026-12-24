@@ -10,8 +10,8 @@
             "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
         },
         {
-            "url": "https://public-arb-mainnet.rpcnode.dev",
-            "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+            "url": "https://rpc.nodeflare.app/arb/public",
+            "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
         },
         {
             "url": "https://public-arb-mainnet.fastnode.io"

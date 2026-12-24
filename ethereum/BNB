@@ -7,8 +7,7 @@
             "ws_url": "wss://rpc-bsc.blockmachine.io"
         },
         {
-            "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-            "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
+            "url": "https://public-bsc-mainnet.fastnode.io"
         },
         {
             "url": "https://bsc-mainnet.public.blastapi.io"
