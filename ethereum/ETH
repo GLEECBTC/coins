@@ -11,7 +11,7 @@
             "ws_url": "wss://eth.nodely.dev/ws"
         },
         {
-            "url": "https://nodes.mewapi.io/rpc/eth"
+            "url": "https://eth.senseinode.com"
         },
         {
             "url": "https://eth.api.pocket.network",
