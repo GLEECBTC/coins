@@ -1,0 +1,5 @@
+[taker fee (ETH)](https://etherscan.io/tx/0x2c918fbfbfe984253d2feecc276322897dfac27edb16691d419944754ae14d80)  
+[maker payment (UVC)](https://universalcoin.org.uk/explorer/tx/bc505ef39dee0459bd0f530fdec208e39894a9bace52863888988d7ebe9b789e)  
+[taker payment (ETH)](https://etherscan.io/tx/0x428f0f7e5784e719987db185b265254e3a5b86a98a04232455605c805faa8a24)  
+[taker payment spent (ETH)](https://etherscan.io/tx/0x23f3330db9e43fe9e23c7f95900f9184e0f35008a6962e52f06b5f163101a0b2)  
+[maker payment spent (UVC)](https://universalcoin.org.uk/explorer/tx/e22a187488d2d29a2d9f886c682dd3989d5291b6ee53a5609b9ffa24e678d17c)  
