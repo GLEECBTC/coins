@@ -1005,6 +1005,9 @@
       "https://bsc1.cipig.net:18655": {
         "1792993807": "online"
       },
+      "https://public-bsc-mainnet.fastnode.io": {
+        "1798083327": "online"
+      },
       "https://rpc-bsc.48.club": {
         "1797011372": "online"
       },
@@ -2419,7 +2422,8 @@
   "DGC": {
     "all": {
       "1792993807": "online",
-      "1797951556": "offline"
+      "1797951556": "offline",
+      "1798083327": "online"
     },
     "by_server": {
       "_metadata": {
@@ -2530,15 +2534,18 @@
       },
       "electrumx.dgc.ewmcx.org:50001": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798083327": "online"
       },
       "electrumx.dgc.ewmcx.org:50002": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798083327": "online"
       },
       "electrumx.dgc.ewmcx.org:50003": {
         "1792993807": "online",
-        "1797357619": "offline"
+        "1797357619": "offline",
+        "1798083327": "online"
       },
       "failover.dgc.ewmcx.biz:50002": {
         "1792993807": "online",
@@ -6721,6 +6728,9 @@
     "by_server": {
       "https://poly.api.pocket.network": {
         "1792993807": "online"
+      },
+      "https://polygon-bor-mainnet.rpc.services.stakecraft.com": {
+        "1798083327": "online"
       },
       "https://polygon-bor-rpc.blockreq.com/v1/rpc/public": {
         "1797307036": "online"

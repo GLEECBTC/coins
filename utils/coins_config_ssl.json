@@ -109,15 +109,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -274,8 +273,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -450,8 +448,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -563,15 +561,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -733,8 +730,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -847,15 +843,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -916,15 +911,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -985,15 +979,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -1169,15 +1162,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -1283,8 +1275,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -1357,8 +1348,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -1469,15 +1460,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -1527,8 +1517,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -1658,8 +1647,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -1715,15 +1704,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -1829,8 +1817,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -1998,15 +1985,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -2155,15 +2141,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -2214,8 +2199,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -2496,15 +2480,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -2619,8 +2602,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -2811,15 +2793,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -2935,15 +2916,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3006,8 +2986,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -3116,15 +3096,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3286,8 +3265,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -3352,15 +3330,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3421,15 +3398,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3666,15 +3642,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -3774,8 +3749,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -4243,15 +4217,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -4301,8 +4274,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -4426,15 +4398,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -4557,15 +4528,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -4969,15 +4939,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -5231,15 +5200,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -5443,15 +5411,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -5563,8 +5530,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -5739,8 +5705,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -5806,15 +5771,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -5921,8 +5885,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -6349,15 +6312,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -6471,15 +6433,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -6713,15 +6674,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -6833,8 +6793,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -7050,15 +7009,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -7221,8 +7179,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -7293,15 +7250,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -7596,8 +7552,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -7714,8 +7669,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -7849,15 +7803,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -7920,8 +7873,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -7978,15 +7931,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -8181,15 +8133,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -8402,8 +8353,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -8503,15 +8453,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -8631,15 +8580,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -8801,8 +8749,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -8969,8 +8916,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -9176,8 +9122,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -9331,8 +9277,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -9397,15 +9342,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -9460,15 +9404,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -9706,15 +9649,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -9764,8 +9706,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -10011,8 +9952,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -10168,6 +10108,44 @@
         "explorer_block_url": "block/",
         "binance_id": "DGB"
     },
+    "DGC": {
+        "coin": "DGC",
+        "type": "UTXO",
+        "name": "Digitalcoin",
+        "coinpaprika_id": "dgc-digitalcoin",
+        "coingecko_id": "digitalcoin",
+        "livecoinwatch_id": "DGC",
+        "explorer_url": "https://chainz.cryptoid.info/dgc/",
+        "explorer_tx_url": "tx.dws?",
+        "explorer_address_url": "address.dws?",
+        "supported": [],
+        "active": false,
+        "is_testnet": false,
+        "currently_enabled": false,
+        "wallet_only": false,
+        "sign_message_prefix": "Digitalcoin Signed Message:\n",
+        "fname": "Digitalcoin",
+        "rpcport": 7998,
+        "pubtype": 30,
+        "p2shtype": 5,
+        "wiftype": 128,
+        "txfee": 10000,
+        "mm2": 1,
+        "required_confirmations": 3,
+        "mature_confirmations": 30,
+        "avg_blocktime": 300,
+        "protocol": {
+            "type": "UTXO"
+        },
+        "derivation_path": "m/44'/18'",
+        "electrum": [
+            {
+                "url": "electrumx.dgc.ewmcx.org:50002",
+                "protocol": "SSL"
+            }
+        ],
+        "explorer_block_url": "block.dws?"
+    },
     "DIA-ERC20": {
         "coin": "DIA-ERC20",
         "type": "ERC-20",
@@ -10277,15 +10255,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -10544,15 +10521,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -10767,15 +10743,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -10838,8 +10813,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -10895,15 +10870,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -11377,15 +11351,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -11484,15 +11457,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -11553,15 +11525,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -11745,15 +11716,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -11814,15 +11784,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -12007,8 +11976,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -12348,15 +12317,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -12466,15 +12434,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -12655,8 +12622,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/",
@@ -12770,15 +12737,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -12880,8 +12846,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -13015,8 +12980,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -13305,8 +13270,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -13462,8 +13427,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -13585,8 +13549,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -14009,15 +13972,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -14187,15 +14149,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -14245,8 +14206,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -14317,15 +14277,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -14518,15 +14477,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -14888,15 +14846,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -15059,15 +15016,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -15176,15 +15132,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -15403,15 +15358,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -15599,15 +15553,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -15730,15 +15683,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -15845,8 +15797,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -16079,8 +16030,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -16201,15 +16151,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -16268,15 +16217,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -16338,15 +16286,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -16639,8 +16586,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -16705,15 +16651,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -16769,15 +16714,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -16827,8 +16771,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -16901,8 +16844,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -17184,8 +17127,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -17258,8 +17200,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -17304,8 +17246,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -17482,15 +17423,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -17593,8 +17533,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -17810,8 +17750,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -17927,15 +17866,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -18108,15 +18046,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -18228,8 +18165,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -18346,8 +18282,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -18633,15 +18568,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -18691,8 +18625,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -18920,15 +18853,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -19046,15 +18978,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -19171,15 +19102,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -19240,15 +19170,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -19298,8 +19227,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -19410,15 +19338,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -19537,15 +19464,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -19654,8 +19580,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -19727,15 +19652,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -20048,15 +19972,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -20235,15 +20158,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -20362,15 +20284,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -20497,15 +20418,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -20603,15 +20523,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -20722,8 +20641,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -20854,15 +20772,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -21320,15 +21237,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -21435,8 +21351,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -21685,8 +21600,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -21792,15 +21707,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -21900,8 +21814,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -21970,15 +21883,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22034,15 +21946,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22166,15 +22077,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22354,15 +22264,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22485,8 +22394,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -22537,15 +22446,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22875,15 +22783,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -22983,8 +22890,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -23050,15 +22956,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -23165,8 +23070,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -23228,8 +23132,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -23363,15 +23266,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -23978,15 +23880,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -24099,15 +24000,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -24221,15 +24121,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -24391,8 +24290,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -24577,15 +24475,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -24635,8 +24532,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -24967,8 +24863,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -25289,15 +25185,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -25358,15 +25253,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -25495,15 +25389,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -25664,8 +25557,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -26123,15 +26015,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -26312,15 +26203,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -26439,15 +26329,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -26497,8 +26386,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -26737,15 +26625,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -26913,8 +26800,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -27223,8 +27109,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -27332,15 +27218,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -27459,15 +27344,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -27533,8 +27417,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -27644,8 +27528,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -27913,8 +27796,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -28144,8 +28026,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -28210,15 +28091,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -28325,8 +28205,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -28443,8 +28322,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -28577,8 +28455,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -28676,15 +28554,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -28844,8 +28721,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -29170,15 +29046,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -30024,8 +29899,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -30875,8 +30749,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -31006,8 +30879,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -31222,15 +31095,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -31531,15 +31403,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -31589,8 +31460,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -31720,15 +31590,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -31790,15 +31659,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -31972,15 +31840,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -32142,8 +32009,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -32209,15 +32075,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -32268,8 +32133,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -32399,8 +32263,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -32509,15 +32373,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -32567,8 +32430,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -32694,15 +32556,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -32881,8 +32742,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -32991,15 +32852,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -33161,8 +33021,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -33227,15 +33086,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -33290,15 +33148,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -33518,15 +33375,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -33576,8 +33432,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -34159,15 +34014,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -34230,8 +34084,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -34389,8 +34243,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -34566,8 +34419,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -34719,15 +34571,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -34889,15 +34740,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -35002,15 +34852,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -35338,15 +35187,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -35396,8 +35244,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -35519,15 +35366,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -35747,8 +35593,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -35814,15 +35659,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -35933,8 +35777,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -36158,8 +36001,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -36344,15 +36186,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -36452,8 +36293,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -36632,15 +36472,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -36703,8 +36542,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -36936,15 +36775,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -37277,8 +37115,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -37338,8 +37175,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -37571,15 +37407,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -37752,15 +37587,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -37823,8 +37657,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -38278,15 +38112,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -38465,8 +38298,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -38628,8 +38461,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -38702,8 +38534,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -38824,15 +38656,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -39117,15 +38948,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -39381,15 +39211,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -39679,15 +39508,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -40009,15 +39837,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -40080,8 +39907,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -40249,8 +40076,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -40437,8 +40263,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -40548,15 +40374,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -40606,8 +40431,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -40733,15 +40557,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -40791,8 +40614,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -40924,8 +40746,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -41144,15 +40966,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -41447,15 +41268,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -41562,8 +41382,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -41634,15 +41453,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -42045,15 +41863,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -42337,8 +42154,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -42409,15 +42225,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -42519,15 +42334,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -42712,15 +42526,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -42896,15 +42709,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -43066,8 +42878,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -43132,15 +42943,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -43418,15 +43228,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -43489,8 +43298,8 @@
                 "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.rpcnode.dev",
-                "ws_url": "wss://public-arb-mainnet.rpcnode.dev"
+                "url": "https://rpc.nodeflare.app/arb/public",
+                "ws_url": "wss://rpc.nodeflare.app/arb/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -43764,8 +43573,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
@@ -43968,15 +43776,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -44086,15 +43893,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -45424,15 +45230,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -45545,15 +45350,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -46187,15 +45991,14 @@
                 "url": "https://bsc-mainnet.public.blastapi.io"
             },
             {
-                "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://bsc-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
                 "url": "https://bsc.api.pocket.network"
+            },
+            {
+                "url": "https://public-bsc-mainnet.fastnode.io"
             },
             {
                 "url": "https://rpc-bsc.blockmachine.io",
@@ -46246,8 +46049,7 @@
                 "ws_url": "wss://poly.api.pocket.network"
             },
             {
-                "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+                "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
             },
             {
                 "url": "https://polygon-bor-rpc.publicnode.com",
