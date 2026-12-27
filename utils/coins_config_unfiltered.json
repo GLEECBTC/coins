@@ -9790,8 +9790,32 @@
         },
         "derivation_path": "m/44'/141'",
         "trezor_coin": "Komodo",
-        "electrum": [],
-        "delisted": true,
+        "electrum": [
+            {
+                "url": "v2.cryptocollider.com:10001",
+                "contact": [
+                    {
+                        "email": "electrumx@cryptocollider.com"
+                    },
+                    {
+                        "discord": "collider#6160"
+                    }
+                ],
+                "protocol": "TCP"
+            },
+            {
+                "url": "v2.cryptocollider.com:5001",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "email": "electrumx@cryptocollider.com"
+                    },
+                    {
+                        "discord": "collider#6160"
+                    }
+                ]
+            }
+        ],
         "explorer_block_url": "block/"
     },
     "CLP-BEP20": {
@@ -14681,9 +14705,6 @@
         "nodes": [
             {
                 "url": "https://etc.etcdesktop.com"
-            },
-            {
-                "url": "https://geth-at.etc-network.info"
             },
             {
                 "url": "https://rpc.classix.dev"
@@ -21428,6 +21449,15 @@
             "homepage": "https://hth.foundation"
         },
         "electrum": [
+            {
+                "url": "electrum-hth2.wattxchange.app:443",
+                "protocol": "WSS",
+                "contact": [
+                    {
+                        "discord": "nucash"
+                    }
+                ]
+            },
             {
                 "url": "electrum.hth.foundation:50001",
                 "contact": [
@@ -52312,6 +52342,10 @@
             },
             {
                 "url": "https://rpc.osmosis.zone"
+            },
+            {
+                "url": "https://rpc.swiftnodes.io/rpc/osmosis",
+                "ws_url": "wss://rpc.swiftnodes.io/ws/osmosis"
             }
         ],
         "explorer_block_url": "block/",

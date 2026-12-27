@@ -1975,7 +1975,8 @@
     "all": {
       "1792993807": "offline",
       "1797011372": "online",
-      "1798342223": "offline"
+      "1798342223": "offline",
+      "1798384625": "online"
     },
     "by_server": {
       "_metadata": {
@@ -2013,12 +2014,14 @@
       "v2.cryptocollider.com:10001": {
         "1792993807": "offline",
         "1797011372": "online",
-        "1798342223": "offline"
+        "1798342223": "offline",
+        "1798384625": "online"
       },
       "v2.cryptocollider.com:5001": {
         "1792993807": "offline",
         "1797011372": "online",
-        "1798342223": "offline"
+        "1798342223": "offline",
+        "1798384625": "online"
       },
       "v2.cryptocollider.com:8443": {
         "1792993807": "offline"
@@ -3183,7 +3186,8 @@
         "1797951556": "online"
       },
       "https://geth-at.etc-network.info": {
-        "1797951556": "online"
+        "1797951556": "online",
+        "1798384625": "offline"
       },
       "https://rpc.classix.dev": {
         "1796702149": "online"
@@ -4163,6 +4167,9 @@
             }
           ]
         }
+      },
+      "electrum-hth2.wattxchange.app:443": {
+        "1798384625": "online"
       },
       "electrum.hth.foundation:50001": {
         "1792993807": "online",
@@ -6438,14 +6445,16 @@
       },
       "https://rpc.swiftnodes.io/rpc/osmosis": {
         "1798030164": "online",
-        "1798342223": "offline"
+        "1798342223": "offline",
+        "1798384625": "online"
       },
       "wss://osmosis-rpc.publicnode.com/websocket": {
         "1792993807": "online"
       },
       "wss://rpc.swiftnodes.io/ws/osmosis": {
         "1798030164": "online",
-        "1798342223": "offline"
+        "1798342223": "offline",
+        "1798384625": "online"
       }
     }
   },
@@ -7561,7 +7570,8 @@
         "1796309109": "offline",
         "1796776151": "online",
         "1797951556": "offline",
-        "1798342223": "online"
+        "1798342223": "online",
+        "1798384625": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -8208,7 +8218,8 @@
         "1796309109": "offline",
         "1796776151": "online",
         "1797951556": "offline",
-        "1798342223": "online"
+        "1798342223": "online",
+        "1798384625": "offline"
       },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
@@ -8247,7 +8258,8 @@
         "1796957790": "offline",
         "1797011372": "online",
         "1797036795": "offline",
-        "1797087058": "online"
+        "1797087058": "online",
+        "1798384625": "offline"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -8873,7 +8885,8 @@
         "1796957790": "offline",
         "1797011372": "online",
         "1797036795": "offline",
-        "1797087058": "online"
+        "1797087058": "online",
+        "1798384625": "offline"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
