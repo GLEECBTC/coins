@@ -20,5 +20,12 @@
     "contact": [
       { "discord": "nucash" }
     ]
+  },
+  {
+    "url": "electrum-hth2.wattxchange.app:443",
+    "protocol": "WSS",
+    "contact": [
+      { "discord": "nucash" }
+    ]
   }
 ]
