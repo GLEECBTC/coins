@@ -294,6 +294,9 @@
         "1792993807": "online",
         "1796473438": "offline",
         "1796490988": "online"
+      },
+      "wss://avalanche.gateway.tenderly.co": {
+        "1798393094": "online"
       }
     }
   },
@@ -3187,7 +3190,8 @@
       },
       "https://geth-at.etc-network.info": {
         "1797951556": "online",
-        "1798384625": "offline"
+        "1798384625": "offline",
+        "1798393094": "online"
       },
       "https://rpc.classix.dev": {
         "1796702149": "online"
@@ -6788,6 +6792,9 @@
       "wss://polygon.gateway.tenderly.co": {
         "1792993807": "online"
       },
+      "wss://rpc-mainnet.matic.quiknode.pro": {
+        "1798393094": "online"
+      },
       "wss://rpc-polygon.blockmachine.io": {
         "1797307036": "online"
       }
@@ -8259,7 +8266,8 @@
         "1797011372": "online",
         "1797036795": "offline",
         "1797087058": "online",
-        "1798384625": "offline"
+        "1798384625": "offline",
+        "1798393094": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -8886,7 +8894,8 @@
         "1797011372": "online",
         "1797036795": "offline",
         "1797087058": "online",
-        "1798384625": "offline"
+        "1798384625": "offline",
+        "1798393094": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"

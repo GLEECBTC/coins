@@ -39,12 +39,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -207,6 +203,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -296,12 +296,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -567,6 +563,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -1048,6 +1048,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -1258,6 +1262,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -1525,6 +1533,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -1879,6 +1891,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -2035,12 +2051,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/",
@@ -2213,6 +2225,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -2592,12 +2608,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -2757,6 +2769,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -2965,12 +2981,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -3134,6 +3146,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -3532,6 +3548,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -3802,12 +3822,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -4660,6 +4676,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -4826,6 +4846,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -4985,6 +5009,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -5031,12 +5059,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -5782,6 +5806,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -6141,6 +6169,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -6487,6 +6519,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -6593,6 +6629,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -7166,6 +7206,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -7310,12 +7354,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -7483,6 +7523,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -7589,6 +7633,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -7809,12 +7857,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -7865,6 +7909,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -8067,12 +8115,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -8237,6 +8281,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -8467,6 +8515,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -10703,12 +10755,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/",
@@ -10923,6 +10971,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -11127,12 +11179,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -11450,6 +11498,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -11561,6 +11613,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -12176,6 +12232,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -13556,6 +13616,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -13602,12 +13666,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -13766,6 +13826,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -14237,6 +14301,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -14392,6 +14460,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -14494,12 +14566,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -14718,6 +14786,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -14820,6 +14892,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -15142,12 +15218,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -15257,6 +15329,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -15635,6 +15711,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -15741,6 +15821,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -16066,6 +16150,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -16607,6 +16695,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -16860,12 +16952,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -16916,6 +17004,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -17832,6 +17924,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -17878,12 +17974,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -18500,6 +18592,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -18657,12 +18753,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -18863,6 +18955,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -19773,6 +19869,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -19932,6 +20032,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -19986,6 +20090,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -20848,12 +20956,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -21015,6 +21119,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -21118,12 +21226,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -21225,6 +21329,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -22128,6 +22236,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -22887,6 +22999,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -23260,6 +23376,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -23893,6 +24013,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -24152,6 +24276,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -24370,6 +24498,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -24528,6 +24660,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -24634,6 +24770,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -24950,6 +25090,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -25921,6 +26065,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -26756,6 +26904,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -27413,6 +27565,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -27630,12 +27786,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -27797,6 +27949,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -27901,6 +28057,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -28053,12 +28213,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -28159,6 +28315,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -28472,12 +28632,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -28637,6 +28793,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -28952,6 +29112,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -28998,12 +29162,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -29700,6 +29860,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -29859,6 +30023,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -30225,12 +30393,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -30381,6 +30545,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -30591,12 +30759,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -30647,6 +30811,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -30812,6 +30980,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -30906,12 +31078,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -31018,6 +31186,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -31064,12 +31236,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -31228,6 +31396,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -31533,12 +31705,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -31917,6 +32085,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -31969,6 +32141,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -32522,12 +32698,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -33051,6 +33223,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -33153,12 +33329,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -34513,6 +34685,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -34717,12 +34893,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -34824,6 +34996,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -34988,6 +35164,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -35034,12 +35214,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -35678,6 +35854,10 @@
                 "ws_url": "wss://polygon.gateway.tenderly.co"
             },
             {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
+            },
+            {
                 "url": "https://rpc-polygon.blockmachine.io",
                 "ws_url": "wss://rpc-polygon.blockmachine.io"
             }
@@ -36218,12 +36398,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -36383,6 +36559,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -36756,12 +36936,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -36977,6 +37153,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -37392,12 +37572,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -37609,6 +37785,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
@@ -37901,12 +38081,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -39579,12 +39755,8 @@
                 "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
             },
             {
-                "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public",
-                "ws_url": "wss://avalanche-rpc.blockreq.com/v1/rpc/public"
-            },
-            {
-                "url": "https://avalanche.drpc.org",
-                "ws_url": "wss://avalanche.drpc.org"
+                "url": "https://avalanche.gateway.tenderly.co",
+                "ws_url": "wss://avalanche.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -39688,6 +39860,10 @@
             {
                 "url": "https://polygon.gateway.tenderly.co",
                 "ws_url": "wss://polygon.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc-mainnet.matic.quiknode.pro",
+                "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
             },
             {
                 "url": "https://rpc-polygon.blockmachine.io",
