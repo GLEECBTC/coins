@@ -17197,5 +17197,32 @@
       }
     },
     "derivation_path": "m/44'/501'"
+  },
+  {
+    "coin": "BXL",
+    "name": "bdlxs",
+    "fname": "BDLXS",
+    "rpcport": 39736,
+    "pubtype": 53,
+    "p2shtype": 73,
+    "wiftype": 181,
+    "segwit": true,
+    "bech32_hrp": "bxl",
+    "address_format": {
+      "format": "segwit"
+    },
+    "txfee": 2000,
+    "mm2": 1,
+    "required_confirmations": 30,
+    "mature_confirmations": 100,
+    "avg_blocktime": 60,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/84'/4347980'",
+    "links": {
+      "github": "https://github.com/bdlxs/bdlxs",
+      "homepage": "https://bdl-pool.com"
+    }
   }
 ]

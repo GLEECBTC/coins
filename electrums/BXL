@@ -1,0 +1,12 @@
+[
+  {
+    "url": "electrum.bdl-pool.com:443",
+    "protocol": "WSS",
+    "contact": [{ "discord": "bdlxs" }]
+  },
+  {
+    "url": "electrum2.bdl-pool.com:443",
+    "protocol": "WSS",
+    "contact": [{ "discord": "bdlxs" }]
+  }
+]
