@@ -17,7 +17,8 @@
       "url": "https://rpc.ankr.com/flare"
     },
     {
-      "url": "https://rpc.au.cc/flare"
+      "url": "https://flare.gateway.tenderly.co",
+      "ws_url": "wss://flare.gateway.tenderly.co"
     }
   ]
 }

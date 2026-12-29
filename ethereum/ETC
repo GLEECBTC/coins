@@ -15,7 +15,7 @@
       "url": "https://etc.etcdesktop.com"
     },
     {
-      "url": "https://rpc.swiftnodes.io/rpc/etc"
+      "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61"
     }
   ]
 }

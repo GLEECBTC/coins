@@ -10,7 +10,7 @@
             "url": "https://public-bsc-mainnet.fastnode.io"
         },
         {
-            "url": "https://bsc-mainnet.public.blastapi.io"
+            "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
         },
         {
             "url": "https://bsc-rpc.publicnode.com",
@@ -21,10 +21,8 @@
             "ws_url": "wss://bnb.electrum1.cipig.net:38655"
         },
         {
-            "url": "https://bsc.api.pocket.network"
-        },
-        {
-            "url": "https://bsc-dataseed.bnbchain.org"
+            "url": "https://rpc.nodeflare.app/bnb/public",
+            "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
         }
     ]
 }
