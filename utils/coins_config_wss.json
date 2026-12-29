@@ -96,6 +96,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -453,6 +457,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -668,6 +676,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -724,6 +736,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -780,6 +796,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -942,6 +962,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1211,6 +1235,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1429,6 +1457,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1693,6 +1725,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1837,6 +1873,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2109,6 +2149,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2405,6 +2449,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2513,6 +2561,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2659,6 +2711,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2826,6 +2882,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2882,6 +2942,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3095,6 +3159,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3495,6 +3563,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3659,6 +3731,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3777,6 +3853,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4160,6 +4240,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4409,6 +4493,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4564,6 +4652,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4784,12 +4876,8 @@
                 "ws_url": "wss://gnosis-rpc.publicnode.com"
             },
             {
-                "url": "https://gnosis.api.pocket.network",
-                "ws_url": "wss://gnosis.api.pocket.network"
-            },
-            {
-                "url": "https://gnosis.drpc.org",
-                "ws_url": "wss://gnosis.drpc.org"
+                "url": "https://gnosis.gateway.tenderly.co",
+                "ws_url": "wss://gnosis.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -4902,6 +4990,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5356,6 +5448,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5465,6 +5561,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5694,6 +5794,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6012,6 +6116,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6230,6 +6338,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6752,6 +6864,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6859,6 +6975,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7049,6 +7169,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7309,6 +7433,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7411,6 +7539,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7966,6 +8098,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8016,6 +8152,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8230,6 +8370,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8807,6 +8951,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9061,6 +9209,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9171,15 +9323,6 @@
         },
         "electrum": [
             {
-                "url": "delecx.twinkykms.com:3341",
-                "protocol": "WSS",
-                "contact": [
-                    {
-                        "discord": "405102339612082177"
-                    }
-                ]
-            },
-            {
                 "url": "elecx1.dingocoin.com:3341",
                 "protocol": "WSS",
                 "contact": [
@@ -9263,6 +9406,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9369,6 +9516,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9781,6 +9932,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9875,6 +10030,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9931,6 +10090,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10110,6 +10273,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10166,6 +10333,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10427,12 +10598,12 @@
                 "ws_url": "wss://mantle-rpc.publicnode.com"
             },
             {
-                "url": "https://mantle.drpc.org",
-                "ws_url": "wss://mantle.drpc.org"
-            },
-            {
                 "url": "https://rpc-mantle.blockmachine.io",
                 "ws_url": "wss://rpc-mantle.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.mantle.quicknode.com",
+                "ws_url": "wss://rpc.mantle.quicknode.com"
             }
         ],
         "explorer_block_url": "block/"
@@ -10604,6 +10775,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10654,6 +10829,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10917,6 +11096,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11436,12 +11619,8 @@
                 "ws_url": "wss://gnosis-rpc.publicnode.com"
             },
             {
-                "url": "https://gnosis.api.pocket.network",
-                "ws_url": "wss://gnosis.api.pocket.network"
-            },
-            {
-                "url": "https://gnosis.drpc.org",
-                "ws_url": "wss://gnosis.drpc.org"
+                "url": "https://gnosis.gateway.tenderly.co",
+                "ws_url": "wss://gnosis.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -12022,6 +12201,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12181,6 +12364,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12295,6 +12482,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12480,6 +12671,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12837,6 +13032,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12995,6 +13194,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13052,6 +13255,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13096,6 +13303,10 @@
             {
                 "url": "https://flare-api.flare.network/ext/C/rpc",
                 "ws_url": "wss://flare-api.flare.network/ext/C/ws"
+            },
+            {
+                "url": "https://flare.gateway.tenderly.co",
+                "ws_url": "wss://flare.gateway.tenderly.co"
             },
             {
                 "url": "https://stylish-light-theorem.flare-mainnet.quiknode.pro/ext/bc/C/rpc",
@@ -13211,6 +13422,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13394,6 +13609,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13509,6 +13728,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13878,12 +14101,8 @@
                 "ws_url": "wss://gnosis-rpc.publicnode.com"
             },
             {
-                "url": "https://gnosis.api.pocket.network",
-                "ws_url": "wss://gnosis.api.pocket.network"
-            },
-            {
-                "url": "https://gnosis.drpc.org",
-                "ws_url": "wss://gnosis.drpc.org"
+                "url": "https://gnosis.gateway.tenderly.co",
+                "ws_url": "wss://gnosis.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -13939,6 +14158,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13993,6 +14216,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14050,6 +14277,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14356,6 +14587,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14407,6 +14642,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14724,12 +14963,8 @@
                 "ws_url": "wss://gnosis-rpc.publicnode.com"
             },
             {
-                "url": "https://gnosis.api.pocket.network",
-                "ws_url": "wss://gnosis.api.pocket.network"
-            },
-            {
-                "url": "https://gnosis.drpc.org",
-                "ws_url": "wss://gnosis.drpc.org"
+                "url": "https://gnosis.gateway.tenderly.co",
+                "ws_url": "wss://gnosis.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -15058,6 +15293,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15437,6 +15676,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15599,6 +15842,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -15988,12 +16235,8 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.drpc.org",
-                "ws_url": "wss://hyperliquid.drpc.org"
-            },
-            {
-                "url": "https://rpc.swiftnodes.io/rpc/hyperliquid",
-                "ws_url": "wss://rpc.swiftnodes.io/ws/hyperliquid"
+                "url": "https://rpc.nodeflare.app/hl/public",
+                "ws_url": "wss://rpc.nodeflare.app/hl/ws/public"
             }
         ],
         "explorer_block_url": "block/",
@@ -16099,6 +16342,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16367,6 +16614,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16477,6 +16728,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16586,6 +16841,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16642,6 +16901,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16796,6 +17059,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16907,6 +17174,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17068,6 +17339,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17376,6 +17651,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17487,6 +17766,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17598,6 +17881,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17720,6 +18007,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17813,6 +18104,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18032,6 +18327,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18485,6 +18784,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18904,6 +19207,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19016,6 +19323,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19067,6 +19378,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19183,6 +19498,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19352,6 +19671,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19510,6 +19833,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19816,6 +20143,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19925,6 +20256,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20213,6 +20548,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20806,6 +21145,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20911,6 +21254,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21007,6 +21354,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21278,6 +21629,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21383,12 +21738,12 @@
                 "ws_url": "wss://mantle-rpc.publicnode.com"
             },
             {
-                "url": "https://mantle.drpc.org",
-                "ws_url": "wss://mantle.drpc.org"
-            },
-            {
                 "url": "https://rpc-mantle.blockmachine.io",
                 "ws_url": "wss://rpc-mantle.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.mantle.quicknode.com",
+                "ws_url": "wss://rpc.mantle.quicknode.com"
             }
         ],
         "explorer_block_url": "block/"
@@ -21438,6 +21793,10 @@
             {
                 "url": "https://monad-rpc.huginn.tech",
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
+            },
+            {
+                "url": "https://monad.gateway.tenderly.co",
+                "ws_url": "wss://monad.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/",
@@ -21945,6 +22304,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22001,6 +22364,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22125,6 +22492,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22667,6 +23038,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22835,6 +23210,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22946,6 +23325,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23216,6 +23599,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23731,6 +24118,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23842,6 +24233,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24553,6 +24948,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24982,6 +25381,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25391,6 +25794,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27219,6 +27626,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27512,6 +27923,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27627,6 +28042,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27684,6 +28103,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27837,6 +28260,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28005,6 +28432,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28264,6 +28695,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28430,6 +28865,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28683,6 +29122,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28850,6 +29293,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28900,6 +29347,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29059,6 +29510,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29508,6 +29963,10 @@
                 "ws_url": "wss://bittensor.web3cdn.rest"
             },
             {
+                "url": "https://lite.chain.opentensor.ai",
+                "ws_url": "wss://lite.chain.opentensor.ai"
+            },
+            {
                 "url": "https://rpc.blockmachine.io",
                 "ws_url": "wss://rpc.blockmachine.io"
             }
@@ -29653,6 +30112,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30087,6 +30550,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30241,6 +30708,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30341,6 +30812,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30494,6 +30969,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30656,6 +31135,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30869,6 +31352,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31345,6 +31832,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31560,6 +32051,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31820,6 +32315,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31865,12 +32364,8 @@
                 "ws_url": "wss://gnosis-rpc.publicnode.com"
             },
             {
-                "url": "https://gnosis.api.pocket.network",
-                "ws_url": "wss://gnosis.api.pocket.network"
-            },
-            {
-                "url": "https://gnosis.drpc.org",
-                "ws_url": "wss://gnosis.drpc.org"
+                "url": "https://gnosis.gateway.tenderly.co",
+                "ws_url": "wss://gnosis.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -31919,12 +32414,12 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.drpc.org",
-                "ws_url": "wss://hyperliquid.drpc.org"
+                "url": "https://hyperliquid.web3cdn.rest",
+                "ws_url": "wss://hyperliquid.web3cdn.rest"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/hyperliquid",
-                "ws_url": "wss://rpc.swiftnodes.io/ws/hyperliquid"
+                "url": "https://rpc.nodeflare.app/hl/public",
+                "ws_url": "wss://rpc.nodeflare.app/hl/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -31969,12 +32464,12 @@
                 "ws_url": "wss://mantle-rpc.publicnode.com"
             },
             {
-                "url": "https://mantle.drpc.org",
-                "ws_url": "wss://mantle.drpc.org"
-            },
-            {
                 "url": "https://rpc-mantle.blockmachine.io",
                 "ws_url": "wss://rpc-mantle.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.mantle.quicknode.com",
+                "ws_url": "wss://rpc.mantle.quicknode.com"
             }
         ],
         "explorer_block_url": "block/"
@@ -32027,6 +32522,10 @@
             {
                 "url": "https://monad-rpc.huginn.tech",
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
+            },
+            {
+                "url": "https://monad.gateway.tenderly.co",
+                "ws_url": "wss://monad.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -32197,6 +32696,10 @@
                 "ws_url": "wss://bittensor.web3cdn.rest"
             },
             {
+                "url": "https://lite.chain.opentensor.ai",
+                "ws_url": "wss://lite.chain.opentensor.ai"
+            },
+            {
                 "url": "https://rpc.blockmachine.io",
                 "ws_url": "wss://rpc.blockmachine.io"
             }
@@ -32241,10 +32744,6 @@
             {
                 "url": "https://rpc.plugin.global/xdcmainnet",
                 "ws_url": "wss://rpc.plugin.global/ws/xdcmainnet"
-            },
-            {
-                "url": "https://xdc.drpc.org",
-                "ws_url": "wss://xdc.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -32289,8 +32788,12 @@
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/plasma",
-                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
+                "url": "https://plasma.gateway.tenderly.co",
+                "ws_url": "wss://plasma.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc.plasma.to",
+                "ws_url": "wss://rpc.plasma.to"
             }
         ],
         "explorer_block_url": "block/"
@@ -32341,6 +32844,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32503,6 +33010,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32598,12 +33109,12 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.drpc.org",
-                "ws_url": "wss://hyperliquid.drpc.org"
+                "url": "https://hyperliquid.web3cdn.rest",
+                "ws_url": "wss://hyperliquid.web3cdn.rest"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/hyperliquid",
-                "ws_url": "wss://rpc.swiftnodes.io/ws/hyperliquid"
+                "url": "https://rpc.nodeflare.app/hl/public",
+                "ws_url": "wss://rpc.nodeflare.app/hl/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -32744,8 +33255,12 @@
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/plasma",
-                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
+                "url": "https://plasma.gateway.tenderly.co",
+                "ws_url": "wss://plasma.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc.plasma.to",
+                "ws_url": "wss://rpc.plasma.to"
             }
         ],
         "explorer_block_url": "block/"
@@ -32790,12 +33305,12 @@
                 "ws_url": "wss://mantle-rpc.publicnode.com"
             },
             {
-                "url": "https://mantle.drpc.org",
-                "ws_url": "wss://mantle.drpc.org"
-            },
-            {
                 "url": "https://rpc-mantle.blockmachine.io",
                 "ws_url": "wss://rpc-mantle.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.mantle.quicknode.com",
+                "ws_url": "wss://rpc.mantle.quicknode.com"
             }
         ],
         "explorer_block_url": "block/"
@@ -32848,6 +33363,10 @@
             {
                 "url": "https://monad-rpc.huginn.tech",
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
+            },
+            {
+                "url": "https://monad.gateway.tenderly.co",
+                "ws_url": "wss://monad.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -32955,6 +33474,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33165,6 +33688,10 @@
             {
                 "url": "https://monad-rpc.huginn.tech",
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
+            },
+            {
+                "url": "https://monad.gateway.tenderly.co",
+                "ws_url": "wss://monad.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -33386,6 +33913,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33488,6 +34019,10 @@
                 "ws_url": "wss://flare-api.flare.network/ext/C/ws"
             },
             {
+                "url": "https://flare.gateway.tenderly.co",
+                "ws_url": "wss://flare.gateway.tenderly.co"
+            },
+            {
                 "url": "https://stylish-light-theorem.flare-mainnet.quiknode.pro/ext/bc/C/rpc",
                 "ws_url": "wss://stylish-light-theorem.flare-mainnet.quiknode.pro/ext/bc/C/ws"
             }
@@ -33534,12 +34069,12 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.drpc.org",
-                "ws_url": "wss://hyperliquid.drpc.org"
+                "url": "https://hyperliquid.web3cdn.rest",
+                "ws_url": "wss://hyperliquid.web3cdn.rest"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/hyperliquid",
-                "ws_url": "wss://rpc.swiftnodes.io/ws/hyperliquid"
+                "url": "https://rpc.nodeflare.app/hl/public",
+                "ws_url": "wss://rpc.nodeflare.app/hl/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -33584,8 +34119,12 @@
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/plasma",
-                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
+                "url": "https://plasma.gateway.tenderly.co",
+                "ws_url": "wss://plasma.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc.plasma.to",
+                "ws_url": "wss://rpc.plasma.to"
             }
         ],
         "explorer_block_url": "block/"
@@ -33639,6 +34178,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33890,6 +34433,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34160,6 +34707,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34471,6 +35022,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -34633,6 +35188,10 @@
             {
                 "url": "https://monad-rpc.huginn.tech",
                 "ws_url": "wss://wss.monad-rpc.huginn.tech"
+            },
+            {
+                "url": "https://monad.gateway.tenderly.co",
+                "ws_url": "wss://monad.gateway.tenderly.co"
             }
         ],
         "explorer_block_url": "block/"
@@ -34945,6 +35504,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35111,6 +35674,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35310,8 +35877,12 @@
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/plasma",
-                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
+                "url": "https://plasma.gateway.tenderly.co",
+                "ws_url": "wss://plasma.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc.plasma.to",
+                "ws_url": "wss://rpc.plasma.to"
             }
         ],
         "explorer_block_url": "block/"
@@ -35466,6 +36037,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35512,12 +36087,8 @@
                 "ws_url": "wss://gnosis-rpc.publicnode.com"
             },
             {
-                "url": "https://gnosis.api.pocket.network",
-                "ws_url": "wss://gnosis.api.pocket.network"
-            },
-            {
-                "url": "https://gnosis.drpc.org",
-                "ws_url": "wss://gnosis.drpc.org"
+                "url": "https://gnosis.gateway.tenderly.co",
+                "ws_url": "wss://gnosis.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -35565,10 +36136,6 @@
             {
                 "url": "https://rpc.plugin.global/xdcmainnet",
                 "ws_url": "wss://rpc.plugin.global/ws/xdcmainnet"
-            },
-            {
-                "url": "https://xdc.drpc.org",
-                "ws_url": "wss://xdc.drpc.org"
             }
         ],
         "explorer_block_url": "block/"
@@ -35747,6 +36314,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -35915,6 +36486,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36146,8 +36721,12 @@
                 "ws_url": "wss://plasma.api.onfinality.io/public-ws"
             },
             {
-                "url": "https://rpc.swiftnodes.io/rpc/plasma",
-                "ws_url": "wss://rpc.swiftnodes.io/ws/plasma"
+                "url": "https://plasma.gateway.tenderly.co",
+                "ws_url": "wss://plasma.gateway.tenderly.co"
+            },
+            {
+                "url": "https://rpc.plasma.to",
+                "ws_url": "wss://rpc.plasma.to"
             }
         ],
         "explorer_block_url": "block/",
@@ -36299,6 +36878,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36622,6 +37205,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36719,6 +37306,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36891,6 +37482,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37043,6 +37638,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37210,6 +37809,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37477,6 +38080,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37725,12 +38332,8 @@
                 "ws_url": "wss://gnosis-rpc.publicnode.com"
             },
             {
-                "url": "https://gnosis.api.pocket.network",
-                "ws_url": "wss://gnosis.api.pocket.network"
-            },
-            {
-                "url": "https://gnosis.drpc.org",
-                "ws_url": "wss://gnosis.drpc.org"
+                "url": "https://gnosis.gateway.tenderly.co",
+                "ws_url": "wss://gnosis.gateway.tenderly.co"
             },
             {
                 "url": "https://rpc.gnosischain.com",
@@ -37980,6 +38583,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38036,6 +38643,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39283,6 +39894,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39388,6 +40003,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39808,6 +40427,10 @@
             {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/bnb/public",
+                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
