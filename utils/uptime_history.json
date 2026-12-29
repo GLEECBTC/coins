@@ -968,7 +968,11 @@
     "all": {},
     "by_server": {
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56": {
-        "1798539864": "online"
+        "1798539864": "online",
+        "1798544616": "offline"
+      },
+      "https://api.willow.tech/v1/rpc/56/public": {
+        "1798544616": "online"
       },
       "https://bnb-mainnet.g.alchemy.com/public": {
         "1797307036": "online"
@@ -993,6 +997,9 @@
       "https://bsc-mainnet.public.blastapi.io": {
         "1797951556": "offline",
         "1798030164": "online"
+      },
+      "https://bsc-rpc.blockreq.com": {
+        "1798544616": "online"
       },
       "https://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307036": "online"
@@ -1028,6 +1035,9 @@
         "1796911021": "online",
         "1797033845": "offline",
         "1797036795": "online"
+      },
+      "wss://bsc-rpc.blockreq.com": {
+        "1798544616": "online"
       },
       "wss://bsc-rpc.blockreq.com/v1/rpc/public": {
         "1797307036": "online"
@@ -3215,7 +3225,8 @@
         "1797239628": "online"
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61": {
-        "1798539864": "online"
+        "1798539864": "online",
+        "1798544616": "offline"
       },
       "https://etc.etcdesktop.com": {
         "1792993807": "online",
@@ -5843,7 +5854,8 @@
     "all": {},
     "by_server": {
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143": {
-        "1798539864": "online"
+        "1798539864": "online",
+        "1798544616": "offline"
       },
       "https://gm.monad.at.htw.tech": {
         "1793026562": "online"
@@ -8315,7 +8327,8 @@
         "1792993807": "online"
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
-        "1798539864": "offline"
+        "1798539864": "offline",
+        "1798544616": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1792993807": "online"
@@ -8961,7 +8974,8 @@
         "1792993807": "online"
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
-        "1798539864": "offline"
+        "1798539864": "offline",
+        "1798544616": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1792993807": "online"

@@ -98,23 +98,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -548,23 +548,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -837,23 +837,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -903,23 +903,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -969,23 +969,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1153,23 +1153,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1450,23 +1450,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -1693,23 +1693,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2021,23 +2021,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2175,23 +2175,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2574,23 +2574,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -2970,23 +2970,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3091,23 +3091,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3265,23 +3265,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3498,23 +3498,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3564,23 +3564,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -3802,23 +3802,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4526,23 +4526,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4706,23 +4706,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -4870,23 +4870,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5413,23 +5413,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5771,26 +5771,23 @@
         "fallback_swap_contract": "0xeDc5b89Fe1f0382F9E4316069971D90a0951DB31",
         "nodes": [
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
+                "url": "https://api.willow.tech/v1/rpc/56/public"
             },
             {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
             },
             {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
+            },
+            {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6022,23 +6019,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -6384,23 +6381,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7116,23 +7113,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7257,23 +7254,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -7674,23 +7671,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8074,23 +8071,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8317,23 +8314,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -8964,23 +8961,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9090,23 +9087,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9410,23 +9407,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9796,23 +9793,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -9917,23 +9914,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10763,23 +10760,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -10823,23 +10820,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11144,23 +11141,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -11910,23 +11907,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12273,23 +12270,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12604,23 +12601,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -12729,23 +12726,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13466,23 +13463,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13574,23 +13571,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13640,23 +13637,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13924,23 +13921,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -13990,23 +13987,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14524,23 +14521,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14582,9 +14579,6 @@
         "swap_contract_address": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
-            {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61"
-            },
             {
                 "url": "https://etc.etcdesktop.com"
             },
@@ -14639,23 +14633,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -14942,23 +14936,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16266,23 +16260,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16441,23 +16435,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16568,23 +16562,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -16838,23 +16832,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17367,23 +17361,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17571,23 +17565,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17689,23 +17683,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -17919,23 +17913,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18208,23 +18202,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18336,23 +18330,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18841,23 +18835,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18905,23 +18899,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -18972,23 +18966,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19429,23 +19423,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -19490,23 +19484,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20234,23 +20228,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20749,23 +20743,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -20927,23 +20921,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21507,23 +21501,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21851,23 +21845,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -21974,23 +21968,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22096,23 +22090,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22162,23 +22156,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22329,23 +22323,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22453,23 +22447,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -22676,23 +22670,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23122,23 +23116,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23342,23 +23336,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23466,23 +23460,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23695,23 +23689,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -23798,23 +23792,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24042,23 +24036,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -24785,23 +24779,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25253,23 +25247,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25428,23 +25422,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25489,23 +25483,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25618,23 +25612,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25803,23 +25797,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -25983,23 +25977,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26432,23 +26426,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26604,23 +26598,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -26914,23 +26908,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27736,23 +27730,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27854,23 +27848,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -27969,23 +27963,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28318,23 +28312,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -28497,9 +28491,6 @@
         "swap_contract_address": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "nodes": [
-            {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143"
-            },
             {
                 "url": "https://infra.originstake.com/monad/evm"
             },
@@ -29065,23 +29056,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29131,23 +29122,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -29337,23 +29328,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30128,23 +30119,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30371,23 +30362,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30495,23 +30486,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -30790,23 +30781,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31473,23 +31464,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -31597,23 +31588,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32520,23 +32511,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -32992,23 +32983,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -33623,23 +33614,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36169,23 +36160,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36599,23 +36590,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36785,23 +36776,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -36852,23 +36843,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37027,23 +37018,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37261,23 +37252,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37554,23 +37545,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -37736,23 +37727,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38029,23 +38020,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38262,23 +38253,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38322,23 +38313,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -38547,23 +38538,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39294,23 +39285,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -39865,23 +39856,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40093,23 +40084,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40207,23 +40198,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40539,23 +40530,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -40717,23 +40708,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41005,23 +40996,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41532,23 +41523,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -41829,23 +41820,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42129,23 +42120,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42652,6 +42643,9 @@
                 "url": "https://50.rpc.thirdweb.com"
             },
             {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
+            },
+            {
                 "url": "https://rpc.ankr.com/xdc"
             },
             {
@@ -42759,23 +42753,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -42937,23 +42931,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -43461,23 +43455,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44004,23 +43998,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44296,23 +44290,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -44707,23 +44701,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45091,23 +45085,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -45561,23 +45555,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46094,23 +46088,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46276,23 +46270,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46684,23 +46678,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -46801,6 +46795,9 @@
         "nodes": [
             {
                 "url": "https://50.rpc.thirdweb.com"
+            },
+            {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
             },
             {
                 "url": "https://rpc.ankr.com/xdc"
@@ -47048,23 +47045,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -47232,23 +47229,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -47771,23 +47768,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48131,23 +48128,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48254,23 +48251,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48512,23 +48509,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48692,23 +48689,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -48925,23 +48922,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -49268,23 +49265,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -49912,23 +49909,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -50040,23 +50037,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -51451,23 +51448,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -51569,23 +51566,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -52371,23 +52368,23 @@
                 "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
             },
             {
+                "url": "https://api.willow.tech/v1/rpc/56/public"
+            },
+            {
                 "url": "https://bnb.electrum1.cipig.net:18655",
                 "ws_url": "wss://bnb.electrum1.cipig.net:38655"
+            },
+            {
+                "url": "https://bsc-rpc.blockreq.com",
+                "ws_url": "wss://bsc-rpc.blockreq.com"
             },
             {
                 "url": "https://bsc-rpc.publicnode.com",
                 "ws_url": "wss://bsc-rpc.publicnode.com"
             },
             {
-                "url": "https://public-bsc-mainnet.fastnode.io"
-            },
-            {
                 "url": "https://rpc-bsc.blockmachine.io",
                 "ws_url": "wss://rpc-bsc.blockmachine.io"
-            },
-            {
-                "url": "https://rpc.nodeflare.app/bnb/public",
-                "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
             }
         ],
         "token_address_url": "tokentxns?a=",
