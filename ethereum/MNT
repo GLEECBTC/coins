@@ -17,8 +17,8 @@
       "ws_url": "wss://mantle-rpc.publicnode.com"
     },
     {
-      "url": "https://mantle.drpc.org",
-      "ws_url": "wss://mantle.drpc.org"
+      "url": "https://rpc.mantle.quicknode.com",
+      "ws_url": "wss://rpc.mantle.quicknode.com"
     }
   ]
 }

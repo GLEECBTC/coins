@@ -7,14 +7,15 @@
       "ws_url": "wss://monad-mainnet-rpc.natsai.xyz"
     },
     {
-      "url": "https://monad-mainnet-rpc.spidernode.net"
+      "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143"
     },
     {
       "url": "https://monad-rpc.huginn.tech",
       "ws_url": "wss://wss.monad-rpc.huginn.tech"
     },
     {
-      "url": "https://rpc.ankr.com/monad_mainnet"
+      "url": "https://monad.gateway.tenderly.co",
+      "ws_url": "wss://monad.gateway.tenderly.co"
     },
     {
       "url": "https://infra.originstake.com/monad/evm"
