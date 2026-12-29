@@ -7,9 +7,6 @@
             "ws_url": "wss://rpc-bsc.blockmachine.io"
         },
         {
-            "url": "https://api.willow.tech/v1/rpc/56/public"
-        },
-        {
             "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
         },
         {
