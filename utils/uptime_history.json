@@ -9290,7 +9290,8 @@
         "1793203949": "online"
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745": {
-        "1798539864": "offline"
+        "1798539864": "offline",
+        "1798548000": "online"
       },
       "https://plasma.api.onfinality.io/public": {
         "1792993807": "online",
