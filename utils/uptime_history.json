@@ -9291,7 +9291,8 @@
       },
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745": {
         "1798539864": "offline",
-        "1798548000": "online"
+        "1798548000": "online",
+        "1798549713": "offline"
       },
       "https://plasma.api.onfinality.io/public": {
         "1792993807": "online",
