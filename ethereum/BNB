@@ -7,7 +7,10 @@
             "ws_url": "wss://rpc-bsc.blockmachine.io"
         },
         {
-            "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
+            "url": "https://bsc.api.pocket.network"
+        },
+        {
+            "url": "https://bsc-dataseed.bnbchain.org"
         },
         {
             "url": "https://bsc-rpc.publicnode.com",
