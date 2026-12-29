@@ -7,7 +7,7 @@
             "ws_url": "wss://rpc-bsc.blockmachine.io"
         },
         {
-            "url": "https://public-bsc-mainnet.fastnode.io"
+            "url": "https://api.willow.tech/v1/rpc/56/public"
         },
         {
             "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56"
@@ -21,8 +21,8 @@
             "ws_url": "wss://bnb.electrum1.cipig.net:38655"
         },
         {
-            "url": "https://rpc.nodeflare.app/bnb/public",
-            "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
+            "url": "https://bsc-rpc.blockreq.com",
+            "ws_url": "wss://bsc-rpc.blockreq.com"
         }
     ]
 }
