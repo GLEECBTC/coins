@@ -967,6 +967,9 @@
   "BNB": {
     "all": {},
     "by_server": {
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=56": {
+        "1798539864": "online"
+      },
       "https://bnb-mainnet.g.alchemy.com/public": {
         "1797307036": "online"
       },
@@ -1018,6 +1021,9 @@
       "https://rpc-bsc.blockmachine.io": {
         "1797239628": "online"
       },
+      "https://rpc.nodeflare.app/bnb/public": {
+        "1798539864": "online"
+      },
       "wss://bnb.electrum1.cipig.net:38655": {
         "1796911021": "online",
         "1797033845": "offline",
@@ -1037,6 +1043,9 @@
       },
       "wss://rpc-bsc.blockmachine.io": {
         "1797239628": "online"
+      },
+      "wss://rpc.nodeflare.app/bnb/ws/public": {
+        "1798539864": "online"
       }
     }
   },
@@ -2653,6 +2662,27 @@
     },
     "by_server": {
       "_metadata": {
+        "delecx.twinkykms.com:3339": {
+          "contact": [
+            {
+              "discord": "405102339612082177"
+            }
+          ]
+        },
+        "delecx.twinkykms.com:3341": {
+          "contact": [
+            {
+              "discord": "405102339612082177"
+            }
+          ]
+        },
+        "delecx.twinkykms.com:3342": {
+          "contact": [
+            {
+              "discord": "405102339612082177"
+            }
+          ]
+        },
         "elecx.kmsoftware.org:3339": {
           "contact": [
             {
@@ -2760,13 +2790,16 @@
         }
       },
       "delecx.twinkykms.com:3339": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798539864": "offline"
       },
       "delecx.twinkykms.com:3341": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798539864": "offline"
       },
       "delecx.twinkykms.com:3342": {
-        "1792993807": "online"
+        "1792993807": "online",
+        "1798539864": "offline"
       },
       "elecx.kmsoftware.org:3339": {
         "1792993807": "offline"
@@ -3180,6 +3213,9 @@
       },
       "https://api.blockvectra.com/v1/ethereum_classic_mainnet/public": {
         "1797239628": "online"
+      },
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61": {
+        "1798539864": "online"
       },
       "https://etc.etcdesktop.com": {
         "1792993807": "online",
@@ -3797,6 +3833,9 @@
       "https://flare-api.flare.network/ext/C/rpc": {
         "1792993807": "online"
       },
+      "https://flare.gateway.tenderly.co": {
+        "1798539864": "online"
+      },
       "https://flare.rpc.thirdweb.com": {
         "1792993807": "online"
       },
@@ -3813,6 +3852,9 @@
       },
       "wss://flare-api.flare.network/ext/C/ws": {
         "1792993807": "online"
+      },
+      "wss://flare.gateway.tenderly.co": {
+        "1798539864": "online"
       },
       "wss://stylish-light-theorem.flare-mainnet.quiknode.pro/ext/bc/C/ws": {
         "1792993807": "online"
@@ -4238,6 +4280,9 @@
         "1796003794": "offline",
         "1796028985": "online"
       },
+      "https://hyperliquid.web3cdn.rest": {
+        "1798539864": "offline"
+      },
       "https://rpc.hyperlend.finance": {
         "1796957790": "online"
       },
@@ -4247,6 +4292,9 @@
       "https://rpc.hypurrscan.io": {
         "1792993807": "online"
       },
+      "https://rpc.nodeflare.app/hl/public": {
+        "1798539864": "online"
+      },
       "https://rpc.swiftnodes.io/rpc/hyperliquid": {
         "1798030164": "online"
       },
@@ -4255,6 +4303,12 @@
       },
       "wss://hyperliquid.drpc.org": {
         "1792993807": "online"
+      },
+      "wss://hyperliquid.web3cdn.rest": {
+        "1798539864": "offline"
+      },
+      "wss://rpc.nodeflare.app/hl/ws/public": {
+        "1798539864": "online"
       },
       "wss://rpc.swiftnodes.io/ws/hyperliquid": {
         "1798030164": "online"
@@ -5765,6 +5819,9 @@
       "https://rpc-mantle.blockmachine.io": {
         "1792993807": "online"
       },
+      "https://rpc.mantle.quicknode.com": {
+        "1798539864": "online"
+      },
       "https://rpc.mantle.xyz": {
         "1792993807": "online"
       },
@@ -5776,12 +5833,18 @@
       },
       "wss://rpc-mantle.blockmachine.io": {
         "1797239628": "online"
+      },
+      "wss://rpc.mantle.quicknode.com": {
+        "1798539864": "online"
       }
     }
   },
   "MON": {
     "all": {},
     "by_server": {
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143": {
+        "1798539864": "online"
+      },
       "https://gm.monad.at.htw.tech": {
         "1793026562": "online"
       },
@@ -5796,6 +5859,9 @@
       },
       "https://monad-rpc.huginn.tech": {
         "1792993807": "online"
+      },
+      "https://monad.gateway.tenderly.co": {
+        "1798539864": "online"
       },
       "https://rpc-mainnet.monadinfra.com": {
         "1792993807": "online"
@@ -5817,6 +5883,9 @@
       },
       "wss://monad-mainnet-rpc.natsai.xyz": {
         "1797307036": "online"
+      },
+      "wss://monad.gateway.tenderly.co": {
+        "1798539864": "online"
       },
       "wss://wss.monad-rpc.huginn.tech": {
         "1792993807": "online"
@@ -7580,6 +7649,9 @@
         "1798342223": "online",
         "1798384625": "offline"
       },
+      "wss://lite.chain.opentensor.ai": {
+        "1798539864": "online"
+      },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
       }
@@ -8228,6 +8300,9 @@
         "1798342223": "online",
         "1798384625": "offline"
       },
+      "wss://lite.chain.opentensor.ai": {
+        "1798539864": "online"
+      },
       "wss://rpc.blockmachine.io": {
         "1794293453": "online"
       }
@@ -8238,6 +8313,9 @@
     "by_server": {
       "https://50.rpc.thirdweb.com": {
         "1792993807": "online"
+      },
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
+        "1798539864": "offline"
       },
       "https://rpc.ankr.com/xdc": {
         "1792993807": "online"
@@ -8286,6 +8364,9 @@
       "https://flare-api.flare.network/ext/C/rpc": {
         "1792993807": "online"
       },
+      "https://flare.gateway.tenderly.co": {
+        "1798539864": "online"
+      },
       "https://flare.rpc.thirdweb.com": {
         "1792993807": "online"
       },
@@ -8302,6 +8383,9 @@
       },
       "wss://flare-api.flare.network/ext/C/ws": {
         "1792993807": "online"
+      },
+      "wss://flare.gateway.tenderly.co": {
+        "1798539864": "online"
       },
       "wss://stylish-light-theorem.flare-mainnet.quiknode.pro/ext/bc/C/ws": {
         "1792993807": "online"
@@ -8843,6 +8927,12 @@
       "https://gnosis.drpc.org": {
         "1796957790": "online"
       },
+      "https://gnosis.gateway.tenderly.co": {
+        "1798539864": "online"
+      },
+      "https://rpc.gnosis.gateway.fm": {
+        "1798539864": "online"
+      },
       "https://rpc.gnosischain.com": {
         "1792993807": "online"
       },
@@ -8856,6 +8946,9 @@
       "wss://gnosis.drpc.org": {
         "1796957790": "online"
       },
+      "wss://gnosis.gateway.tenderly.co": {
+        "1798539864": "online"
+      },
       "wss://rpc.gnosischain.com/wss": {
         "1792993807": "online"
       }
@@ -8866,6 +8959,9 @@
     "by_server": {
       "https://50.rpc.thirdweb.com": {
         "1792993807": "online"
+      },
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
+        "1798539864": "offline"
       },
       "https://rpc.ankr.com/xdc": {
         "1792993807": "online"
@@ -9179,6 +9275,9 @@
         "1793026562": "offline",
         "1793203949": "online"
       },
+      "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745": {
+        "1798539864": "offline"
+      },
       "https://plasma.api.onfinality.io/public": {
         "1792993807": "online",
         "1797399408": "offline",
@@ -9201,6 +9300,12 @@
       },
       "wss://plasma.drpc.org": {
         "1793026562": "offline"
+      },
+      "wss://plasma.gateway.tenderly.co": {
+        "1798539864": "online"
+      },
+      "wss://rpc.plasma.to": {
+        "1798539864": "online"
       },
       "wss://rpc.swiftnodes.io/ws/plasma": {
         "1798030164": "online"
