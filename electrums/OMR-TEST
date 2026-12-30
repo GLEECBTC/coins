@@ -1,0 +1,56 @@
+[
+  {
+    "url": "electrum1.omegamancoin.com:50001",
+    "contact": [
+      {
+        "email": "omegaman.podcast@pm.me"
+      }
+    ]
+  },
+  {
+    "url": "electrum2.omegamancoin.com:50001",
+    "contact": [
+      {
+        "email": "omegaman.podcast@pm.me"
+      }
+    ]
+  },
+  {
+    "url": "electrum3.omegamancoin.com:50001",
+    "contact": [
+      {
+        "email": "omegaman.podcast@pm.me"
+      }
+    ]
+  },
+  {
+    "url": "electrum1.omegamancoin.com:50002",
+    "ws_url": "electrum1.omegamancoin.com:50004",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "email": "omegaman.podcast@pm.me"
+      }
+    ]
+  },
+  {
+    "url": "electrum2.omegamancoin.com:50002",
+    "ws_url": "electrum2.omegamancoin.com:50004",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "email": "omegaman.podcast@pm.me"
+      }
+    ]
+  },
+  {
+    "url": "electrum3.omegamancoin.com:50002",
+    "ws_url": "electrum3.omegamancoin.com:50004",
+    "protocol": "SSL",
+    "contact": [
+      {
+        "email": "omegaman.podcast@pm.me"
+      }
+    ]
+  }
+]
