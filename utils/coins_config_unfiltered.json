@@ -156,8 +156,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -219,9 +222,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -263,8 +263,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -432,11 +431,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -481,15 +480,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -500,6 +495,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -611,8 +610,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -674,9 +676,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -718,8 +717,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -1031,8 +1029,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -1092,15 +1093,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -1111,6 +1108,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -1210,8 +1211,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -1267,8 +1271,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -1338,11 +1341,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -1387,8 +1390,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -1508,8 +1514,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -1569,8 +1574,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -1636,11 +1644,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -1750,8 +1758,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -1807,8 +1818,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -2234,8 +2244,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -2413,8 +2422,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -2733,8 +2745,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -2793,8 +2804,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -3032,8 +3046,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -3159,11 +3176,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -3328,8 +3345,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -3391,9 +3411,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -3435,8 +3452,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -3622,8 +3638,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -3737,8 +3756,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -3866,9 +3888,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -3910,8 +3929,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -4584,8 +4602,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -4645,8 +4662,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -4983,8 +5003,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -5871,8 +5894,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -6085,8 +6111,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -6142,8 +6171,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -6207,8 +6235,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -6320,8 +6351,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -6442,8 +6472,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -6499,8 +6532,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -7737,8 +7769,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -7794,8 +7829,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -8132,15 +8166,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -8151,6 +8181,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -8191,8 +8225,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -8248,8 +8285,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -8714,8 +8750,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -8775,8 +8810,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -8832,8 +8870,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -8898,8 +8935,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -9032,11 +9072,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -9468,15 +9508,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -9487,6 +9523,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -9527,8 +9567,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -9590,9 +9633,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -9634,8 +9674,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -9980,8 +10019,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -10043,9 +10085,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -10087,8 +10126,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -10187,8 +10225,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -10250,9 +10291,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -10294,8 +10332,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -10479,8 +10516,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -10546,11 +10586,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -10656,9 +10696,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -10700,8 +10737,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -10881,8 +10917,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -11079,8 +11118,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -11202,8 +11244,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -11383,8 +11424,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -11440,8 +11484,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -11497,8 +11544,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -11844,8 +11890,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -12672,11 +12721,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -12787,8 +12836,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -12848,9 +12900,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -14053,8 +14102,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -14113,8 +14165,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -14180,11 +14235,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -14229,15 +14284,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -14248,6 +14299,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -14349,8 +14404,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -14412,9 +14470,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -14459,8 +14514,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -14695,8 +14753,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -14821,11 +14882,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -14871,15 +14932,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -14890,6 +14947,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/",
@@ -15004,9 +15065,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -15049,8 +15107,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -15114,8 +15171,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -15181,11 +15241,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -15230,15 +15290,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -15249,6 +15305,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -15344,15 +15404,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -15363,6 +15419,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -15406,8 +15466,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -15473,11 +15536,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -15522,8 +15585,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -15635,8 +15701,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -15701,8 +15766,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -15758,8 +15826,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -15976,8 +16043,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -16194,8 +16264,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -16321,8 +16394,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -16378,8 +16454,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -16496,8 +16575,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -16623,8 +16701,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -17849,8 +17930,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -18267,8 +18351,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -18391,8 +18478,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -18448,8 +18538,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -18564,8 +18653,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -18621,8 +18713,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -18678,8 +18773,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -19306,8 +19400,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -19363,8 +19460,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -19545,8 +19641,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -19616,11 +19711,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -19726,8 +19821,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -19787,8 +19885,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -19900,8 +20001,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -19971,11 +20071,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -20020,8 +20120,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -20171,8 +20270,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -20392,11 +20494,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -20501,8 +20603,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -20564,9 +20669,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -20608,8 +20710,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -20804,8 +20905,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -20861,8 +20965,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -20987,8 +21094,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -21044,8 +21154,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -21105,8 +21214,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -21162,8 +21274,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -21444,8 +21555,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -21562,8 +21676,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -21782,8 +21895,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -21906,8 +22022,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -22028,8 +22147,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -22217,8 +22339,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -22384,8 +22505,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -22603,8 +22727,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -23184,9 +23307,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -23400,8 +23520,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -23857,8 +23980,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -23914,8 +24040,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -24840,8 +24965,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -24897,8 +25025,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -24962,8 +25089,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -25018,8 +25148,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -25140,11 +25273,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -25189,15 +25322,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -25208,6 +25337,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -25314,9 +25447,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -25358,8 +25488,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -25549,8 +25678,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -25672,8 +25804,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -25734,8 +25869,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -25861,8 +25999,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -25928,11 +26069,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -26369,8 +26510,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -26493,9 +26637,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -26537,8 +26678,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -26659,8 +26799,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -26716,8 +26859,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -26779,8 +26921,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -26845,8 +26986,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -26973,8 +27117,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -27423,8 +27570,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -27673,8 +27823,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -27791,8 +27944,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -28029,8 +28185,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -28092,9 +28251,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -28136,8 +28292,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -28200,8 +28355,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -28373,8 +28531,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -28667,8 +28824,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -28734,11 +28894,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -28786,8 +28946,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -28843,15 +29006,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -28862,6 +29021,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -29000,24 +29163,8 @@
             "chain_variant": "BTC"
         },
         "derivation_path": "m/44'/130'",
-        "electrum": [
-            {
-                "url": "electrum2.nav.community:40002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrum2.nav.community:40004",
-                "protocol": "WSS"
-            },
-            {
-                "url": "electrum3.nav.community:40002",
-                "protocol": "SSL"
-            },
-            {
-                "url": "electrum3.nav.community:40004",
-                "protocol": "WSS"
-            }
-        ],
+        "electrum": [],
+        "delisted": true,
         "explorer_block_url": "block/"
     },
     "NAV-BEP20": {
@@ -29393,8 +29540,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -29456,9 +29606,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -29500,8 +29647,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -30423,8 +30569,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -30547,8 +30696,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -30613,8 +30761,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -30673,8 +30824,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -30847,8 +31001,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -30904,15 +31061,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -30923,6 +31076,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -30963,8 +31120,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -31358,11 +31514,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -31407,8 +31563,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -31528,8 +31687,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -31662,11 +31824,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -31803,8 +31965,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -32119,8 +32280,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -32176,8 +32340,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -32241,8 +32404,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -32362,8 +32528,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -32419,8 +32588,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -32572,8 +32740,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -32629,8 +32800,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -32690,8 +32860,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -32747,8 +32920,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -32811,8 +32983,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -32878,11 +33053,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -33047,8 +33222,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -33110,9 +33288,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -33154,8 +33329,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -33678,8 +33852,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -33740,8 +33917,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -33801,9 +33981,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -34037,8 +34214,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -34439,8 +34619,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -34499,8 +34682,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -34556,8 +34742,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -34613,8 +34802,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -35626,8 +35814,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -35686,8 +35877,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -35743,8 +35937,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -35800,8 +35997,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -35861,8 +36057,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -35928,11 +36127,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -35977,15 +36176,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -35996,6 +36191,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -36041,8 +36240,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -36533,8 +36735,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -36651,8 +36856,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -36907,8 +37111,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -37084,8 +37291,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -37147,9 +37357,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -37191,8 +37398,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -37314,8 +37520,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -37375,8 +37580,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -37442,11 +37650,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -37606,8 +37814,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -37667,8 +37874,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -37791,8 +38001,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -37848,15 +38061,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -37867,6 +38076,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -37917,11 +38130,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -38086,8 +38299,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -38149,9 +38365,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -38193,8 +38406,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -38374,8 +38586,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -38481,8 +38696,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -38599,8 +38817,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -38718,8 +38935,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -38775,15 +38995,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -38794,6 +39010,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -39072,8 +39292,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -39132,10 +39355,6 @@
             {
                 "url": "https://bittensor-finney.api.onfinality.io/public",
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
-            },
-            {
-                "url": "https://bittensor.web3cdn.rest",
-                "ws_url": "wss://bittensor.web3cdn.rest"
             },
             {
                 "url": "https://lite.chain.opentensor.ai",
@@ -39356,11 +39575,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -39405,15 +39624,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -39424,6 +39639,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -39464,8 +39683,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -39521,8 +39743,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -39585,8 +39806,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -39642,15 +39866,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -39661,6 +39881,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -39701,8 +39925,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -40027,8 +40250,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -40472,15 +40698,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -40491,6 +40713,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -40591,8 +40817,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -40651,8 +40876,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -40773,8 +41001,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -40891,9 +41122,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -40935,8 +41163,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -41061,8 +41288,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -41118,8 +41348,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -41290,8 +41519,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -41347,8 +41579,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -41467,8 +41698,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -41590,9 +41824,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -41634,8 +41865,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -41760,8 +41990,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -41891,11 +42124,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -41940,15 +42173,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -41959,6 +42188,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -42058,8 +42291,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -42185,9 +42421,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -42467,8 +42700,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -42528,8 +42760,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -42591,10 +42822,6 @@
             {
                 "url": "https://bittensor-finney.api.onfinality.io/public",
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
-            },
-            {
-                "url": "https://bittensor.web3cdn.rest",
-                "ws_url": "wss://bittensor.web3cdn.rest"
             },
             {
                 "url": "https://lite.chain.opentensor.ai",
@@ -42814,8 +43041,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -42874,8 +43104,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -43002,11 +43235,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -43107,15 +43340,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -43126,6 +43355,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -43398,8 +43631,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -43519,8 +43755,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -43576,15 +43815,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -43595,6 +43830,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -43645,11 +43884,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -43698,9 +43937,6 @@
             },
             {
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
-            },
-            {
-                "url": "https://kcc-rpc.com"
             },
             {
                 "url": "https://rpc-mainnet.kcc.network"
@@ -43812,8 +44048,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -43883,11 +44118,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -44062,8 +44297,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -44761,8 +44999,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -44818,8 +45059,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -44964,8 +45208,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -45021,15 +45268,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -45040,6 +45283,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -45496,15 +45743,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -45515,6 +45758,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -45626,11 +45873,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -45680,8 +45927,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -45799,8 +46049,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -45860,8 +46109,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -45917,8 +46169,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -45984,11 +46239,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -46149,8 +46404,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -46213,8 +46467,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -46331,8 +46588,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -46457,11 +46713,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -46562,8 +46818,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -46619,15 +46878,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -46638,6 +46893,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -47106,8 +47365,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -47163,8 +47425,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -47829,8 +48090,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -47941,15 +48205,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -47960,6 +48220,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -48005,8 +48269,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -48062,8 +48329,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -48625,15 +48891,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -48644,6 +48906,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -48755,8 +49021,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -48818,9 +49087,6 @@
                 "url": "https://api.blockvectra.com/v1/kcc_mainnet/public"
             },
             {
-                "url": "https://kcc-rpc.com"
-            },
-            {
                 "url": "https://rpc-mainnet.kcc.network"
             }
         ],
@@ -48862,8 +49128,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -48988,8 +49253,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -49208,8 +49476,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -49336,11 +49607,11 @@
                 "ws_url": "wss://arbitrum-one-rpc.publicnode.com"
             },
             {
-                "url": "https://arbitrum.web3cdn.rest",
-                "ws_url": "wss://arbitrum.web3cdn.rest"
+                "url": "https://public-arb-mainnet.fastnode.io"
             },
             {
-                "url": "https://public-arb-mainnet.fastnode.io"
+                "url": "https://rpc-arbitrum.blockmachine.io",
+                "ws_url": "wss://rpc-arbitrum.blockmachine.io"
             },
             {
                 "url": "https://rpc.nodeflare.app/arb/public",
@@ -49440,15 +49711,11 @@
         "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
         "nodes": [
             {
-                "url": "https://base-mainnet.n.conduit.xyz"
-            },
-            {
                 "url": "https://base-rpc.publicnode.com",
                 "ws_url": "wss://base-rpc.publicnode.com"
             },
             {
-                "url": "https://base.api.pocket.network",
-                "ws_url": "wss://base.api.pocket.network"
+                "url": "https://base.api.pocket.network"
             },
             {
                 "url": "https://base.nodely.dev",
@@ -49459,6 +49726,10 @@
             },
             {
                 "url": "https://mainnet.base.org"
+            },
+            {
+                "url": "https://rpc.nodeflare.app/base/public",
+                "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
             }
         ],
         "explorer_block_url": "block/"
@@ -49502,8 +49773,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -49615,8 +49889,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
@@ -50158,8 +50431,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50345,8 +50621,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50406,8 +50685,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50500,8 +50782,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50562,8 +50847,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50619,8 +50907,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50676,8 +50967,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50737,8 +51031,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50799,8 +51096,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50860,8 +51160,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50922,8 +51225,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -50979,8 +51285,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -51040,8 +51349,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -51102,8 +51414,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -51159,8 +51474,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -51216,8 +51534,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -51277,8 +51598,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -51334,8 +51658,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -51391,8 +51718,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -51509,8 +51839,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -52254,8 +52587,11 @@
         "fallback_swap_contract": "0x24ABE4c71FC658C91313b6552cd40cD808b3Ea80",
         "nodes": [
             {
-                "url": "https://eth.api.pocket.network",
-                "ws_url": "wss://eth.api.pocket.network"
+                "url": "https://eth.api.pocket.network"
+            },
+            {
+                "url": "https://eth.electrum2.cipig.net:18555",
+                "ws_url": "wss://eth.electrum2.cipig.net:38555"
             },
             {
                 "url": "https://eth.nodely.dev",
@@ -52430,8 +52766,7 @@
         "fallback_swap_contract": "0x9130b257D37A52E52F21054c4DA3450c72f595CE",
         "nodes": [
             {
-                "url": "https://poly.api.pocket.network",
-                "ws_url": "wss://poly.api.pocket.network"
+                "url": "https://poly.api.pocket.network"
             },
             {
                 "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
