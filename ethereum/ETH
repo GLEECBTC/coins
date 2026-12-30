@@ -14,8 +14,11 @@
             "url": "https://eth.senseinode.com"
         },
         {
-            "url": "https://eth.api.pocket.network",
-            "ws_url": "wss://eth.api.pocket.network"
+            "url": "https://eth.api.pocket.network"
+        },
+        {
+            "url": "https://eth.electrum2.cipig.net:18555",
+            "ws_url": "wss://eth.electrum2.cipig.net:38555"
         },
         {
             "url": "https://rpc-eth.blockmachine.io",
