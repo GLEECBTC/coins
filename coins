@@ -9883,7 +9883,7 @@
     }
   },
   {
-    "coin": "OMR-TEST",
+    "coin": "tOMR",
     "name": "omegamancoin",
     "fname": "OmegaMan Coin Testnet",
     "rpcport": 28331,

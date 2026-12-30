@@ -1,3 +1,5 @@
+Note: both swaps were run with Komodo DeFi Framework using the local coin config name OMR-TEST for OmegaMan Coin testnet (listed here as tOMR).
+
 Swap 1: OMR-TEST (maker, 5 OMR-TEST) / tQTUM (taker, 2.5 tQTUM)
 [taker fee (tQTUM)](https://testnet.qtum.info/tx/b0880ecb9f029665722fa1e41bc6665a5f098350c005882c5d042b64fdf81e92)  
 [maker payment (OMR-TEST)](https://explorer.omegamancoin.com/tx/cf3a8342a60d62dd2d106d3669ea53b1ce95bbbc49e25d3bc54a041ee03ee19c)  
