@@ -14,8 +14,7 @@
       "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
     },
     {
-      "url": "https://poly.api.pocket.network",
-      "ws_url": "wss://poly.api.pocket.network"
+      "url": "https://poly.api.pocket.network"
     },
     {
       "url": "https://polygon-bor-rpc.publicnode.com",
