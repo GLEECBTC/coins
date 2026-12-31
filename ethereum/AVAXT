@@ -4,6 +4,10 @@
   "rpc_nodes": [
     {
       "url": "https://api.avax-test.network/ext/bc/C/rpc"
+    },
+    {
+      "url": "https://avalanche-fuji-c-chain-rpc.publicnode.com",
+      "ws_url": "wss://avalanche-fuji-c-chain-rpc.publicnode.com"
     }
   ]
 }

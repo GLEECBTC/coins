@@ -5,6 +5,9 @@
     {
       "url": "https://rpc.energyweb.org",
       "ws_url": "wss://rpc.energyweb.org/ws"
+    },
+    {
+      "url": "https://246.rpc.thirdweb.com"
     }
   ]
 }
