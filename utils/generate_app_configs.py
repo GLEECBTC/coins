@@ -165,7 +165,6 @@ class CoinConfig:
             "ETH-BASE": "Base",
             "EWT": "EWT",
             "FLR": "Flare",
-            "GLMR": "Moonbeam",
             "HYPE": "HyperEVM",
             "KCS": "KRC-20",
             "POL": "Polygon",
