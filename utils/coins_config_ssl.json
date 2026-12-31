@@ -2358,6 +2358,10 @@
         "nodes": [
             {
                 "url": "https://api.avax-test.network/ext/bc/C/rpc"
+            },
+            {
+                "url": "https://avalanche-fuji-c-chain-rpc.publicnode.com",
+                "ws_url": "wss://avalanche-fuji-c-chain-rpc.publicnode.com"
             }
         ],
         "explorer_block_url": "block/"
@@ -5328,7 +5332,8 @@
         "fallback_swap_contract": "0xcCD17C913aD7b772755Ad4F0BDFF7B34C6339150",
         "nodes": [
             {
-                "url": "https://data-seed-prebsc-1-s2.binance.org:8545"
+                "url": "https://bsc-testnet-rpc.publicnode.com",
+                "ws_url": "wss://bsc-testnet-rpc.publicnode.com"
             }
         ],
         "token_address_url": "tokentxns?a=",
@@ -5977,10 +5982,6 @@
             "homepage": "https://globalboo.st"
         },
         "electrum": [
-            {
-                "url": "electrumserver01.globalboost.info:50014",
-                "protocol": "SSL"
-            },
             {
                 "url": "electrumserver02.globalboost.info:50014",
                 "protocol": "SSL"
@@ -12326,6 +12327,9 @@
         "fallback_swap_contract": "0x6d9ce4BD298DE38bAfEFD15f5C6f5c95313B1d94",
         "nodes": [
             {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=61"
+            },
+            {
                 "url": "https://etc.etcdesktop.com"
             },
             {
@@ -13635,6 +13639,9 @@
         "fallback_swap_contract": "0x304896fc2F242f13dd852b412E7B60C5F495B79c",
         "nodes": [
             {
+                "url": "https://246.rpc.thirdweb.com"
+            },
+            {
                 "url": "https://rpc.energyweb.org",
                 "ws_url": "wss://rpc.energyweb.org/ws"
             }
@@ -14692,15 +14699,6 @@
         },
         "electrum": [
             {
-                "url": "electrumx1.fujicoin.org:50003",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "motty#8318"
-                    }
-                ]
-            },
-            {
                 "url": "electrumx2.fujicoin.org:50003",
                 "protocol": "SSL",
                 "contact": [
@@ -14753,15 +14751,6 @@
             "homepage": "https://fujicoin.org"
         },
         "electrum": [
-            {
-                "url": "electrumx1.fujicoin.org:50003",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "discord": "motty#8318"
-                    }
-                ]
-            },
             {
                 "url": "electrumx2.fujicoin.org:50003",
                 "protocol": "SSL",
@@ -18679,27 +18668,6 @@
             },
             {
                 "url": "il8p.electrumx.transcenders.name:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "InfiniLooP"
-                    },
-                    {
-                        "github": "WikiMin3R"
-                    }
-                ]
-            },
-            {
-                "url": "il9p.electrumx.transcenders.name:50002",
                 "protocol": "SSL",
                 "contact": [
                     {
@@ -24610,6 +24578,9 @@
         "fallback_swap_contract": "0x61EEC271c38D713F47774bC3F87916f518995048",
         "nodes": [
             {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143"
+            },
+            {
                 "url": "https://infra.originstake.com/monad/evm"
             },
             {
@@ -25788,85 +25759,6 @@
                     },
                     {
                         "github": "Polarka-monitor"
-                    }
-                ]
-            }
-        ],
-        "explorer_block_url": "block/"
-    },
-    "NVC": {
-        "coin": "NVC",
-        "type": "UTXO",
-        "name": "Novacoin",
-        "coinpaprika_id": "nvc-novacoin",
-        "coingecko_id": "novacoin",
-        "livecoinwatch_id": "NVC",
-        "explorer_url": "https://explorer.novaco.in/",
-        "explorer_tx_url": "tx/",
-        "explorer_address_url": "address/",
-        "supported": [],
-        "active": false,
-        "is_testnet": false,
-        "currently_enabled": false,
-        "wallet_only": true,
-        "sign_message_prefix": "Novacoin Signed Message:\n",
-        "fname": "Novacoin",
-        "isPoS": 1,
-        "rpcport": 8344,
-        "pubtype": 8,
-        "p2shtype": 20,
-        "wiftype": 136,
-        "decimals": 6,
-        "txfee": 1000,
-        "dust": 10000,
-        "mm2": 1,
-        "mature_confirmations": 500,
-        "required_confirmations": 1,
-        "avg_blocktime": 450,
-        "protocol": {
-            "type": "UTXO"
-        },
-        "derivation_path": "m/44'/50'",
-        "electrum": [
-            {
-                "url": "electrumx.nvc.ewmcx.org:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
-                    }
-                ]
-            },
-            {
-                "url": "failover.nvc.ewmcx.biz:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "coins@ewmci.com"
-                    },
-                    {
-                        "discord": "[CryptoStan]#9341"
-                    },
-                    {
-                        "twitter": "EwmciL"
-                    },
-                    {
-                        "reddit": "NovacoinCommunity"
-                    },
-                    {
-                        "github": "novacoin-project"
                     }
                 ]
             }
@@ -31112,18 +31004,6 @@
             "homepage": "https://www.runebase.io"
         },
         "electrum": [
-            {
-                "url": "electrum2.runebase.io:50002",
-                "protocol": "SSL",
-                "contact": [
-                    {
-                        "email": "support@runebase.io"
-                    },
-                    {
-                        "discord": "Bago#7842"
-                    }
-                ]
-            },
             {
                 "url": "electrum3.runebase.io:50002",
                 "protocol": "SSL",
@@ -37238,9 +37118,6 @@
                 "url": "https://50.rpc.thirdweb.com"
             },
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
-            },
-            {
                 "url": "https://rpc.ankr.com/xdc"
             },
             {
@@ -41048,9 +40925,6 @@
                 "url": "https://50.rpc.thirdweb.com"
             },
             {
-                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
-            },
-            {
                 "url": "https://rpc.ankr.com/xdc"
             },
             {
@@ -41661,6 +41535,9 @@
         "nodes": [
             {
                 "url": "https://9745.rpc.thirdweb.com"
+            },
+            {
+                "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=9745"
             },
             {
                 "url": "https://plasma.api.onfinality.io/public",
