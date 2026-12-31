@@ -74,10 +74,6 @@
 		"explorer_block_url": "block/",
 		"explorer_address_url": "address/"
 	},
-	"https://softbalanced.com:3001/insight/": {
-		"explorer_tx_url": "tx/",
-		"explorer_address_url": "address/"
-	},
 	"https://explorer.fujicoin.org/": {
 		"explorer_tx_url": "tx/",
 		"explorer_address_url": "address/"
@@ -85,10 +81,6 @@
 	"https://explorer.blackcoin.nl/": {
 		"explorer_tx_url": "tx/",
 		"explorer_address_url": "address/"
-	},
-	"https://www.nyanchain.com/": {
-		"explorer_tx_url": "tx.nyan?",
-		"explorer_address_url": "ad.nyan?"
 	},
 	"https://explorer.lightningcash-coin.com/": {
 		"explorer_tx_url": "tx/"
@@ -191,18 +183,10 @@
 		"explorer_address_url": "nucleus/accounts/",
 		"explorer_block_url": "nucleus/blocks/"
 	},
-	"https://sia-walletd.komodo.earth/api/": {
-		"explorer_address_url": "nucleus/accounts/",
-		"explorer_tx_url": "addresses/{ADDRESS}/events/"
-	},
 	"https://explorer.junk-coin.com/": {
 			"explorer_tx_url": "tx/",
 			"explorer_address_url": "address/",
 			"explorer_block_url": "block/"
-	},
-	"https://api.siascan.com/anagami/wallet/api/": {
-		"explorer_address_url": "nucleus/accounts/",
-		"explorer_tx_url": "addresses/{ADDRESS}/events/"
 	},
 	"https://kmdexplorer.io/": {
 			"explorer_tx_url": "tx/",

@@ -12,8 +12,7 @@ supported_networks = {
     "HYPE": 999,
     "AVX20": 43114,
     "AVX20_OLD": 43114,
-    "KRC20": 321,
-    "MVR20": 1285
+    "KRC20": 321
 }
 
 supported_platforms = {
@@ -25,8 +24,7 @@ supported_platforms = {
     "KCS": 321,
     "ETH-ARB20": 42161,
     "HYPE": 999,
-    "MOVR": 1285,
-    "IRIS": 6688,
+    "IRIS": 6688
 }
 
 exclude_protocols = ['UTXO', 'QRC20', "ZHTLC", "QTUM", "tQTUM", "SOLANA", "SOLANATOKEN"]
