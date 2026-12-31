@@ -9233,35 +9233,6 @@
     "derivation_path": "m/44'/60'"
   },
   {
-    "coin": "MOVR",
-    "name": "moonriver",
-    "fname": "Moonriver",
-    "rpcport": 80,
-    "mm2": 1,
-    "wallet_only": true,
-    "chain_id": 1285,
-    "required_confirmations": 6,
-    "avg_blocktime": 6,
-    "protocol": {
-      "type": "ETH",
-      "protocol_data": {
-        "chain_id": 1285
-      }
-    },
-    "trezor_coin": "Moonriver",
-    "links": {
-      "homepage": "https://moonbeam.network/networks/moonriver/"
-    },
-    "derivation_path": "m/44'/60'",
-    "max_eth_tx_type": 2,
-    "swap_gas_fee_policy": "Medium",
-    "gas_limit": {
-      "eth_payment": 100000,
-      "eth_receiver_spend": 500000,
-      "eth_sender_refund": 500000
-    }
-  },
-  {
     "coin": "GLMR",
     "name": "moonbeam",
     "fname": "Moonbeam",

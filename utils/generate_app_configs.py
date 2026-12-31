@@ -171,7 +171,6 @@ class CoinConfig:
             "POL": "Polygon",
             "MNT": "Mantle",
             "MON": "Monad",
-            "MOVR": "Moonriver",
             "ONE": "HRC-20",
             "QTUM": "QRC-20",
             "RBTC": "RSK Smart Bitcoin",
