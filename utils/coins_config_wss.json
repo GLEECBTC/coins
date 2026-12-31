@@ -16091,6 +16091,10 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
+            },
+            {
                 "url": "https://rpc.nodeflare.app/hl/public",
                 "ws_url": "wss://rpc.nodeflare.app/hl/ws/public"
             }
@@ -29658,6 +29662,10 @@
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
             },
             {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
+            },
+            {
                 "url": "https://lite.chain.opentensor.ai",
                 "ws_url": "wss://lite.chain.opentensor.ai"
             },
@@ -32081,8 +32089,8 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.web3cdn.rest",
-                "ws_url": "wss://hyperliquid.web3cdn.rest"
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
                 "url": "https://rpc.nodeflare.app/hl/public",
@@ -32349,6 +32357,10 @@
             {
                 "url": "https://bittensor-finney.api.onfinality.io/public",
                 "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
+            },
+            {
+                "url": "https://bittensor.web3cdn.rest",
+                "ws_url": "wss://bittensor.web3cdn.rest"
             },
             {
                 "url": "https://lite.chain.opentensor.ai",
@@ -32764,8 +32776,8 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.web3cdn.rest",
-                "ws_url": "wss://hyperliquid.web3cdn.rest"
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
                 "url": "https://rpc.nodeflare.app/hl/public",
@@ -33720,8 +33732,8 @@
                 "ws_url": "wss://hyperliquid-rpc.publicnode.com"
             },
             {
-                "url": "https://hyperliquid.web3cdn.rest",
-                "ws_url": "wss://hyperliquid.web3cdn.rest"
+                "url": "https://hyperliquid.api.onfinality.io/evm/public",
+                "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
             },
             {
                 "url": "https://rpc.nodeflare.app/hl/public",

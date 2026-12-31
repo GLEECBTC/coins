@@ -4298,6 +4298,9 @@
       "https://hyperliquid-rpc.publicnode.com": {
         "1794293453": "online"
       },
+      "https://hyperliquid.api.onfinality.io/evm/public": {
+        "1798706370": "online"
+      },
       "https://hyperliquid.api.pocket.network": {
         "1797307036": "online"
       },
@@ -4329,6 +4332,9 @@
       },
       "wss://hyperliquid-rpc.publicnode.com": {
         "1797239628": "online"
+      },
+      "wss://hyperliquid.api.onfinality.io/evm/public-ws": {
+        "1798706370": "offline"
       },
       "wss://hyperliquid.drpc.org": {
         "1792993807": "online"
@@ -7659,7 +7665,8 @@
       },
       "https://bittensor.web3cdn.rest": {
         "1794293453": "online",
-        "1798656101": "offline"
+        "1798656101": "offline",
+        "1798706370": "online"
       },
       "https://lb.routeme.sh/rpc/evm/964": {
         "1792993807": "offline",
@@ -8314,7 +8321,8 @@
       },
       "https://bittensor.web3cdn.rest": {
         "1794293453": "online",
-        "1798656101": "offline"
+        "1798656101": "offline",
+        "1798706370": "online"
       },
       "https://lb.routeme.sh/rpc/evm/964": {
         "1792993807": "offline",
