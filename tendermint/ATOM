@@ -4,6 +4,10 @@
       "url": "https://rpc.cosmos.directory/cosmoshub"
     },
     {
+      "url": "https://rpc.lavenderfive.com/cosmoshub",
+      "ws_url": "wss://rpc.lavenderfive.com/cosmoshub/websocket"
+    },
+    {
       "url": "https://cosmos-rpc.publicnode.com",
       "ws_url": "wss://cosmos-rpc.publicnode.com/websocket"
     }
