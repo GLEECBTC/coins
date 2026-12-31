@@ -11,19 +11,18 @@
       "ws_url": "wss://polygon.gateway.tenderly.co"
     },
     {
-      "url": "https://polygon-bor-rpc.blockreq.com/v1/rpc/public",
-      "ws_url": "wss://polygon-bor-rpc.blockreq.com/v1/rpc/public"
+      "url": "https://polygon-bor-mainnet.rpc.services.stakecraft.com"
     },
     {
-      "url": "https://poly.api.pocket.network",
-      "ws_url": "wss://poly.api.pocket.network"
+      "url": "https://poly.api.pocket.network"
     },
     {
       "url": "https://polygon-bor-rpc.publicnode.com",
       "ws_url": "wss://polygon-bor-rpc.publicnode.com"
     },
     {
-      "url": "https://rpc-mainnet.matic.quiknode.pro"
+      "url": "https://rpc-mainnet.matic.quiknode.pro",
+      "ws_url": "wss://rpc-mainnet.matic.quiknode.pro"
     }
   ]
 }

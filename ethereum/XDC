@@ -12,8 +12,7 @@
       "url": "https://50.rpc.thirdweb.com"
     },
     {
-      "url": "https://xdc.drpc.org",
-      "ws_url": "wss://xdc.drpc.org"
+      "url": "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50"
     },
     {
       "url": "https://rpc.plugin.global/xdcmainnet",

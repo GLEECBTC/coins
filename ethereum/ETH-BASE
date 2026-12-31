@@ -6,11 +6,14 @@
             "url": "https://mainnet.base.org"
         },
         {
+            "url": "https://rpc.nodeflare.app/base/public",
+            "ws_url": "wss://rpc.nodeflare.app/base/ws/public"
+        },
+        {
             "url": "https://base.public.blockpi.network/v1/rpc/public"
         },
         {
-            "url": "https://base.api.pocket.network",
-            "ws_url": "wss://base.api.pocket.network"
+            "url": "https://base.api.pocket.network"
         },
         {
             "url": "https://base-rpc.publicnode.com",

@@ -7,9 +7,6 @@
       "ws_url": "wss://rpc.blockmachine.io"
     },
     {
-      "url": "https://api.iteradian.com/rpc/public/bittensor-evm"
-    },
-    {
       "url": "https://bittensor-finney.api.onfinality.io/public",
       "ws_url": "wss://bittensor-finney.api.onfinality.io/public-ws"
     },
@@ -18,7 +15,8 @@
       "ws_url": "wss://bittensor.web3cdn.rest"
     },
     {
-      "url": "https://lite.chain.opentensor.ai"
+      "url": "https://lite.chain.opentensor.ai",
+      "ws_url": "wss://lite.chain.opentensor.ai"
     }
   ]
 }

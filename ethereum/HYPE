@@ -6,15 +6,16 @@
       "url": "https://999.rpc.thirdweb.com"
     },
     {
-      "url": "https://hyperliquid.drpc.org",
-      "ws_url": "wss://hyperliquid.drpc.org"
-    },
-    {
       "url": "https://hyperliquid-rpc.publicnode.com",
       "ws_url": "wss://hyperliquid-rpc.publicnode.com"
     },
     {
-      "url": "https://api.blockvectra.com/v1/hyperevm_mainnet/public"
+      "url": "https://rpc.nodeflare.app/hl/public",
+      "ws_url": "wss://rpc.nodeflare.app/hl/ws/public"
+    },
+    {
+      "url": "https://hyperliquid.api.onfinality.io/evm/public",
+      "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
     },
     {
       "url": "https://hyperliquid.api.pocket.network"

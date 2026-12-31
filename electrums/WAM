@@ -31,5 +31,18 @@
         "email": "bobbyning@foxmail.com"
       }
     ]
+  },
+  {
+    "url": "wamcoin.vslabs.co.in:50002",
+    "protocol": "SSL",
+    "ws_url": "wamcoin.vslabs.co.in:50004",
+    "contact": [
+      {
+        "discord": "jeeves0666"
+      },
+      {
+        "email": "gvs.abhishek@gmail.com"
+      }
+    ]
   }
 ]
