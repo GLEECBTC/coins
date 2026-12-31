@@ -14,8 +14,8 @@
       "ws_url": "wss://rpc.nodeflare.app/hl/ws/public"
     },
     {
-      "url": "https://hyperliquid.web3cdn.rest",
-      "ws_url": "wss://hyperliquid.web3cdn.rest"
+      "url": "https://hyperliquid.api.onfinality.io/evm/public",
+      "ws_url": "wss://hyperliquid.api.onfinality.io/evm/public-ws"
     },
     {
       "url": "https://hyperliquid.api.pocket.network"
