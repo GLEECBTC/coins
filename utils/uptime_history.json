@@ -194,8 +194,14 @@
       "https://rpc.cosmos.directory/cosmoshub": {
         "1792993807": "online"
       },
+      "https://rpc.lavenderfive.com/cosmoshub": {
+        "1798753985": "online"
+      },
       "wss://cosmos-rpc.publicnode.com/websocket": {
         "1792993807": "online"
+      },
+      "wss://rpc.lavenderfive.com/cosmoshub/websocket": {
+        "1798753985": "online"
       }
     }
   },
@@ -3644,15 +3650,18 @@
       },
       "electrumx1.fujicoin.org:50001": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798753985": "online"
       },
       "electrumx1.fujicoin.org:50003": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798753985": "online"
       },
       "electrumx1.fujicoin.org:50005": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798753985": "online"
       },
       "electrumx2.fujicoin.org:50001": {
         "1792993807": "online"
@@ -3695,15 +3704,18 @@
       },
       "electrumx1.fujicoin.org:50001": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798753985": "online"
       },
       "electrumx1.fujicoin.org:50003": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798753985": "online"
       },
       "electrumx1.fujicoin.org:50005": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798753985": "online"
       },
       "electrumx2.fujicoin.org:50001": {
         "1792993807": "online"
@@ -5995,7 +6007,8 @@
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=143": {
         "1798539864": "online",
         "1798544616": "offline",
-        "1798739986": "online"
+        "1798739986": "online",
+        "1798753985": "offline"
       },
       "https://gm.monad.at.htw.tech": {
         "1793026562": "online"
@@ -7939,7 +7952,8 @@
         "1797951556": "offline",
         "1798342223": "online",
         "1798384625": "offline",
-        "1798739986": "online"
+        "1798739986": "online",
+        "1798753985": "offline"
       },
       "wss://lite.chain.opentensor.ai": {
         "1798539864": "online"
@@ -8596,7 +8610,8 @@
         "1797951556": "offline",
         "1798342223": "online",
         "1798384625": "offline",
-        "1798739986": "online"
+        "1798739986": "online",
+        "1798753985": "offline"
       },
       "wss://lite.chain.opentensor.ai": {
         "1798539864": "online"
@@ -8646,7 +8661,8 @@
         "1797087058": "online",
         "1798384625": "offline",
         "1798393094": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798753985": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -9296,7 +9312,8 @@
         "1797087058": "online",
         "1798384625": "offline",
         "1798393094": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798753985": "online"
       },
       "wss://rpc.xdcrpc.com/ws": {
         "1792993807": "online"
@@ -9584,7 +9601,8 @@
         "1798539864": "offline",
         "1798548000": "online",
         "1798549713": "offline",
-        "1798739986": "online"
+        "1798739986": "online",
+        "1798753985": "offline"
       },
       "https://plasma.api.onfinality.io/public": {
         "1792993807": "online",
