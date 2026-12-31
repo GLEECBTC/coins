@@ -9765,24 +9765,6 @@
     }
   },
   {
-    "coin": "ONE",
-    "name": "harmony",
-    "fname": "Harmony",
-    "rpcport": 80,
-    "mm2": 1,
-    "chain_id": 1666600000,
-    "max_eth_tx_type": 2,
-    "required_confirmations": 3,
-    "avg_blocktime": 15,
-    "protocol": {
-      "type": "ETH",
-      "protocol_data": {
-        "chain_id": 1666600000
-      }
-    },
-    "derivation_path": "m/44'/60'"
-  },
-  {
     "coin": "ONT-BEP20",
     "name": "ont_bep20",
     "fname": "Ontology",
