@@ -9883,6 +9883,36 @@
     }
   },
   {
+    "coin": "tOMR",
+    "name": "omegamancoin",
+    "fname": "OmegaMan Coin Testnet",
+    "rpcport": 28331,
+    "pubtype": 65,
+    "p2shtype": 127,
+    "wiftype": 193,
+    "segwit": true,
+    "bech32_hrp": "tomr",
+    "address_format": {
+      "format": "segwit"
+    },
+    "txfee": 10000,
+    "dust": 546,
+    "decimals": 8,
+    "mm2": 1,
+    "sign_message_prefix": "Bitcoin Signed Message:\n",
+    "is_testnet": true,
+    "required_confirmations": 1,
+    "avg_blocktime": 120,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/84'/1'",
+    "links": {
+      "github": "https://github.com/OmegaManCoin-OMR/omegaman-coin",
+      "homepage": "https://omegamancoin.com"
+    }
+  },
+  {
     "coin": "ONDO-ERC20",
     "name": "ondo_erc20",
     "fname": "Ondo",
