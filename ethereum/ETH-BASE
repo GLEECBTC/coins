@@ -3,7 +3,8 @@
     "fallback_swap_contract": "0x4C54808911817402a0871c3C93D8790c19CAe75b",
     "rpc_nodes": [
         {
-            "url": "https://mainnet.base.org"
+            "url": "https://rpc-base.blockmachine.io",
+            "ws_url": "wss://rpc-base.blockmachine.io"
         },
         {
             "url": "https://rpc.nodeflare.app/base/public",
@@ -20,8 +21,8 @@
             "ws_url": "wss://base-rpc.publicnode.com"
         },
         {
-            "url": "https://base.nodely.dev",
-            "ws_url": "wss://base.nodely.dev/ws"
+            "url": "https://base.gateway.tenderly.co",
+            "ws_url": "wss://base.gateway.tenderly.co"
         }
     ]
 }

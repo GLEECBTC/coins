@@ -7,7 +7,8 @@
             "ws_url": "wss://rpc-bsc.blockmachine.io"
         },
         {
-            "url": "https://bsc.api.pocket.network"
+            "url": "https://rpc.nodeflare.app/bnb/public",
+            "ws_url": "wss://rpc.nodeflare.app/bnb/ws/public"
         },
         {
             "url": "https://bsc-dataseed.bnbchain.org"
