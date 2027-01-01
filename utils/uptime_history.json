@@ -288,6 +288,9 @@
       "https://avax.api.pocket.network": {
         "1792993807": "online"
       },
+      "https://rpc.nodeflare.app/avax/public": {
+        "1798792159": "online"
+      },
       "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc": {
         "1797087058": "online"
       },
@@ -305,6 +308,9 @@
       },
       "wss://avalanche.gateway.tenderly.co": {
         "1798393094": "online"
+      },
+      "wss://rpc.nodeflare.app/avax/ws/public": {
+        "1798792159": "online"
       }
     }
   },
@@ -1115,15 +1121,18 @@
       },
       "electrumserver01.globalboost.info:50011": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798792159": "online"
       },
       "electrumserver01.globalboost.info:50013": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798792159": "online"
       },
       "electrumserver01.globalboost.info:50014": {
         "1792993807": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798792159": "online"
       },
       "electrumserver02.globalboost.info:50011": {
         "1792993807": "online"
@@ -6008,7 +6017,8 @@
         "1798539864": "online",
         "1798544616": "offline",
         "1798739986": "online",
-        "1798753985": "offline"
+        "1798753985": "offline",
+        "1798792159": "online"
       },
       "https://gm.monad.at.htw.tech": {
         "1793026562": "online"
@@ -8630,7 +8640,8 @@
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
         "1798539864": "offline",
         "1798544616": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798792159": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1792993807": "online"
@@ -9281,7 +9292,8 @@
       "https://api.uniblock.dev/uni/v1/json-rpc?chainId=50": {
         "1798539864": "offline",
         "1798544616": "online",
-        "1798739986": "offline"
+        "1798739986": "offline",
+        "1798792159": "online"
       },
       "https://rpc.ankr.com/xdc": {
         "1792993807": "online"
@@ -9602,7 +9614,8 @@
         "1798548000": "online",
         "1798549713": "offline",
         "1798739986": "online",
-        "1798753985": "offline"
+        "1798753985": "offline",
+        "1798792159": "online"
       },
       "https://plasma.api.onfinality.io/public": {
         "1792993807": "online",
