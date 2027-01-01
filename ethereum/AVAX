@@ -11,6 +11,10 @@
       "ws_url": "wss://avalanche-c-chain-rpc.publicnode.com"
     },
     {
+      "url": "https://rpc.nodeflare.app/avax/public",
+      "ws_url": "wss://rpc.nodeflare.app/avax/ws/public"
+    },
+    {
       "url": "https://avax.api.pocket.network"
     },
     {
