@@ -1,0 +1,5 @@
+[taker fee (BTC)](https://mempool.space/tx/e656796138ac7b36db9f9b3ba3b90d2f65b0c2e653a1bd9195e45d5515180bc0)  
+[maker payment (BXL)](https://bdl-pool.com/#tx/85363e86d4b85b468d4a31c78f13f4e8450a4fc6d2f5921527e7d56191155171)  
+[taker payment (BTC)](https://mempool.space/tx/a6eef6f888a9754892002ee6f090484cc1cf1003d6be4862661eaa792eb8f2b8)  
+[taker payment spent (BTC)](https://mempool.space/tx/dd0e273b3a91bd02c0a660a01bc61e06b9721432c6374df5b98f210b2a003550)  
+[maker payment spent (BXL)](https://bdl-pool.com/#tx/95f92cd8a0013a2437028b045b0f14e28d9e1bb87909d83d48adb02b3c0d3588)
