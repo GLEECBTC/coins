@@ -1,0 +1,5 @@
+[taker fee (LTC)](https://blockchair.com/litecoin/transaction/aab114ec6634371f978b3cc2808a44fa54b491b747ea0b69eb49bb549bdd0623)  
+[maker payment (BBLU)](https://blockexplorer.bitcoin-blu.org/tx/1549b281b503fb7db102b9a7caddf25c656987a7a7ee58bb0ecc86dc96101042)  
+[taker payment (LTC)](https://blockchair.com/litecoin/transaction/d21dbdc31497351c82bb49c27cd7bca48453945cb471abc703866c63872bb7e7)  
+[taker payment spent (LTC)](https://blockchair.com/litecoin/transaction/4fb8c3a835e9f1449985ecd6de432c3aa442bed604833c3ab4cf131bf6ed565a)  
+[maker payment spent (BBLU)](https://blockexplorer.bitcoin-blu.org/tx/e7894c55653536ca79372950f728a0dbdd1b2c8a667e4180b81356cdf727b626)  

@@ -1,0 +1,22 @@
+[
+  {
+    "url": "electrumx.bitcoin-blu.org:50002",
+    "protocol": "SSL",
+    "ws_url": "electrumx.bitcoin-blu.org:50004",
+    "contact": [
+      {"email": "admin@bitcoin-blu.org"},
+      {"discord": "bitcoinblu"},
+      {"github": "https://github.com/bitcoin-blu/bitcoin-blu"}
+    ]
+  },
+  {
+    "url": "electrumx.bitcoin-blu.com:50002",
+    "protocol": "SSL",
+    "ws_url": "electrumx.bitcoin-blu.com:50004",
+    "contact": [
+      {"email": "admin@bitcoin-blu.org"},
+      {"discord": "bitcoinblu"},
+      {"github": "https://github.com/bitcoin-blu/bitcoin-blu"}
+    ]
+  }
+]

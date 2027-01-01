@@ -1,4 +1,14 @@
 {
+  "https://blockexplorer.bitcoin-blu.org/": {
+    "explorer_tx_url": "tx/",
+    "explorer_address_url": "address/",
+    "explorer_block_url": "block/"
+  },
+  "https://explorer.bitcoin-blu.org/": {
+    "explorer_tx_url": "tx/",
+    "explorer_address_url": "address/",
+    "explorer_block_url": "block/"
+  },
   "https://explorer.feardc.net/": {
     "explorer_tx_url": "tx/",
     "explorer_address_url": "address/",

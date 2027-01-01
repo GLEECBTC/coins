@@ -1342,6 +1342,58 @@
     "derivation_path": "m/44'/60'"
   },
   {
+    "coin": "BBLU",
+    "name": "bitcoin-blu",
+    "fname": "Bitcoin-Blu",
+    "sign_message_prefix": "Bitcoin-Blu Signed Msg:\n",
+    "rpcport": 8342,
+    "pubtype": 25,
+    "p2shtype": 86,
+    "wiftype": 188,
+    "segwit": true,
+    "bech32_hrp": "bb",
+    "txfee": 1000,
+    "mm2": 1,
+    "required_confirmations": 2,
+    "avg_blocktime": 600,
+    "derivation_path": "m/44'/4353123'",
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/bitcoin-blu/bitcoin-blu",
+      "homepage": "https://www.bitcoin-blu.org"
+    }
+  },
+  {
+    "coin": "BBLU-segwit",
+    "name": "bitcoin-blu",
+    "fname": "Bitcoin-Blu",
+    "sign_message_prefix": "Bitcoin-Blu Signed Msg:\n",
+    "rpcport": 8342,
+    "pubtype": 25,
+    "p2shtype": 86,
+    "wiftype": 188,
+    "segwit": true,
+    "bech32_hrp": "bb",
+    "address_format": {
+      "format": "segwit"
+    },
+    "orderbook_ticker": "BBLU",
+    "txfee": 1000,
+    "mm2": 1,
+    "required_confirmations": 2,
+    "avg_blocktime": 600,
+    "derivation_path": "m/84'/4353123'",
+    "protocol": {
+      "type": "UTXO"
+    },
+    "links": {
+      "github": "https://github.com/bitcoin-blu/bitcoin-blu",
+      "homepage": "https://www.bitcoin-blu.org"
+    }
+  },
+  {
     "coin": "BC2",
     "name": "bitcoinII",
     "fname": "Bitcoin II",
